@@ -14,7 +14,7 @@ Plain Jekyll, built natively by GitHub Pages (no Actions, no plugins). One Markd
 
 - `_places/` buildings, markets, stations, hotels…
 - `_topics/` guides and lore
-- `_districts/` Huaqiangbei first; other districts are stubs
+- `_districts/` two levels: the 10 official districts (`level: district`) + neighbourhoods (`level: neighbourhood`, `parent:` = district slug)
 - `_data/wanted.yml` the wanted-pages list
 - `map/` Leaflet map over OpenStreetMap, generated from the places' `lat`/`lon`
 - `templates/place.md` copy this to add a place

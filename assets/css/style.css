@@ -89,3 +89,7 @@ h1 .zh{color:var(--red);font-size:.85em;margin-left:.3rem}
 
 .blk{min-width:28px;height:20px;border-radius:4px;border:2px solid #fff;box-shadow:0 0 3px #000;color:#fff;font:700 11px/16px sans-serif;text-align:center}
 .blocks-ctl{margin:.4rem 0}
+.distcard{border-top:1px solid var(--line);margin-top:.6rem}
+.distcard h2{margin:.5rem 0 .2rem;border:0}
+.distcard p{margin:.2rem 0}
+ol.wanted small{color:var(--mute)}

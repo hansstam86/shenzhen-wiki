@@ -1,14 +1,31 @@
 ---
 layout: "district"
+level: "neighbourhood"
+parent: "futian"
 title: "Futian CBD"
 title_zh: "福田中心区"
 pinyin: "Fútián Zhōngxīnqū"
-parent: "Shenzhen"
-status: "stub"
+blurb: "Shenzhen's central business district, north of Shennan Road: Civic Center, library, concert hall, convention centre, Ping An Finance Centre."
+lat: 22.5455
+lon: 114.0545
+coords: "approx"
+zoom: 15
+status: "basic"
 last_checked: "2026-12-19"
-sources: []
+sources: [{"title": "Wikipedia: Futian District", "url": "https://en.wikipedia.org/wiki/Futian_District"}, {"title": "Wikipedia: Shenzhen Civic Center", "url": "https://en.wikipedia.org/wiki/Shenzhen_Civic_Center"}, {"title": "Wikipedia: Ping An Finance Centre", "url": "https://en.wikipedia.org/wiki/Ping_An_Finance_Centre"}, {"title": "Wikipedia: Futian railway station", "url": "https://en.wikipedia.org/wiki/Futian_railway_station"}]
 ---
 
-**Stub, help write this.** Shenzhen's central business district, north of Shennan Road: Civic Center, library, concert hall, convention centre and the Ping An Finance Centre (Wikipedia: Futian).
+The Futian CBD (福田中心区) is the planned core of modern Shenzhen. It sits around the [Civic Center](../../places/shenzhen-civic-center/) and runs along Shennan Road, with parkland to the north reaching [Lianhuashan Park](../../places/lianhuashan-park/).
 
-What we'd love on this page: what it is, how to get there, which buildings/places matter, what to eat, what to skip. Copy [the place template](https://github.com/hansstam86/shenzhen-wiki/blob/main/templates/place.md) for individual spots, then [edit this page]({{ site.repo }}/edit/main/{{ page.path }}).
+## What is here
+- [Shenzhen Civic Center](../../places/shenzhen-civic-center/): city government offices under one long wing roof.
+- Shenzhen Library and Shenzhen Concert Hall (part of the cultural complex) and the Shenzhen Convention and Exhibition Center (Wikipedia lists all three as Futian landmarks). Details unverified, see the wanted pages on [Futian](../futian/).
+- [Ping An Finance Centre](../../places/ping-an-finance-centre/), 599 m, finished 2017.
+- [Futian station](../../places/futian-railway-station/), an underground high-speed rail and metro hub.
+
+## Getting there
+Metro: Civic Center (Line 4), Futian station (Lines 2, 3, 11; high-speed rail) and Children's Palace station near Lianhuashan.
+
+## For hardware people
+Not where things are made. Useful for rail trips to Guangzhou or Hong Kong, exhibitions, meetings with banks or large corporates, and hotels with a view. Huaqiangbei is a short metro ride away.
+<!-- HANS: Which hotel or coffee place in the CBD works for meetings with Chinese suppliers? -->
