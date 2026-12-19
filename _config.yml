@@ -1,0 +1,41 @@
+title: Shenzhen Wiki
+tagline: A cozy, local, weird city wiki. Anyone can edit. Starting with Huaqiangbei 华强北.
+description: A community wiki about Shenzhen for makers, founders and sourcing people. Every place has Chinese names to show a taxi driver.
+url: https://hansstam86.github.io
+baseurl: /shenzhen-wiki
+repo: https://github.com/hansstam86/shenzhen-wiki
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+timezone: Asia/Shanghai
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - LICENSE
+  - LICENSE-CONTENT
+  - LICENSE-CODE
+  - templates
+  - tools
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+collections:
+  places:
+    output: true
+    permalink: /places/:name/
+  topics:
+    output: true
+    permalink: /topics/:name/
+  districts:
+    output: true
+    permalink: /districts/:name/
+defaults:
+  - scope: {path: "", type: places}
+    values: {layout: place}
+  - scope: {path: "", type: topics}
+    values: {layout: topic}
+  - scope: {path: "", type: districts}
+    values: {layout: district}
+  - scope: {path: ""}
+    values: {layout: page}

@@ -1,0 +1,17 @@
+---
+layout: default
+title: All places
+---
+<h1>All places <span class="zh">地点</span></h1>
+<p>{{ site.places.size }} pages. Status: <span class="status status-good">good</span> <span class="status status-basic">basic</span> <span class="status status-stub">stub</span>. <a href="{{ '/map/' | relative_url }}">See them on the map</a>.</p>
+{% assign types = "tower,market,mall,street,metro,hotel,hostel,food,lost" | split: "," %}
+{% for t in types %}
+{% assign ps = site.places | where: "type", t | sort: "name_en" %}
+{% if ps.size > 0 %}
+<h2>{{ t | capitalize }} ({{ ps.size }})</h2>
+<ul class="cols">
+{% for p in ps %}<li><a href="{{ p.url | relative_url }}">{{ p.name_en }}</a> <span class="zh">{{ p.name_zh }}</span> <span class="status status-{{ p.status }}">{{ p.status }}</span></li>
+{% endfor %}
+</ul>
+{% endif %}
+{% endfor %}

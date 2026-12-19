@@ -1,0 +1,9 @@
+{% if page.sources and page.sources.size > 0 %}
+<section class="sources">
+<h2>Sources</h2>
+<ul>
+{% for s in page.sources %}<li><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a></li>
+{% endfor %}
+</ul>
+</section>
+{% endif %}

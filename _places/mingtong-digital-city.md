@@ -1,0 +1,26 @@
+---
+layout: "place"
+name_en: "Mingtong Digital City"
+name_zh: "明通数码城"
+pinyin: "Míngtōng Shùmǎ Chéng"
+district: "huaqiangbei"
+type: "market"
+lat: 22.54776
+lon: 114.08341
+coords: "osm"
+what_to_buy: "phones, phone accessories"
+metro: "Line 2/7 Huaqiang North exit B"
+hours: "10:00–20:00 (unverified)"
+address: "44-1 Huafa North Road (Travel China Guide)"
+tags: ["phones"]
+status: "stub"
+last_checked: "2026-12-19"
+sources: [{"title": "Travel China Guide: Top 8 Shenzhen Electronics Malls", "url": "https://www.travelchinaguide.com/cityguides/guangdong/shenzhen-electronics-malls.htm"}, {"title": "JingSourcing: Huaqiangbei Electronics Market guide", "url": "https://jingsourcing.com/b-huaqiangbei-electronics-market/"}, {"title": "OpenStreetMap way 351753230", "url": "https://www.openstreetmap.org/way/351753230"}]
+---
+
+Described as one of the biggest mobile-phone markets in Southeast Asia, wholesaling Chinese and foreign handsets. Located on Huafa North Road, a block east of the main pedestrian street.
+
+Elecrow lists it among places for phone accessories and repair parts; guides disagree on the mix. Check the directory board at the entrance.
+
+## Getting there
+Line 2/7 [Huaqiang North](../huaqiang-north-station/), exit B (Travel China Guide). Listed hours 10:00–20:00 (unverified).

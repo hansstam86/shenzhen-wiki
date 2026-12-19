@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<article class="article">
+<h1>{{ page.title }} <span class="zh">{{ page.title_zh }}</span></h1>
+<p class="pinyin">{{ page.pinyin }}{% if page.parent %} · {{ page.parent }}{% endif %}</p>
+{{ content }}
+{% assign dplaces = site.places | where: "district", page.slug %}
+{% if dplaces.size > 0 %}
+<h2>Places in this district ({{ dplaces.size }})</h2>
+<ul class="cols">
+{% for p in dplaces %}<li><a href="{{ p.url | relative_url }}">{{ p.name_en }}</a> <span class="zh">{{ p.name_zh }}</span> <span class="tag">{{ p.type }}</span></li>{% endfor %}
+</ul>
+{% endif %}
+{% include sources.html %}
+{% include meta-foot.html %}
+</article>

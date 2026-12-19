@@ -1,0 +1,11 @@
+---
+layout: default
+title: Districts
+---
+<h1>Districts <span class="zh">区</span></h1>
+<p>Huaqiangbei is done first. The others are stubs: <b>help write them</b>.</p>
+<div class="cards">
+{% assign ds = site.districts | sort: "title" %}
+{% for d in ds %}<a class="card" href="{{ d.url | relative_url }}"><b>{{ d.title }} <span class="zh">{{ d.title_zh }}</span></b><span class="status status-{{ d.status }}">{{ d.status }}</span></a>
+{% endfor %}
+</div>

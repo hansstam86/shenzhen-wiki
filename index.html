@@ -1,0 +1,52 @@
+---
+layout: default
+title: Shenzhen Wiki
+---
+<div class="hero">
+  <h1><span class="zh">深圳</span> Shenzhen Wiki</h1>
+  <p>A cozy, local, slightly weird city wiki. Starting with <b>Huaqiangbei 华强北</b>, the electronics district. Written by people who know it, sourced where we can, with Chinese names for every place so you can show a taxi driver.</p>
+  <a class="btn" href="{{ '/districts/huaqiangbei/' | relative_url }}">Start with Huaqiangbei</a>
+  <a class="btn alt" href="{{ '/map/' | relative_url }}">Open the map</a>
+</div>
+
+<p>Anyone can edit. Every page has a <b>✏️ Edit this page</b> link that opens a pull request for you. No notability rules: if it helps someone find the right floor, exit or lunch, it belongs here.</p>
+
+<h2>Maps of every ___</h2>
+<div class="cards">
+  <a class="card" href="{{ '/map/' | relative_url }}#type=market"><b>Every market</b><span>Electronics, phone and accessory markets</span></a>
+  <a class="card" href="{{ '/map/' | relative_url }}#type=metro"><b>Every metro station</b><span>Lines 1, 2, 3, 6, 7, 11</span></a>
+  <a class="card" href="{{ '/map/' | relative_url }}#type=hotel,hostel"><b>Every hotel and hostel</b><span>Some unverified</span></a>
+  <a class="card" href="{{ '/map/' | relative_url }}#type=mall,street,tower"><b>Every mall, tower and street</b><span>SEG Plaza, the pedestrian street…</span></a>
+  <a class="card" href="{{ '/map/' | relative_url }}"><b>Everything</b><span>{{ site.places.size }} places</span></a>
+  <a class="card" href="https://hansstam86.github.io/hqb-routes/"><b>Walking routes (hqb-routes)</b><span>Build and share a route</span></a>
+</div>
+
+<h2>Guides &amp; lore</h2>
+<div class="cards">
+{% assign ts = site.topics | sort: "title" %}
+{% for t in ts limit:12 %}<a class="card" href="{{ t.url | relative_url }}"><b>{{ t.title }}</b><span>{{ t.summary }}</span></a>
+{% endfor %}
+</div>
+
+<h2>Recently added</h2>
+<ul class="cols">
+{% assign recent = site.places | sort: "last_checked" | reverse %}
+{% for p in recent limit:10 %}<li><a href="{{ p.url | relative_url }}">{{ p.name_en }}</a> <span class="zh">{{ p.name_zh }}</span> <span class="status status-{{ p.status }}">{{ p.status }}</span></li>
+{% endfor %}
+</ul>
+<p><a href="{{ '/places/' | relative_url }}">All {{ site.places.size }} places →</a></p>
+
+<h2>Wanted pages</h2>
+<p>Nobody has written these yet. Pick one.</p>
+<ul class="wanted">
+{% for w in site.data.wanted limit:12 %}
+<li>{{ w.title }} <a href="{{ site.repo }}/new/main/_topics?filename={{ w.slug }}.md">✏️ write it</a></li>
+{% endfor %}
+</ul>
+<p><a href="{{ '/wanted/' | relative_url }}">All {{ site.data.wanted.size }} wanted pages →</a></p>
+
+<h2>Other districts</h2>
+<p>Stubs, waiting for people who know them: {% for d in site.districts %}{% unless d.slug == 'huaqiangbei' %}<a href="{{ d.url | relative_url }}">{{ d.title }}</a>{% unless forloop.last %}, {% endunless %}{% endunless %}{% endfor %}.</p>
+
+<h2>How to contribute</h2>
+<p>It takes two minutes. <a href="{{ '/contribute/' | relative_url }}">Read how →</a></p>

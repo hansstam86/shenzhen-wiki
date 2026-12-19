@@ -1,0 +1,34 @@
+---
+layout: default
+---
+<article class="article place">
+<h1>{{ page.name_en }} <span class="zh">{{ page.name_zh }}</span></h1>
+<p class="pinyin">{{ page.pinyin }}</p>
+<aside class="infobox">
+  <h2>{{ page.name_en }}</h2>
+  <p class="zh big">{{ page.name_zh }}</p>
+  {% if page.pinyin and page.pinyin != '' %}<p class="pinyin">{{ page.pinyin }}</p>{% endif %}
+  <dl>
+    <dt>Type</dt><dd>{{ page.type }}</dd>
+    <dt>District</dt><dd><a href="{{ '/districts/' | append: page.district | append: '/' | relative_url }}">{{ page.district | capitalize }}</a></dd>
+    {% if page.address %}<dt>Address</dt><dd>{{ page.address }}</dd>{% endif %}
+    {% if page.floors %}<dt>Floors</dt><dd>{{ page.floors }}</dd>{% endif %}
+    {% if page.opened %}<dt>Opened</dt><dd>{{ page.opened }}</dd>{% endif %}
+    {% if page.what_to_buy %}<dt>What to buy</dt><dd>{{ page.what_to_buy }}</dd>{% endif %}
+    {% if page.metro %}<dt>Metro</dt><dd>{{ page.metro }}</dd>{% endif %}
+    {% if page.hours %}<dt>Hours</dt><dd>{{ page.hours }}</dd>{% endif %}
+    {% if page.lat %}<dt>Coordinates</dt><dd>{{ page.lat }}, {{ page.lon }}{% if page.coords != 'osm' %} <em>({{ page.coords }})</em>{% endif %}</dd>{% else %}<dt>Coordinates</dt><dd><em>not mapped yet</em></dd>{% endif %}
+    {% if page.tags %}<dt>Tags</dt><dd>{% for t in page.tags %}<span class="tag">{{ t }}</span> {% endfor %}</dd>{% endif %}
+  </dl>
+  {% if page.lat %}
+  <div id="minimap" class="minimap" data-lat="{{ page.lat }}" data-lon="{{ page.lon }}" data-name="{{ page.name_en | escape }}"></div>
+  {% endif %}
+</aside>
+{{ content }}
+{% include sources.html %}
+{% include meta-foot.html %}
+</article>
+{% if page.lat %}
+{% include leaflet.html %}
+<script src="{{ '/assets/js/minimap.js' | relative_url }}"></script>
+{% endif %}

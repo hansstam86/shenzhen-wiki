@@ -1,0 +1,6 @@
+<p class="meta-foot">
+{% if page.status %}<span class="status status-{{ page.status }}">{{ page.status }}</span>{% endif %}
+{% if page.last_checked %}Last checked <time>{{ page.last_checked }}</time>. {% endif %}
+<a class="edit" href="{{ site.repo }}/edit/main/{{ page.path }}">✏️ Edit this page</a>
+</p>
+{% if page.status == 'stub' %}<p class="stubnote">This page is a <b>stub</b>. If you know more, please edit it.</p>{% endif %}

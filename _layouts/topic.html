@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="article">
+<h1>{{ page.title }}{% if page.title_zh %} <span class="zh">{{ page.title_zh }}</span>{% endif %}</h1>
+{% if page.summary %}<p class="lead">{{ page.summary }}</p>{% endif %}
+{{ content }}
+{% include sources.html %}
+{% include meta-foot.html %}
+</article>

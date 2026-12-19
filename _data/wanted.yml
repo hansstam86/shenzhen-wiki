@@ -1,0 +1,120 @@
+- title: "The cable alley"
+  slug: the-cable-alley
+  hint: "Where the cable and connector counters cluster, and who sells what."
+- title: "The guy who fixes drones on 3F"
+  slug: drone-repair-3f
+  hint: "Business/stall, not a private individual. Which building?"
+- title: "Best \u80a0\u7c89 near SEG"
+  slug: best-changfen-near-seg
+  hint: "Name, pinyin, address, price, hours."
+- title: "Phone repair alley"
+  slug: phone-repair-alley
+  hint: "The corridor where screen/port repairs happen: building, floor, prices, minutes."
+- title: "The perpetual puddle"
+  slug: perpetual-puddle
+  hint: "There must be one. Where? Why? Who maintains it?"
+- title: "Best toilet in the market"
+  slug: best-toilet
+  hint: "Building, floor, rating. See the toilets page."
+- title: "Where to buy a single reel of SMD parts"
+  slug: single-reel
+  hint: "Which counters will split a reel."
+- title: "Where to get a battery tested or shipped"
+  slug: battery-shipping
+  hint: "Forwarders that handle batteries. Businesses only."
+- title: "Cheapest sit-down lunch near Huaxin"
+  slug: lunch-near-huaxin
+  hint: "Name, pinyin, address, price."
+- title: "Coffee that is not terrible"
+  slug: good-coffee
+  hint: "Name, address, hours, WiFi."
+- title: "Vegetarian food near SEG"
+  slug: vegetarian-near-seg
+  hint: "Places that understand \"no meat, no fish sauce\"."
+- title: "SEG Communication Market: real address"
+  slug: seg-communication-market-address
+  hint: "Address + coordinates."
+- title: "Huitong Communication Market: real address"
+  slug: huitong-address
+  hint: "Address + coordinates."
+- title: "Tongtiandi: real address"
+  slug: tongtiandi-address
+  hint: "Address + coordinates."
+- title: "Duhui Electronic City: real address"
+  slug: duhui-address
+  hint: "Address + coordinates."
+- title: "New Asia: coordinates"
+  slug: new-asia-coordinates
+  hint: "Coordinates for the market on Zhonghang Road."
+- title: "Cyber Mart vs Hualianfa Building"
+  slug: cyber-mart-address
+  hint: "Which address is right?"
+- title: "Wanshang Computer City: coordinates and status"
+  slug: wanshang-status
+  hint: "Still open? Where exactly?"
+- title: "Camera repair and lens cleaning"
+  slug: camera-repair
+  hint: "Modern Window area: who fixes what."
+- title: "Drones and robots: where to see demos"
+  slug: drone-robot-demos
+  hint: "Floors in Manhar / Huaqiang Electronic World."
+- title: "Where to buy a USB-C cable that is actually USB-C"
+  slug: usb-c-cables
+  hint: "Honest buying tips."
+- title: "Makerspaces in and near HQB (2026 status)"
+  slug: makerspaces-2026
+  hint: "SEGMaker, Troublemaker, Try-Out: which exist?"
+- title: "Pavilion Hotel review"
+  slug: pavilion-hotel-review
+  hint: "Rooms, breakfast, noise."
+- title: "Hostels still open in 2026"
+  slug: hostels-2026
+  hint: "Qiyou, Shangjian: still there?"
+- title: "7 Days Inn / Vienna / Shanshui: status"
+  slug: chain-hotels-status
+  hint: "Are they open? Prices?"
+- title: "Which exits to use during rush hour"
+  slug: rush-hour-exits
+  hint: "Crowd flows at Huaqiang North."
+- title: "Night view: where to stand"
+  slug: night-view
+  hint: "Neon at night, safe photo spots."
+- title: "How to carry parts through airport security"
+  slug: parts-airport
+  hint: "Practical notes for Shenzhen/HK."
+- title: "What to do when the counter is closed"
+  slug: counters-closed
+  hint: "Chinese New Year, lunch hours, typhoons."
+- title: "Typhoon day in HQB"
+  slug: typhoon-day
+  hint: "What closes, what doesn't."
+- title: "Where to get a SIM/eSIM near SEG"
+  slug: sim-near-seg
+  hint: "Business-only listing."
+- title: "Where to get a quick laminated sample order card printed"
+  slug: print-shops
+  hint: "Print shops near SEG."
+- title: "Heat and rain: the underground route"
+  slug: underground-route
+  hint: "Best walking routes via the metro street."
+- title: "Gaokede site: what is there now"
+  slug: gaokede-site
+  hint: "Photos, address."
+- title: "Hongli Road end of the street"
+  slug: hongli-road
+  hint: "What's up there?"
+- title: "Zhonghang Road side"
+  slug: zhonghang-road
+  hint: "AVIC, Rainbow, New Asia."
+- title: "Phone-screen refurbishers"
+  slug: screen-refurb
+  hint: "Who does OLED/LCD refurbishment."
+- title: "Where to compare prices (online) before you go"
+  slug: price-check
+  hint: "Taobao/1688 as sanity check."
+- title: "Translation apps that work"
+  slug: translation-apps
+  hint: "What to run on your phone."
+- title: "Parking and taxis"
+  slug: taxis
+  hint: "Where to hail, DiDi pickup points."

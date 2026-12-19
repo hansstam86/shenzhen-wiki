@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+{% include head.html %}
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="{{ '/' | relative_url }}"><span class="zh">深圳</span> Shenzhen Wiki</a>
+  <nav>
+    <a href="{{ '/districts/huaqiangbei/' | relative_url }}">Huaqiangbei</a>
+    <a href="{{ '/map/' | relative_url }}">Map</a>
+    <a href="{{ '/places/' | relative_url }}">Places</a>
+    <a href="{{ '/topics/' | relative_url }}">Topics</a>
+    <a href="{{ '/wanted/' | relative_url }}">Wanted</a>
+    <a href="{{ '/contribute/' | relative_url }}">Contribute</a>
+  </nav>
+</header>
+<main class="wrap">
+{{ content }}
+</main>
+<footer class="site-footer">
+  <p>Started by Hans Stam (20 years in Shenzhen). Content CC BY-SA 4.0, code MIT. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.
+  <a href="{{ '/about/' | relative_url }}">About</a> · <a href="{{ site.repo }}">GitHub</a> · <a href="https://hansstam86.github.io/hqb-routes/">HQB route builder</a></p>
+</footer>
+</body>
+</html>
