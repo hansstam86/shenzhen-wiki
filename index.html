@@ -50,8 +50,8 @@ title: Shenzhen Wiki
 </ul>
 <p><a href="{{ '/wanted/' | relative_url }}">All {{ site.data.wanted.size }} wanted pages →</a></p>
 
-<h2>Other districts</h2>
-<p>Stubs, waiting for people who know them: {% for d in site.districts %}{% unless d.slug == 'huaqiangbei' %}<a href="{{ d.url | relative_url }}">{{ d.title }}</a>{% unless forloop.last %}, {% endunless %}{% endunless %}{% endfor %}.</p>
+<h2>Districts</h2>
+<p>All ten Shenzhen districts have a page now, each with its neighbourhoods, places and a map: {% assign ds = site.districts | where: "level", "district" | sort: "order" %}{% for d in ds %}<a href="{{ d.url | relative_url }}">{{ d.title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}. <a href="{{ '/districts/' | relative_url }}">District map →</a></p>
 
 <h2>How to contribute</h2>
 <p>It takes two minutes. <a href="{{ '/contribute/' | relative_url }}">Read how →</a></p>

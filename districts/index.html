@@ -3,9 +3,23 @@ layout: default
 title: Districts
 ---
 <h1>Districts <span class="zh">区</span></h1>
-<p>Huaqiangbei is done first. The others are stubs: <b>help write them</b>.</p>
-<div class="cards">
-{% assign ds = site.districts | sort: "title" %}
-{% for d in ds %}<a class="card" href="{{ d.url | relative_url }}"><b>{{ d.title }} <span class="zh">{{ d.title_zh }}</span></b><span class="status status-{{ d.status }}">{{ d.status }}</span></a>
+<p>Shenzhen has <b>nine administrative districts (区)</b> plus <b>Dapeng New District</b> (大鹏新区, a "functional" district with its own government) and the <b>Shenzhen-Shantou Special Cooperation Zone</b> (深汕特别合作区), a detached territory about 140 km to the northeast. Under each district sit the neighbourhoods and areas people actually use in daily speech (Huaqiangbei, Dafen, Shekou...). Tap a district on the map or in the list.</p>
+<div id="distindex" class="bigmap" style="height:460px;border:1px solid var(--line);margin:.8rem 0" data-geo="{{ '/assets/data/districts.geojson' | relative_url }}"></div>
+<p class="legend">Boundaries: OpenStreetMap administrative relations (admin_level 6/7), simplified. © OpenStreetMap contributors. Not an official map.</p>
+{% assign ds = site.districts | where: "level", "district" | sort: "order" %}
+{% for d in ds %}
+{% assign kids = site.districts | where: "parent", d.slug | sort: "title" %}
+<section class="distcard">
+<h2><a href="{{ d.url | relative_url }}">{{ d.title }} <span class="zh">{{ d.title_zh }}</span></a> <span class="status status-{{ d.status }}">{{ d.status }}</span></h2>
+<p>{{ d.blurb }}</p>
+{% if kids.size > 0 %}<p class="kids"><b>Areas:</b> {% for k in kids %}<a href="{{ k.url | relative_url }}">{{ k.title }}</a> <span class="zh">{{ k.title_zh }}</span>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endif %}
+</section>
 {% endfor %}
-</div>
+{% include leaflet.html %}
+<script>
+window.DISTRICTS = [
+{% for d in ds %}{"slug": {{ d.slug | jsonify }}, "title": {{ d.title | jsonify }}, "zh": {{ d.title_zh | jsonify }}, "lat": {{ d.lat }}, "lon": {{ d.lon }}, "url": {{ d.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}
+{% endfor %}
+];
+</script>
+<script src="{{ '/assets/js/distindex.js' | relative_url }}"></script>

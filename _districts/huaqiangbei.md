@@ -3,7 +3,13 @@ layout: "district"
 title: "Huaqiangbei"
 title_zh: "华强北"
 pinyin: "Huáqiángběi"
-parent: "Futian"
+level: "neighbourhood"
+parent: "futian"
+lat: 22.5455
+lon: 114.0815
+coords: "approx"
+zoom: 15
+blurb: "The world-famous electronics market district."
 status: "good"
 last_checked: "2026-12-19"
 sources: [{"title": "Wikipedia: Huaqiangbei", "url": "https://en.wikipedia.org/wiki/Huaqiangbei"}, {"title": "Cathay Pacific: Where to buy tech in Shenzhen (Jun 2026)", "url": "https://www.cathaypacific.com/cx/en_GB/inspiration/shopping/shenzhen-guide-huaqiangbei-electronics-market.html"}, {"title": "JingSourcing: Huaqiangbei Electronics Market guide", "url": "https://jingsourcing.com/b-huaqiangbei-electronics-market/"}, {"title": "Eye Shenzhen: A brand-new Huaqiangbei reopens (16 Jan 2017)", "url": "https://www.eyeshenzhen.com/content/2017-01/16/content_14825720.htm"}, {"title": "Winshang (赢商网), 16 Jul 2018: 华强北地铁商业街将开业", "url": "https://m.winshang.com/news642386.html"}, {"title": "Elecrow: Intro about Huaqiangbei Electronic Market (2023)", "url": "https://www.elecrow.com/blog/intro-about-huaqiangbei-electronic-market-and-source-electronic-parts-here.html"}, {"title": "Sixth Tone: The Chinese Clan Networks Behind the World’s Biggest Electronics Market (Jul 2026)", "url": "https://www.sixthtone.com/news/1018763"}, {"title": "Wikipedia: Futian District", "url": "https://en.wikipedia.org/wiki/Futian_District"}]

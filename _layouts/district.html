@@ -1,18 +1,63 @@
 ---
 layout: default
 ---
-<article class="article">
+{% comment %}
+Two-level hierarchy. Official districts: `level: district`. Neighbourhoods: `level: neighbourhood` + `parent: <district slug>`.
+{% endcomment %}
+{% assign me = page.slug %}
+{% assign is_district = false %}
+{% if page.level == 'district' %}{% assign is_district = true %}{% endif %}
+{% assign parent_doc = nil %}
+{% if page.parent %}{% for d in site.districts %}{% if d.slug == page.parent %}{% assign parent_doc = d %}{% endif %}{% endfor %}{% endif %}
+{% assign kids = site.districts | where: "parent", me | sort: "title" %}
+<article class="article district">
 <h1>{{ page.title }} <span class="zh">{{ page.title_zh }}</span></h1>
-<p class="pinyin">{{ page.pinyin }}{% if page.parent %} · {{ page.parent }}{% endif %}</p>
+<p class="pinyin">{{ page.pinyin }}{% if parent_doc %} · <a href="{{ parent_doc.url | relative_url }}">{{ parent_doc.title }} District</a>{% elsif is_district %} · district of Shenzhen{% endif %}</p>
+<aside class="infobox">
+  <h2>{{ page.title }}{% if is_district %} District{% endif %}</h2>
+  <p class="zh big">{{ page.title_zh }}{% if is_district and page.title_zh_suffix != false %}{{ page.title_zh_suffix | default: "区" }}{% endif %}</p>
+  <p class="pinyin">{{ page.pinyin }}</p>
+  <dl>
+    <dt>Level</dt><dd>{% if is_district %}{{ page.level_label | default: "District (区)" }}{% else %}Neighbourhood{% if parent_doc %} in <a href="{{ parent_doc.url | relative_url }}">{{ parent_doc.title }}</a>{% endif %}{% endif %}</dd>
+    {% if page.area_km2 %}<dt>Area</dt><dd>{{ page.area_km2 }} km²{% if page.area_note %} <small>({{ page.area_note }})</small>{% endif %}</dd>{% endif %}
+    {% if page.population %}<dt>Population</dt><dd>{{ page.population }}{% if page.population_note %} <small>({{ page.population_note }})</small>{% endif %}</dd>{% endif %}
+    {% if page.established %}<dt>Established</dt><dd>{{ page.established }}</dd>{% endif %}
+    {% if page.seat %}<dt>Govt seat</dt><dd>{{ page.seat }}</dd>{% endif %}
+    {% if kids.size > 0 %}<dt>Areas</dt><dd>{% for k in kids %}<a href="{{ k.url | relative_url }}">{{ k.title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</dd>{% endif %}
+    {% if page.lat %}<dt>Centre</dt><dd>{{ page.lat }}, {{ page.lon }}{% if page.coords %} <em>({{ page.coords }})</em>{% endif %}</dd>{% endif %}
+  </dl>
+  {% if page.lat %}<div id="distmap" class="minimap" style="height:240px" data-lat="{{ page.lat }}" data-lon="{{ page.lon }}" data-slug="{{ me }}" data-level="{{ page.level }}" data-parent="{{ page.parent }}" data-zoom="{{ page.zoom | default: 11 }}" data-name="{{ page.title | escape }}" data-geo="{{ '/assets/data/districts.geojson' | relative_url }}"></div>{% endif %}
+</aside>
 {{ content }}
-{% assign dplaces = site.places | where: "district", page.slug %}
-{% if dplaces.size > 0 %}
-<h2>Places in this district ({{ dplaces.size }})</h2>
+{% if kids.size > 0 %}
+<h2>Neighbourhoods and areas ({{ kids.size }})</h2>
 <ul class="cols">
-{% for p in dplaces %}<li><a href="{{ p.url | relative_url }}">{{ p.name_en }}</a> <span class="zh">{{ p.name_zh }}</span> <span class="tag">{{ p.type }}</span></li>{% endfor %}
+{% for k in kids %}<li><a href="{{ k.url | relative_url }}">{{ k.title }}</a> <span class="zh">{{ k.title_zh }}</span> <span class="status status-{{ k.status }}">{{ k.status }}</span></li>{% endfor %}
 </ul>
+{% endif %}
+{% assign dplaces = "" | split: "" %}
+{% assign bigkids = "" | split: "" %}
+{% for k in kids %}{% assign kp = site.places | where: "district", k.slug %}{% if kp.size > 10 %}{% assign bigkids = bigkids | push: k %}{% endif %}{% endfor %}
+{% for p in site.places %}{% assign inkid = false %}{% for k in kids %}{% if k.slug == p.district %}{% assign inkid = true %}{% endif %}{% endfor %}{% assign inbig = false %}{% for k in bigkids %}{% if k.slug == p.district %}{% assign inbig = true %}{% endif %}{% endfor %}{% if p.district == me or inkid and inbig == false %}{% assign dplaces = dplaces | push: p %}{% endif %}{% endfor %}
+{% if dplaces.size > 0 or bigkids.size > 0 %}
+<h2>Places in {{ page.title }}{% if dplaces.size > 0 %} ({{ dplaces.size }}){% endif %}</h2>
+{% if dplaces.size > 0 %}<ul class="cols">
+{% for p in dplaces %}<li><a href="{{ p.url | relative_url }}">{{ p.name_en }}</a> <span class="zh">{{ p.name_zh }}</span> <span class="tag">{{ p.type }}</span>{% if p.district != me %} <small>· {{ p.district | capitalize }}</small>{% endif %}</li>{% endfor %}
+</ul>{% endif %}
+{% for k in bigkids %}{% assign kp = site.places | where: "district", k.slug %}<p>Plus <b>{{ kp.size }} places in <a href="{{ k.url | relative_url }}">{{ k.title }}</a></b>.</p>{% endfor %}
+{% endif %}
+{% if page.wanted and page.wanted.size > 0 %}
+<h2>Wanted pages for {{ page.title }}</h2>
+<ol class="wanted">
+{% for w in page.wanted %}<li><b>{{ w.title }}</b> <small>{{ w.hint }}</small> <a href="{{ site.repo }}/new/main/_places?filename={{ w.slug }}.md">✏️ write it</a></li>
+{% endfor %}
+</ol>
 {% endif %}
 {% include sources.html %}
 {% include bunnie-credit.html %}
 {% include meta-foot.html %}
 </article>
+{% if page.lat %}
+{% include leaflet.html %}
+<script src="{{ '/assets/js/distmap.js' | relative_url }}"></script>
+{% endif %}
