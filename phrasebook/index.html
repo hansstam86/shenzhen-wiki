@@ -1,0 +1,20 @@
+---
+layout: default
+title: Phrasebook
+---
+<h1>Point-to-translate phrasebook <span class="zh">指给他看</span></h1>
+<p class="lead">Show the 汉字 to the vendor. Tap <b>📱 Show to vendor</b> for full-screen characters. Search works in English, 汉字 and pinyin (tone marks optional).</p>
+<p>Four sets: {% for s in site.data.phrasebook_sets %}<a href="{{ '/phrasebook/' | append: s.key | append: '/' | relative_url }}">{{ s.title }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}. Source: <a href="{{ '/about/bunnie/' | relative_url }}">bunnie Huang's guide</a>. Missing a phrase? <a href="{{ '/contribute/' | relative_url }}">Add it by pull request</a> in <code>_data/phrasebook/</code>.</p>
+<div class="pb-tools">
+<input id="pb-q" class="pb-search" type="search" placeholder="Search English, 汉字 or pinyin…" autocomplete="off" aria-label="Search phrases">
+<div class="pb-count" id="pb-count"></div>
+<div class="pb-cats">{% for s in site.data.phrasebook_sets %}{% assign pb = site.data.phrasebook[s.key] %}{% for sec in pb.sections %}<a href="#{{ s.key }}-{{ sec.id }}">{{ sec.en }}</a>{% endfor %}{% endfor %}</div>
+</div>
+<div id="pb-show" role="dialog" aria-modal="true"><button class="close" type="button">✕ Close</button><div class="big"></div><div class="small"></div></div>
+{% for s in site.data.phrasebook_sets %}
+<h2 class="pb-set" style="margin-top:2.2rem">{{ s.title }} <span class="zh">{{ s.zh }}</span></h2>
+{% include phrasebook-set.html key=s.key %}
+{% endfor %}
+<script src="{{ '/assets/js/phrasebook.js' | relative_url }}"></script>
+{% assign bunnie = true %}
+<aside class="bunnie-credit"><p><b>Credit.</b> Adapted from <em>The Essential Guide to Electronics in Shenzhen</em> by Andrew ‘bunnie’ Huang (2016), <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, <a href="https://bunniefoo.com/bunnie/essential/essential-guide-shenzhen-web.pdf" rel="noopener">free PDF</a>. Changes: transcribed into structured data (English, 汉字, pinyin, notes), made searchable; notes kept as printed. Text only; illustrations not reproduced. Non-commercial content, same licence. <a href="{{ '/about/bunnie/' | relative_url }}">About</a>.</p></aside>

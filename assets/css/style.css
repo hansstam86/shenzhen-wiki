@@ -59,3 +59,30 @@ h1 .zh{color:var(--red);font-size:.85em;margin-left:.3rem}
 .dot.approx{border-style:dashed;border-color:#000}
 .legend{font-size:.85rem;color:var(--mute)}
 @media(max-width:640px){.infobox{float:none;width:auto;margin:0 0 1rem}.hero h1{font-size:1.6rem}h1{font-size:1.5rem}}
+/* bunnie credit box */
+.bunnie-credit{clear:both;margin:1.6rem 0 0;background:#f4f1e6;border:1px solid var(--line);border-left:4px solid var(--neon);padding:.6rem .9rem;font-size:.88rem;color:#444}
+.bunnie-credit p{margin:0}
+/* phrasebook */
+.pb-tools{position:sticky;top:0;z-index:5;background:var(--paper);padding:.5rem 0;border-bottom:1px solid var(--line)}
+.pb-search{width:100%;font-size:1.15rem;padding:.6rem .8rem;border:2px solid var(--ink);border-radius:6px}
+.pb-cats{display:flex;flex-wrap:wrap;gap:.35rem;margin:.5rem 0 0;font-size:.85rem}
+.pb-cats a{background:#f1eee4;border-radius:99px;padding:.15rem .6rem;text-decoration:none;color:var(--ink)}
+.pb-count{color:var(--mute);font-size:.85rem;margin:.3rem 0 0}
+.pb-sec{scroll-margin-top:7rem}
+.pb-group{font-size:.82rem;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;margin:.9rem 0 .2rem}
+.pb-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:.5rem}
+.pb-item{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.5rem .7rem}
+.pb-item .en{font-size:.92rem;color:#333}
+.pb-item .zh{display:block;font-size:2rem;line-height:1.25;margin:.1rem 0}
+.pb-item .py{display:block;font-style:italic;color:var(--mute);font-size:.9rem}
+.pb-item .nt{display:block;font-size:.8rem;color:#555;margin-top:.15rem}
+.pb-item button{margin-top:.4rem;background:var(--red);color:#fff;border:0;border-radius:4px;padding:.35rem .7rem;font-size:.85rem;cursor:pointer}
+.pb-item.nozh .zh{display:none}.pb-item.nozh button{display:none}
+.pb-item[hidden],.pb-sec[hidden],.pb-group[hidden]{display:none}
+.pb-values{font-size:.85rem;color:#444;word-break:break-word}
+#pb-show{position:fixed;inset:0;background:#000;color:#fff;z-index:100;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:1rem}
+#pb-show.on{display:flex}
+#pb-show .big{font-family:"Noto Sans SC","PingFang SC",sans-serif;font-weight:700;font-size:min(22vw,9rem);line-height:1.15;word-break:break-all}
+#pb-show .small{margin-top:1rem;font-size:1.3rem;color:#ccc}
+#pb-show .small i{display:block;color:#999;font-size:1rem}
+#pb-show .close{position:absolute;top:.8rem;right:.8rem;background:#fff;color:#000;border:0;border-radius:6px;padding:.6rem 1rem;font-size:1rem}

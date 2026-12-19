@@ -1,0 +1,5 @@
+{% if page.bunnie %}
+<aside class="bunnie-credit">
+<p><b>Credit.</b> Adapted from <em>The Essential Guide to Electronics in Shenzhen</em> by Andrew ‘bunnie’ Huang (2016), <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, <a href="https://bunniefoo.com/bunnie/essential/essential-guide-shenzhen-web.pdf" rel="noopener">free PDF</a>. Changes: {{ page.bunnie_changes | default: "reformatted for the web, merged with other sources" }}. Text only; the book's illustrations and maps are not reproduced. This page is therefore <b>non-commercial</b> content under the same licence. <a href="{{ '/about/bunnie/' | relative_url }}">About bunnie's guide</a>.</p>
+</aside>
+{% endif %}

@@ -10,7 +10,8 @@ This is a small, local, human wiki about Shenzhen, started with **Huaqiangbei (�
 - **Everything has Chinese names** (汉字 + pinyin), so you can show your phone to a taxi driver.
 - **We only write what we can source.** Uncertain things are marked *unverified* or left out. Stubs are marked as stubs.
 - **No private individuals.** Businesses and public places only.
-- **Licence:** content CC BY-SA 4.0, code MIT. Map data © OpenStreetMap contributors.
+- **Licence:** content CC BY-NC-SA 4.0, code MIT. Map data © OpenStreetMap contributors.
+  - **Why non-commercial?** This wiki includes material adapted from Andrew “bunnie” Huang’s *The Essential Guide to Electronics in Shenzhen*, which is CC BY-NC-SA 4.0. ShareAlike requires the same licence for derived content, so the wiki's text is non-commercial (no ads, no selling it). See [Thanks to bunnie]({{ '/about/bunnie/' | relative_url }}).
 
 Started by Hans Stam (20 years in Shenzhen), author of [The Hardest Hardware Lessons](https://thehardesthardwarelessons.com).
 

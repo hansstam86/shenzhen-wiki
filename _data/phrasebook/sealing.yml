@@ -1,0 +1,131 @@
+pdf_pages: "55-66"
+intro: "Point-to-Translate Guide: Sealing the Deal"
+sections:
+  - id: almost-right-size-and-mounting
+    en: "This sample is almost right, but I need something different. (size, mounting, packaging)"
+    zh: "这个样品基本上是我想要的，但是我还有一些不同的要求。"
+    py: ""
+    note: "Page 57. Lead-in: Do you have something like this but... 你有类似这个的产品吗，但是……"
+    phrases:
+      - {group: "Do you have something like this but... 你有类似这个的产品吗，但是……", en: "Do you have something like this but...", zh: "你有类似这个的产品吗，但是……", py: "", note: "No pinyin printed"}
+      - {group: "Size and weight", en: "smaller?", zh: "更小一点？", py: "gèng xiǎo yī diǎn?", note: ""}
+      - {group: "Size and weight", en: "bigger?", zh: "更大一点？", py: "gèng dà yī diǎn?", note: ""}
+      - {group: "Size and weight", en: "thinner?", zh: "更薄一点？", py: "gèng báo yī diǎn?", note: ""}
+      - {group: "Size and weight", en: "taller?", zh: "更高一点？", py: "gèng gāo yī diǎn?", note: ""}
+      - {group: "Size and weight", en: "longer?", zh: "更长一点？", py: "gèng zhǎng yī diǎn?", note: ""}
+      - {group: "Size and weight", en: "shorter?", zh: "更短一点？", py: "gèng duǎn yī diǎn?", note: ""}
+      - {group: "Size and weight", en: "heavier?", zh: "更重的？", py: "gèng zhòng de?", note: ""}
+      - {group: "Size and weight", en: "lighter?", zh: "更轻的？", py: "gèng qīng de?", note: ""}
+      - {group: "Size and weight", en: "thicker?", zh: "更厚一点？", py: "gèng hòu yī diǎn?", note: ""}
+      - {group: "Size and weight", en: "faster?", zh: "更快的？", py: "gèng kuài de?", note: ""}
+      - {group: "Size and weight", en: "slower?", zh: "更慢的？", py: "gèng màn de?", note: ""}
+      - {group: "Size and weight", en: "stronger?", zh: "更强的？", py: "gèng qiáng de?", note: ""}
+      - {group: "Mounting and packaging", en: "with surface mount feet?", zh: "表面贴片？", py: "biǎo miàn tiē piàn?", note: ""}
+      - {group: "Mounting and packaging", en: "with through hole pins?", zh: "带通孔插脚？", py: "dài tōng kǒng chā jiǎo?", note: ""}
+      - {group: "Mounting and packaging", en: "with alignment pins?", zh: "带定位销的？", py: "dài dìng wèi xiāo de?", note: ""}
+      - {group: "Mounting and packaging", en: "with surface mount signal wires, but through hole mounting feet?", zh: "带有表面贴片信号线，但是是直插件？", py: "dài yǒu biǎo miàn tiē piàn xìn hào xiàn, dàn shì shì zhí chā jiàn?", note: ""}
+      - {group: "Mounting and packaging", en: "in machine-assembly (reel/tube/tray) packaging?", zh: "用于机器组装的包装方式（如卷状/管状/托盘包装）？", py: "yòng yú jī qì zǔ zhuāng de bāo zhuāng fāng shì (rú juǎn zhuàng / guǎn zhuàng / tuō pán bāo zhuāng)?", note: ""}
+    values: []
+  - id: almost-right-features
+    en: "This sample is almost right, but I need something different. (features, color, price, plugs)"
+    zh: "这个样品基本上是我想要的，但是我还有一些不同的要求。"
+    py: ""
+    note: "Page 59. Lead-in: Do you have something like this but... 你有类似这个的产品吗，但是……"
+    phrases:
+      - {group: "Do you have something like this but... 你有类似这个的产品吗，但是……", en: "Do you have something like this but...", zh: "你有类似这个的产品吗，但是……", py: "", note: "No pinyin printed"}
+      - {group: "Electrical and appearance", en: "higher current?", zh: "电流更高的？", py: "diàn liú gèng gāo de?", note: ""}
+      - {group: "Electrical and appearance", en: "brighter?", zh: "更亮的？", py: "gèng liàng de?", note: ""}
+      - {group: "Electrical and appearance", en: "dimmer?", zh: "更暗的？", py: "gèng àn de?", note: ""}
+      - {group: "Electrical and appearance", en: "in a different color?", zh: "不同的颜色？", py: "bù tóng de yán sè?", note: ""}
+      - {group: "Electrical and appearance", en: "with self-blinking?", zh: "有自闪的？", py: "yǒu zì shǎn de?", note: ""}
+      - {group: "Electrical and appearance", en: "without self-blinking?", zh: "无自闪的？", py: "wú zì shǎn de?", note: ""}
+      - {group: "Electrical and appearance", en: "longer battery life?", zh: "电池寿命更长的？", py: "diàn chí shòu mìng gèng zhǎng de?", note: ""}
+      - {group: "Availability, price, quality", en: "in stock now?", zh: "有现货的？", py: "yǒu xiàn huò de", note: ""}
+      - {group: "Availability, price, quality", en: "cheaper?", zh: "更便宜的？", py: "gèng pián yí de?", note: ""}
+      - {group: "Availability, price, quality", en: "higher quality?", zh: "质量更好的？", py: "zhì liàng gèng hǎo de?", note: ""}
+      - {group: "Availability, price, quality", en: "in a retail box?", zh: "包装盒？", py: "bāo zhuāng hé?", note: ""}
+      - {group: "Voltage and plugs", en: "for use with 110V?", zh: "用于110V电压？", py: "yòng yú yāo yāo líng diàn yā?", note: ""}
+      - {group: "Voltage and plugs", en: "with a US-style plug?", zh: "带有美规电源插头？", py: "dài yǒu měi guī diàn yuán chā tóu?", note: ""}
+      - {group: "Voltage and plugs", en: "with an EU-style plug?", zh: "带有欧规电源插头？", py: "dài yǒu ōu guī diàn yuán chā tóu?", note: ""}
+    values: []
+  - id: packaging
+    en: Packaging
+    zh: 包装
+    py: bāo zhuāng
+    note: ""
+    phrases:
+      - {group: "Packaging 包装", en: "tape and reel", zh: "卷带装", py: "juǎn dài zhuāng", note: ""}
+      - {group: "Packaging 包装", en: "cut tape", zh: "散带装", py: "sǎn dài zhuāng", note: ""}
+      - {group: "Packaging 包装", en: "bulk", zh: "散装", py: "sǎn zhuāng", note: ""}
+      - {group: "Packaging 包装", en: "tube", zh: "管装", py: "guǎn zhuāng", note: ""}
+      - {group: "Packaging 包装", en: "tray", zh: "盘装", py: "pán zhuāng", note: ""}
+      - {group: "Packaging 包装", en: "retail box", zh: "盒子", py: "hé zi", note: ""}
+      - {group: "Packaging 包装", en: "shipping box", zh: "箱子", py: "xiāng zi", note: ""}
+      - {group: "Packaging 包装", en: "bag", zh: "袋子", py: "dài zi", note: ""}
+      - {group: "Packaging 包装", en: "ESD bag", zh: "防静电袋", py: "fáng jìng diàn dài", note: ""}
+      - {group: "Packaging 包装", en: "desiccant", zh: "干燥剂", py: "gān zào jì", note: ""}
+      - {group: "Packaging 包装", en: "cushioning", zh: "泡沫包装", py: "pào mò bāo zhuāng", note: ""}
+      - {group: "Packaging 包装", en: "make a handle out of tape", zh: "用胶带做一个手柄", py: "yòng jiāo dài zuò yí gè shǒu bǐng", note: ""}
+      - {group: "Packaging 包装", en: "vacuum seal", zh: "真空密封", py: "zhēn kōng mì fēng", note: ""}
+      - {group: "Packaging 包装", en: "packing tape", zh: "胶带", py: "jiāo dài", note: ""}
+      - {group: "Packaging 包装", en: "label", zh: "贴纸", py: "tiē zhǐ", note: ""}
+      - {group: "Packaging 包装", en: "No inventory", zh: "没现货", py: "méi xiàn huò", note: ""}
+      - {group: "Packaging 包装", en: "The factory can make more", zh: "需要生产", py: "xū yào shēng chǎn", note: ""}
+      - {group: "Packaging 包装", en: "It's not possible", zh: "不可能", py: "bù kě néng", note: ""}
+      - {group: "Packaging 包装", en: "It will take a while", zh: "需要时间", py: "xū yào shí jiān", note: ""}
+    values: []
+  - id: purchasing-and-ordering
+    en: Purchasing & Ordering
+    zh: 采购&订货
+    py: cǎi gòu dìng huò
+    note: ""
+    phrases:
+      - {group: "Purchasing & Ordering 采购&订货", en: "Is this new stock?", zh: "这是新的库存吗？", py: "zhè shì xīn de kù cún ma?", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "Is this refurbished?", zh: "这是二手的吗？", py: "zhè shì èr shǒu de ma?", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "Are you the manufacturer?", zh: "你们有工厂吗？", py: "nǐ men yǒu gōng chǎng ma?", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "I'm looking for top quality", zh: "给我最好的质量", py: "gěi wǒ zuì hǎo de zhì liàng", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "I'm looking for your cheapest", zh: "给我最便宜的", py: "gěi wǒ zuì piányí de", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "I'll take anything", zh: "任何可以用的", py: "rèn hé kěyǐ yòng de", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "What is the MOQ?", zh: "最少订货量是多少？", py: "zuì shǎo dìng huò liàng shì duō shǎo?", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "Can I have a sample please?", zh: "我能拿一个样品吗？", py: "wǒ néng ná yí gè yàng pǐn ma?", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "If I buy more is there a discount?", zh: "如果我买多点会有折扣吗？", py: "rú guǒ wǒ mǎi duō diǎn huì yǒu zhé kòu ma?", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "Is this part EOL?", zh: "这个已经停产了吗？", py: "zhè ge yǐ jīng tíng chǎn le ma?", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "Can you produce more?", zh: "你可以提供更多的吗？", py: "nǐ kě yǐ tí gōng gèng duō de ma?", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "Can you make this custom for me?", zh: "你可以为我订制这个吗？", py: "nǐ kě yǐ wéi wǒ dìng zhì zhè ge ma?", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "This store is", zh: "这店是", py: "zhè diàn shì", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "Wholesale", zh: "批发", py: "pī fā", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "Retail", zh: "零售", py: "líng shòu", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "Yes", zh: "是的", py: "shì de", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "No", zh: "不", py: "bù", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "Possible", zh: "可以", py: "kě yǐ", note: ""}
+      - {group: "Purchasing & Ordering 采购&订货", en: "Not possible", zh: "不可以", py: "bù kě yǐ", note: ""}
+    values: []
+  - id: shipping
+    en: Shipping
+    zh: 出货
+    py: chū huò
+    note: ""
+    phrases:
+      - {group: "Shipping 出货", en: "Do you have stock here in the market?", zh: "现在在市场上有库存吗？", py: "xiàn zài zài shì chǎng shàng yǒu kù cún ma?", note: ""}
+      - {group: "Shipping 出货", en: "I'll be back in a half hour to pick up the items", zh: "我在半个小时之内回来拿这些东西", py: "wǒ zài bàn gè xiǎo shí zhī nèi huí lái ná zhè xiē dōng xī", note: ""}
+      - {group: "Shipping 出货", en: "Do I need to leave a deposit?", zh: "我是否需要留下押金?", py: "wǒ shì fǒu xū yào liú xià yā jīn?", note: ""}
+      - {group: "Shipping 出货", en: "How much for shipping?", zh: "运费要多少钱？", py: "yùn fèi yào duō shǎo qián?", note: ""}
+      - {group: "Shipping 出货", en: "Can you ship to this address?", zh: "可以出货到这个地址吗？", py: "kě yǐ chū huò dào zhè ge dì zhǐ ma?", note: ""}
+      - {group: "Shipping 出货", en: "How long will it take?", zh: "要多长时间？", py: "yào duō cháng shí jiān?", note: ""}
+      - {group: "Shipping 出货", en: "It should arrive by... (delivery time)", zh: "这要在…抵达 (收货时间)", py: "zhè yào zài…dǐ dá (shōu huò shí jiān)", note: ""}
+      - {group: "Days and times", en: "today", zh: "今天", py: "jīn tiān", note: ""}
+      - {group: "Days and times", en: "tomorrow", zh: "明天", py: "míng tiān", note: ""}
+      - {group: "Days and times", en: "day after tmrw", zh: "后天", py: "hòu tiān", note: ""}
+      - {group: "Days and times", en: "next week", zh: "下个星期", py: "xià gè xīng qí", note: ""}
+      - {group: "Days and times", en: "next month", zh: "下个月", py: "xià gè yuè", note: ""}
+      - {group: "Days of the week", en: "Monday", zh: "星期一", py: "xīng qí yī", note: ""}
+      - {group: "Days of the week", en: "Tuesday", zh: "星期二", py: "xīng qí èr", note: ""}
+      - {group: "Days of the week", en: "Wednesday", zh: "星期三", py: "xīng qí sān", note: ""}
+      - {group: "Days of the week", en: "Thursday", zh: "星期四", py: "xīng qí sì", note: ""}
+      - {group: "Days of the week", en: "Friday", zh: "星期五", py: "xīng qí wǔ", note: ""}
+      - {group: "Days of the week", en: "Saturday", zh: "星期六", py: "xīng qí liù", note: ""}
+      - {group: "Days of the week", en: "Sunday", zh: "星期日", py: "xīng qí rì", note: ""}
+      - {group: "Contact details", en: "What is your phone number?", zh: "你的手机号是多少？", py: "nǐ de shǒu jī hào shì duō shǎo?", note: ""}
+      - {group: "Contact details", en: "What is your Wechat?", zh: "你的微信是什么？", py: "nǐ de wēi xìn shì shén me?", note: ""}
+      - {group: "Contact details", en: "What is your QQ?", zh: "你的QQ是多少？", py: "nǐ de QQ shì duō shǎo?", note: ""}
+    values: []

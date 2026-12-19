@@ -4,8 +4,10 @@ title: "Which floor sells what"
 title_zh: "哪一层卖什么"
 summary: "A rough floor map of the big buildings. Verify before you trust it."
 status: "basic"
+bunnie: true
+bunnie_changes: "added a 2016-vs-today comparison from the map notes; text-only"
 last_checked: "2026-12-19"
-sources: [{"title": "Cathay Pacific: Where to buy tech in Shenzhen (Jun 2026)", "url": "https://www.cathaypacific.com/cx/en_GB/inspiration/shopping/shenzhen-guide-huaqiangbei-electronics-market.html"}, {"title": "JingSourcing: Huaqiangbei Electronics Market guide", "url": "https://jingsourcing.com/b-huaqiangbei-electronics-market/"}, {"title": "Travel China Guide: Top 8 Shenzhen Electronics Malls", "url": "https://www.travelchinaguide.com/cityguides/guangdong/shenzhen-electronics-malls.htm"}]
+sources: [{"title": "Andrew bunnie Huang: The Essential Guide to Electronics in Shenzhen (2016, CC BY-NC-SA 4.0), free PDF", "url": "https://bunniefoo.com/bunnie/essential/essential-guide-shenzhen-web.pdf"}, {"title": "Cathay Pacific: Where to buy tech in Shenzhen (Jun 2026)", "url": "https://www.cathaypacific.com/cx/en_GB/inspiration/shopping/shenzhen-guide-huaqiangbei-electronics-market.html"}, {"title": "JingSourcing: Huaqiangbei Electronics Market guide", "url": "https://jingsourcing.com/b-huaqiangbei-electronics-market/"}, {"title": "Travel China Guide: Top 8 Shenzhen Electronics Malls", "url": "https://www.travelchinaguide.com/cityguides/guangdong/shenzhen-electronics-malls.htm"}]
 ---
 
 Floors shift as tenants change. This is a rough map from published guides. Where guides disagree, we say so.
@@ -31,6 +33,21 @@ Floors shift as tenants change. This is a rough map from published guides. Where
 | [SEG Communication Market](../../places/seg-communication-market/) | 2F–5F | phone accessories |
 | | 1F | walkie-talkies, smartwatches, small gadgets |
 | [Cyber Mart](../../places/cyber-mart/) | 1F–4F | phones / brand PCs / laptops / PC accessories + repair (address conflicts, see page) |
+
+## 2016 vs today
+bunnie's 2016 floor notes, next to the guides above. Where the numbers differ, floors have simply moved or the guides disagree; look at the directory board.
+
+| Building | 2016 (bunnie) | Today (guides above) |
+|---|---|---|
+| SEG Plaza / SEG Electronics Market | 1F–2F electronic components; upper floors consumer products and retail goods. | About 1–3 components, 3–6 PC parts, higher computer products and accessories. |
+| Duhui | 3F tools: soldering irons to BGA rework stations, test equipment, cases. | 4F test equipment and tools; 3F FPC/USB connectors and tactile switches. |
+| Yuanwang | 2F–3F phone commodity exchange (spot prices, trades by the dozen). | 3F new phones at wholesale; upper floors refurbished-phone trade; 1F used or new phones (guides disagree). |
+| Mingtong | Wholesale of locally made phones and imitations; ~25% of shops closed for renovation. | Phones and accessories (see its page). |
+| International LED market (2016, building unmatched) | 5F–6F LED lighting; ground floor components and accessories; upper floors the exception to "better prices upstairs". | Not matched. |
+| "Golconda building" (2016, unmatched) | 3F–4F overstock and second-hand LCD panels, 7-inch to 50-inch+. | Not matched. |
+| Block 10A phone-parts building (2016, unmatched) | 2F–3F wall-to-wall iPhone spare parts; "assume nothing is factory-new". | See [Phone repair and refurb](../phone-repair-and-refurb/). |
+
+Takeaway: the **rules of thumb survive** (components low in SEG, upstairs for better prices), the **floor numbers don't**. More in [Huaqiangbei in 2016](../huaqiangbei-2016-field-guide/).
 
 ## Rules of thumb
 - Components live low in SEG, PCs in the middle, accessories higher.
