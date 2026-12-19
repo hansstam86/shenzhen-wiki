@@ -11,6 +11,16 @@ title: Shenzhen Wiki
 
 <p>Anyone can edit. Every page has a <b>✏️ Edit this page</b> link that opens a pull request for you. No notability rules: if it helps someone find the right floor, exit or lunch, it belongs here.</p>
 
+<h2>Features</h2>
+<p>Longer reads on Shenzhen places that are a whole village or street devoted to one thing, or just historic and deeply local. <a href="{{ '/topics/one-village-one-product/' | relative_url }}">One village, one product →</a></p>
+<div class="cards">
+{% for d in site.districts %}{% if d.feature %}<a class="card" href="{{ d.url | relative_url }}"><b>{{ d.title }} <span class="zh">{{ d.title_zh }}</span></b><span>{{ d.feature_hook }}</span></a>{% endif %}{% endfor %}
+{% assign feats = site.places | where: "feature", true | sort: "name_en" %}
+{% for p in feats %}<a class="card" href="{{ p.url | relative_url }}"><b>{{ p.name_en }} <span class="zh">{{ p.name_zh }}</span></b><span>{{ p.feature_hook }}</span></a>
+{% endfor %}
+</div>
+<p><a href="{{ '/features/' | relative_url }}">All features →</a></p>
+
 <h2>Maps of every ___</h2>
 <div class="cards">
   <a class="card" href="{{ '/map/' | relative_url }}#type=market"><b>Every market</b><span>Electronics, phone and accessory markets</span></a>

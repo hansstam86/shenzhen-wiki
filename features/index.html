@@ -1,0 +1,14 @@
+---
+layout: default
+title: Features
+---
+<article class="article">
+<h1>Features <span class="zh">专题</span></h1>
+<p class="lead">Longer reads about Shenzhen places that are a whole village or street devoted to one thing, or that are historic, odd and deeply local. Start with the <a href="{{ '/topics/one-village-one-product/' | relative_url }}">"One village, one product" guide</a> to the pattern.</p>
+<div class="cards">
+{% assign feats = site.places | where: "feature", true | sort: "name_en" %}
+{% for d in site.districts %}{% if d.feature %}<a class="card" href="{{ d.url | relative_url }}"><b>{{ d.title }} <span class="zh">{{ d.title_zh }}</span></b><span>{{ d.feature_hook }}</span></a>{% endif %}{% endfor %}
+{% for p in feats %}{% unless p.feature_skip_index %}<a class="card" href="{{ p.url | relative_url }}"><b>{{ p.name_en }} <span class="zh">{{ p.name_zh }}</span></b><span>{{ p.feature_hook }}</span></a>{% endunless %}{% endfor %}
+</div>
+<p><a href="{{ '/map/' | relative_url }}#type=village">See them all on the map →</a></p>
+</article>

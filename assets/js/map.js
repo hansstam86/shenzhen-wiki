@@ -1,6 +1,6 @@
 (function () {
   var data = window.PLACES || [];
-  var COLORS = {market:'#e10b2d',tower:'#7a0016',mall:'#e68a00',street:'#0b7285',metro:'#1c4fd8',hotel:'#6f42c1',hostel:'#9b59b6',food:'#2f9e44',lost:'#555',other:'#888'};
+  var COLORS = {market:'#e10b2d',tower:'#7a0016',mall:'#e68a00',street:'#0b7285',metro:'#1c4fd8',hotel:'#6f42c1',hostel:'#9b59b6',food:'#2f9e44',lost:'#555',village:'#b5179e',other:'#888'};
   var map = L.map('bigmap', {scrollWheelZoom: true}).setView([22.5465, 114.0835], 16);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
