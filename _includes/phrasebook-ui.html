@@ -1,0 +1,7 @@
+<div class="pb-tools">
+<input id="pb-q" class="pb-search" type="search" placeholder="Search English, 汉字 or pinyin…" autocomplete="off" aria-label="Search phrases">
+<div class="pb-count" id="pb-count"></div>
+<div class="pb-cats">{% assign pbx = site.data.phrasebook[include.key] %}{% for sec in pbx.sections %}<a href="#{{ include.key }}-{{ sec.id }}">{{ sec.en }}</a>{% endfor %}</div>
+</div>
+<div id="pb-show" role="dialog" aria-modal="true"><button class="close" type="button">✕ Close</button><div class="big"></div><div class="small"></div></div>
+<script src="{{ '/assets/js/phrasebook.js' | relative_url }}"></script>

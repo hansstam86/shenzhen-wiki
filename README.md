@@ -25,6 +25,8 @@ Local preview (optional): `bundle exec jekyll serve --baseurl /shenzhen-wiki`.
 [hqb-routes](https://hansstam86.github.io/hqb-routes/) — a walking-route builder for Huaqiangbei.
 
 ## Licence
-Content: [CC BY-SA 4.0](LICENSE). Code (layouts, CSS, JS): MIT, see [LICENSE-CODE](LICENSE-CODE). Map data © OpenStreetMap contributors (ODbL).
+Content: [CC BY-NC-SA 4.0](LICENSE) (non-commercial, share-alike; see below). Code (layouts, CSS, JS): MIT, see [LICENSE-CODE](LICENSE-CODE). Map data © OpenStreetMap contributors (ODbL).
+
+**Why NC?** The wiki includes material adapted from Andrew “bunnie” Huang’s *The Essential Guide to Electronics in Shenzhen* (2016, CC BY-NC-SA 4.0). ShareAlike means the derived content must carry the same licence, so the wiki’s content is non-commercial: no ads, no selling it. Pages using that material carry a credit box. See [bunnie’s guide](https://hansstam86.github.io/shenzhen-wiki/about/bunnie/).
 
 Started by Hans Stam (20 years in Shenzhen).

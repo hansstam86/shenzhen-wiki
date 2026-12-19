@@ -1,0 +1,423 @@
+pdf_pages: 67-82
+intro: 'Point-to-Translate Guide: Getting Around. (PDF pages 68, 70, 72, 74, 76, 78, 80, 82 are blank; page 67 is the section cover showing the 女 / 男 toilet doors, transcribed under Output.)'
+sections:
+- id: taking-a-taxi
+  en: Taking a Taxi
+  zh: 搭乘出租车
+  py: dā chéng chū zū chē
+  note: Before leaving the hotel, ask the concierge for the hotel's name card. Show this to a taxi driver to get back. In general, taxi drivers cannot speak or read English. Many also have bad eyesight
+    (very farsighted from driving) so try to get a card with the address in a big font. The blue colored taxis are electric, and are not subject to a gas tax. The red colored taxis will tack on a couple
+    RMB to the fare to cover a gas tax that varies. If you have any doubts, ask for a "fa piao", or tax receipt, which forces the driver to justify any extra charges.
+  phrases:
+  - group: Taxi
+    en: Please give me the hotel's business card
+    zh: 请给我这酒店的名片
+    py: qǐng gěi wǒ zhè jiǔ diàn de míng piàn
+    note: ''
+  - group: Taxi
+    en: Take me to SEG plaza
+    zh: 请送我到赛格广场
+    py: qǐng sòng wǒ dào sài gé guǎng chǎng
+    note: ''
+  - group: Taxi
+    en: Take me to Hua Qiang Plaza Hotel
+    zh: 请送我到华强广场酒店
+    py: qǐng sòng wǒ dào huá qiáng guǎng chǎng jiǔ diàn
+    note: ''
+  - group: Taxi
+    en: Take me to Coco Park
+    zh: 请送我到购物公园
+    py: qǐng sòng wǒ dào gòu wù gōng yuán
+    note: ''
+  - group: Taxi
+    en: Take me to Futian border crossing
+    zh: 请送我到福田口岸
+    py: qǐng sòng wǒ dào fú tián kǒu àn
+    note: ''
+  - group: Taxi
+    en: Take me to Luohu border crossing
+    zh: 请送我到罗湖口岸
+    py: qǐng sòng wǒ dào luō hú kǒu àn
+    note: ''
+  - group: Taxi
+    en: Take me to Huanggang border crossing
+    zh: 请送我到皇岗口岸
+    py: qǐng sòng wǒ dào huáng gàng kǒu àn
+    note: ''
+  - group: Taxi
+    en: Take me to the Shenzhen Airport
+    zh: 请送我到深圳机场
+    py: qǐng sòng wǒ dào shēn zhèn jī chǎng
+    note: ''
+  - group: Taxi
+    en: Please give me a receipt.
+    zh: 请给我发票
+    py: qǐng gěi wǒ fā piào
+    note: Ask for a "fa piao", or tax receipt, which forces the driver to justify any extra charges.
+  values: []
+- id: taking-the-metro
+  en: Taking the Metro
+  zh: 搭乘地铁
+  py: dā chéng dì tiě
+  note: 'In recent years, the Shenzhen metro has developed to cover most of the city core. The best stops for the electronics market are Hua Qiang station on the Luobao (green) line, and Hua Qiang North
+    station on the Shekou (orange) line. Although crowded during rush hour, it''s typically faster to take the metro than to drive. The metro has adequate English signage to indicate stops, exits, and entrances,
+    so perhaps the only two questions to ask are "where is the nearest metro station", and "where to get a pre-paid metro card". A pre-paid card will cost about 100RMB, and it typically comes with an initial
+    balance. The amount varies depending on how fancy the card is - vanity cards may come with zero initial credit. The card is well worth it: vending machines for one-time use tokens take only coins and
+    5 RMB notes, and are fussy and slow to use. Most stations have automated machines that can add value and check balance on metro cards.'
+  phrases:
+  - group: Metro
+    en: Where is the nearest metro station?
+    zh: 最近的地铁站在哪里？
+    py: zuì jìn de dì dì tiě zhàn zài nǎ lǐ?
+    note: ''
+  - group: Metro
+    en: Where can I buy a SZ metro card?
+    zh: 在哪里可以购买深圳通？
+    py: zài nǎ lǐ kě yǐ gòu mǎi shēn zhèn tōng?
+    note: ''
+  values: []
+- id: buying-a-sim-card
+  en: Buying a SIM Card
+  zh: 买手机号
+  py: mǎi shǒu jī hào
+  note: ''
+  phrases:
+  - group: Buying a SIM Card
+    en: Where can I buy a prepaid SIM card with data?
+    zh: 在哪里可以买到手机号码?
+    py: zài nǎ lǐ kě yǐ mǎi dào shǒu jī hào mǎ?
+    note: ''
+  - group: Buying a SIM Card
+    en: I will only use the SIM in Shenzhen.
+    zh: 我只需要在深圳用这张手机号
+    py: wǒ zhǐ xū yào zài shēn zhèn yòng zhè zhāng shǒu jī hào
+    note: ''
+  - group: Buying a SIM Card
+    en: I need a SIM that can work in SZ and HK.
+    zh: 我需要一个在深圳和香港都可以用的手机号
+    py: wǒ xū yào yīgè zài shēn zhèn hé xiāng gǎng dū kěyǐ yòng de shǒu jī hào
+    note: ''
+  - group: Buying a SIM Card
+    en: I need a SIM that can work all over China.
+    zh: 我需要一个在整个中国都可以用的手机号
+    py: wǒ xū yào yī gè zài zhěng gè zhōng guó dū kě yǐ yòng de shǒu jī hào
+    note: ''
+  - group: Buying a SIM Card
+    en: I will be here less than 1 month.
+    zh: 我呆在这里不会超过1个月
+    py: wǒ dāi zài zhè lǐ bù huì chāo guò yī gè yuè
+    note: ''
+  - group: Buying a SIM Card
+    en: I will be here less than 1 week.
+    zh: 我呆在这里不会超过1周
+    py: wǒ dāi zài zhè lǐ bù huì chāo guò yī zhōu
+    note: ''
+  - group: Buying a SIM Card
+    en: I need a plan with at least 1G of data.
+    zh: 我需要至少1G的上网流量
+    py: wǒ xū yào zhì shǎo yī G de shàng wǎng liú liàng
+    note: ''
+  - group: Buying a SIM Card
+    en: I only need data, not voice.
+    zh: 我只需要上网流量，不需要带通话功能的
+    py: wǒ zhǐ xū yào shàng wǎng liú liàng, bù xū yào dài tōng huà gōng néng de
+    note: ''
+  - group: Buying a SIM Card
+    en: I need data and voice.
+    zh: 我需要带通话功能和上网流量的
+    py: wǒ xū yào dài tōng huà gōng néng hé shàng wǎng liú liàng de
+    note: ''
+  - group: Phone unlocking
+    en: My phone is unlocked.
+    zh: 我的手机已经解锁
+    py: wǒ de shǒu jī yǐ jīng jiě suǒ
+    note: ''
+  - group: Phone unlocking
+    en: My phone is locked.
+    zh: 我的手机锁住了
+    py: wǒ de shǒu jī suǒ zhù le
+    note: ''
+  - group: Phone unlocking
+    en: Can you unlock my phone?
+    zh: 请问可以帮我把手机解锁吗？
+    py: qǐng wèn kě yǐ bāng wǒ bǎ shǒu jī jiě suǒ ma?
+    note: ''
+  - group: Phone unlocking
+    en: I don't know if my phone is unlocked.
+    zh: 我不知道我的手机是否已经解锁
+    py: wǒ bù zhī dào wǒ de shǒu jī shì fǒu yǐ jīng jiě suǒ
+    note: ''
+  values: []
+- id: topping-up-your-sim
+  en: Topping up your SIM
+  zh: 为手机号码充值
+  py: wèi shǒu jī hào mǎ chōng zhí
+  note: Pre-paid high speed data SIM cards are available in China, which can be used with an unlocked GSM phone. Unfortunately most US phones are locked, so check with your carrier prior to travel about
+    unlocking your phone. There are many strategies for getting SIM cards, from buying cards in English-speaking HK that work in SZ, to buying China Mobile or China Unicom cards. I've only used China Unicom
+    myself. At the time of writing, just after the Futian Border crossing after clearing customs, there is an official China Unicom booth selling cards that usually has English speaking staff. When buying
+    top-up cards or SIM cards outside of official stores, be sure to activate or test the product in front of the person who sold the card. After leaving, the dealer will typically not honor any refunds
+    or exchanges, and it's not unheard of to find fake or relabelled cards (e.g. 50 RMB cards marked up to 100RMB, 100 MB plans sold as 3GB plans, etc.). Unfortunately the plans often have complex rules,
+    such as peak vs. off-peak usage, special codes to text in for activating service options, and billing rates that change dynamically depending on the city you're in. It's difficult even for locals to
+    keep up with the complex rules attached to most plans. Fortunately, since the cards are pre-paid, any liability is limited to the stored value on the card, and you can top up anytime.
+  phrases:
+  - group: Topping up
+    en: Can you help me activate the high speed data plan?
+    zh: 请问可以帮我把这张手机卡开通4G上网流量套餐吗？
+    py: qǐng wèn kěyǐ bāng wǒ bǎ zhè zhāng shǒu jī kǎ kāi tōng 4G shàng wǎng liú liàng tào cān ma?
+    note: ''
+  - group: Topping up
+    en: What number do I text to check my balance?
+    zh: 请问发送编辑什么信息可以查询到我的手机卡上的余额？
+    py: qǐng wèn fā sòng biān jí shén me xìn xī kě yǐ chá xún dào wǒ de shǒu jī kǎ shàng de yú é?
+    note: ''
+  - group: Topping up
+    en: Can you help me top up the balance on my SIM?
+    zh: 请问可以帮我的手机卡充值吗？
+    py: qǐng wèn kě yǐ bāng wǒ de shǒu jī kǎ chōng zhí ma?
+    note: ''
+  - group: Topping up
+    en: Can I buy a pre-paid top up card?
+    zh: 请问我可以买一张手机充值卡吗？
+    py: qǐng wèn wǒ kě yǐ mǎi yī zhāng shǒu jī chōng zhí kǎ ma?
+    note: ''
+  - group: Topping up
+    en: What number do I call to top up the phone?
+    zh: 请问通过拨打哪个号码可以进行手机卡充值？
+    py: qǐng wèn tōng guò bō dǎ nǎ ge hào mǎ kě yǐ jìn xíng shǒu jī kǎ chōng zhí?
+    note: ''
+  values: []
+- id: survival-phrases-input
+  en: 'A Few Survival Phrases: Input'
+  zh: ''
+  py: ''
+  note: ''
+  phrases:
+  - group: Restaurant
+    en: Do you have a menu with pictures?
+    zh: 请问你有带图片的菜单吗？
+    py: qǐng wèn nǐ yǒu dài tú piàn de cài dān ma?
+    note: ''
+  - group: Restaurant
+    en: Do you have an English menu?
+    zh: 请问你有英文的菜单吗？
+    py: qǐng wèn nǐ yǒu yīng wén de cài dān ma?
+    note: ''
+  - group: Restaurant
+    en: I'll order whatever you recommend.
+    zh: 我会点你推荐的食物
+    py: wǒ huì diǎn nǐ tuī jiàn de shí wù
+    note: ''
+  - group: Restaurant
+    en: Can I have napkins?
+    zh: 可以给我干纸巾吗？
+    py: kě yǐ gěi wǒ gàn zhǐ jīn ma?
+    note: ''
+  - group: Restaurant
+    en: Can I have the check please?
+    zh: 请问可以把帐单给我看一下吗？
+    py: qǐng wèn kě yǐ bǎ zhàng dān gěi wǒ kàn yī xià ma?
+    note: ''
+  - group: Restaurant
+    en: Can I have a receipt?
+    zh: 可以给我收据吗？
+    py: kě yǐ gěi wǒ shōu jù ma?
+    note: ''
+  - group: Restaurant
+    en: I can eat spicy.
+    zh: 我能吃辣
+    py: wǒ néng chī là
+    note: ''
+  - group: Restaurant
+    en: I cannot eat spicy.
+    zh: 我不能吃辣
+    py: wǒ bù néng chī là
+    note: ''
+  - group: Restaurant
+    en: Can you please turn up the aircon?
+    zh: 请问你能把空调开大一点吗？
+    py: qǐng wèn nǐ néng bǎ kōng diào kāi dà yī diǎn ma?
+    note: ''
+  - group: Drinks
+    en: May I have a....
+    zh: 我想要...
+    py: wǒ xiǎng yào...
+    note: ''
+  - group: Drinks
+    en: bottled water
+    zh: 瓶装水
+    py: píng zhuāng shuǐ
+    note: ''
+  - group: Drinks
+    en: soda drink
+    zh: 苏打水
+    py: sū dǎ shuǐ
+    note: ''
+  - group: Drinks
+    en: tea
+    zh: 茶
+    py: chá
+    note: ''
+  - group: Drinks
+    en: coffee
+    zh: 咖啡
+    py: kā fēi
+    note: ''
+  - group: Drinks
+    en: beer
+    zh: 啤酒
+    py: pí jiǔ
+    note: ''
+  - group: Drinks
+    en: I'd like my beer cold.
+    zh: 我想要冰冻啤酒
+    py: wǒ xiǎng yào bīng dòng pí jiǔ
+    note: ''
+  - group: Drinks
+    en: Can I have ice to put in my beer?
+    zh: 请问可以给我一些冰块放进啤酒里吗？
+    py: qǐng wèn kě yǐ gěi wǒ yī xiē bīng kuài fàng jìn pí jiǔ lǐ ma?
+    note: ''
+  values: []
+- id: survival-phrases-output
+  en: 'A Few Survival Phrases: Output'
+  zh: ''
+  py: ''
+  note: 'Those with strict or picky diets would do best not to leave the tourist districts. Locals will eat anything, and they want to share their delicious heritage with guests. It might seem like good
+    sport to find creative ways to force a particular cultural perspective upon the locals, but it can come off as impolite or rude. Hygiene in China can also be challenging, particularly outside the tourist
+    districts. Locals prefer squatting toilets; they consider toilet seats to be unsanitary. Local bathrooms also don''t stock toilet paper, so carry a packet of tissues around to be safe. The plumbing
+    is also quite bad in most buildings, so used toilet paper is tossed in a bin next to the toilet, and not to be flushed. Soap is rarely found at the sink outside local toilets (if there is a sink). It
+    doesn''t hurt to travel with a bottle of hand sanitizer at all times. To avoid Montezuma''s revenge, keep that in mind when ordering food: perhaps go for the cooked vegetables over the raw salad?'
+  phrases:
+  - group: Toilet
+    en: Where is the toilet?
+    zh: 请问哪里有洗手间？
+    py: qǐng wèn nǎ li yǒu xǐ shǒu jiān?
+    note: ''
+  - group: Toilet
+    en: Is there a Western-style toilet?
+    zh: 请问这里有带西式马桶的厕所吗？
+    py: qǐng wèn zhè li yǒu dài xī shì mǎ tǒng de cè suǒ ma?
+    note: ''
+  - group: Toilet
+    en: May I have some toilet paper?
+    zh: 请问可以给我一些纸巾吗？
+    py: qǐng wèn kě yǐ gěi wǒ yī xiē zhǐ jīn ma?
+    note: ''
+  - group: Toilet
+    en: Men's
+    zh: 男
+    py: nán
+    note: ''
+  - group: Toilet
+    en: Women's
+    zh: 女
+    py: nǚ
+    note: ''
+  values: []
+- id: money
+  en: Money
+  zh: ''
+  py: ''
+  note: The general rule in China is that cash is king. Expect to pay everything in cash - even if it's thousands of dollars worth of goods. Don't worry, that inch-thick pile of currency is small compared
+    to what the little old ladies are carrying. Also, unlike the US, China doesn't have civil forfeiture, so nobody worries about the police seizing cash simply because they are packing a fat stack. Since
+    most locals have no need for foreign-card ATMs or money changers, don't be surprised if nobody seems to know where one is. There are districts and malls that cater to foreigners. They will take credit
+    cards, but they also tend to be pricier and more upscale.
+  phrases:
+  - group: Money
+    en: This place only accepts cash.
+    zh: 这里只接受现金
+    py: zhè lǐ zhǐ jiē shòu xiàn jīn
+    note: ''
+  - group: Money
+    en: We can only accept Chinese bank cards.
+    zh: 这里只接受中国的银行卡
+    py: zhè lǐ zhǐ jiē shòu zhōng guó de yín háng kǎ
+    note: ''
+  - group: Money
+    en: This ATM only works with Chinese cards.
+    zh: 这个自动取款机只接受中国的银行卡
+    py: zhè ge zì dòng qǔ kuǎn jī zhǐ jiē shòu zhōng guó de yín háng kǎ
+    note: ''
+  - group: Money
+    en: Is there a money changer nearby?
+    zh: 这里附近有没有可以兑换外币的地方？
+    py: zhè lǐ fù jìn yǒu méi yǒu kě yǐ duì huàn wài bì dì dì fāng?
+    note: ''
+  - group: Money
+    en: Is there an ATM that accepts foreign cards nearby?
+    zh: 这里附近有没有可以用外国银行卡的自动取款机？
+    py: zhè lǐ fù jìn yǒu méi yǒu kě yǐ yòng wài guó yín háng kǎ de zì dòng qǔ kuǎn jī?
+    note: ''
+  - group: Money
+    en: Can you accept Visa credit cards?
+    zh: 请问你接受维萨信用卡吗？
+    py: qǐng wèn nǐ jiē shòu wéi sà xìn yòng kǎ ma?
+    note: ''
+  - group: Money
+    en: Can you accept Mastercard credit cards?
+    zh: 请问你接受万事达信用卡吗？
+    py: qǐng wèn nǐ jiē shòu wàn shì dá xìn yòng kǎ ma?
+    note: ''
+  values: []
+- id: getting-to-the-border
+  en: Getting to the border
+  zh: 去口岸
+  py: qù kǒu àn
+  note: 'From bunnie''s ''Getting To Shenzhen, and Back Again'' chapter (p. 93). Border-crossing hours and options have changed since 2016: see the Getting to Shenzhen topic.'
+  phrases:
+  - group: ''
+    en: Take me to Futian border crossing
+    zh: 请送我到福田口岸
+    py: qǐng sòng wǒ dào fú tián kǒu àn
+    note: ''
+  - group: ''
+    en: Take me to Luohu border crossing
+    zh: 请送我到罗湖口岸
+    py: qǐng sòng wǒ dào luō hú kǒu àn
+    note: ''
+  - group: ''
+    en: Take me to Huanggang border crossing
+    zh: 请送我到皇岗口岸
+    py: qǐng sòng wǒ dào huáng gàng kǒu àn
+    note: ''
+  - group: ''
+    en: Take me to the Shenzhen Airport
+    zh: 请送我到深圳机场
+    py: qǐng sòng wǒ dào shēn zhèn jī chǎng
+    note: ''
+  - group: ''
+    en: Where is the shuttle to HK Airport?
+    zh: 请问在哪里可以坐车去香港机场?
+    py: qǐng wèn zài nǎ lǐ kě yǐ zuò chē qù xiāng gǎng jī chǎng?
+    note: ''
+  - group: ''
+    en: I need a yellow immigration form
+    zh: 我需要黄色的移民申请表
+    py: wǒ xū yào huáng sè de yí mín shēn qǐng biǎo
+    note: The yellow paper form is from 2016; since 20 Nov 2025 foreigners can fill an online arrival card instead.
+- id: market-map
+  en: Market map phrases
+  zh: 市场地图
+  py: shì chǎng dì tú
+  note: Printed on each blank copy of the market map in the book (pp. 103–121).
+  phrases:
+  - group: ''
+    en: Where am I? Please point on the map.
+    zh: 我现在在哪里？请指出在这张地图上
+    py: ''
+    note: Pinyin not printed in the book.
+  - group: ''
+    en: Sorry, I don't know where we are.
+    zh: 对不起, 我不知道我们在哪里
+    py: ''
+    note: Pinyin not printed in the book.
+  - group: ''
+    en: May I have your business card
+    zh: 请给我您的名片
+    py: ''
+    note: Pinyin not printed in the book.
+  - group: ''
+    en: Please mark your stall on this map
+    zh: 请标记您的货摊在这地图
+    py: ''
+    note: Pinyin not printed in the book.

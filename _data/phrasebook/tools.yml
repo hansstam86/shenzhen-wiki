@@ -1,0 +1,562 @@
+---
+pdf_pages: 45-54
+intro: ''
+sections:
+- id: tools
+  en: Tools
+  zh: 工具
+  py: gōng jù
+  note: ''
+  phrases:
+  - group: Tools 工具
+    en: soldering iron
+    zh: 烙铁
+    py: lào tiě
+    note: ''
+  - group: Tools 工具
+    en: solder
+    zh: 焊锡
+    py: hàn xí
+    note: ''
+  - group: Tools 工具
+    en: lead free
+    zh: 无铅
+    py: wú qiān
+    note: ''
+  - group: Tools 工具
+    en: with lead
+    zh: 有铅
+    py: yǒu qiān
+    note: ''
+  - group: Tools 工具
+    en: flux
+    zh: 助焊剂
+    py: zhù hàn jì
+    note: ''
+  - group: Tools 工具
+    en: desoldering braid
+    zh: 吸锡编带
+    py: xī xī biān dài
+    note: ''
+  - group: Tools 工具
+    en: tweezers
+    zh: 镊子
+    py: niè zi
+    note: ''
+  - group: Tools 工具
+    en: pliers
+    zh: 钳子
+    py: qián zi
+    note: ''
+  - group: Tools 工具
+    en: wire cutters
+    zh: 剪钳
+    py: jiǎn qián
+    note: ''
+  - group: Tools 工具
+    en: wire strippers
+    zh: 剥线钳
+    py: bō xiàn qián
+    note: ''
+  - group: Tools 工具
+    en: copper tape
+    zh: 铜带
+    py: tóng dài
+    note: ''
+  - group: Tools 工具
+    en: multimeter
+    zh: 万用表
+    py: wàn yòng biǎo
+    note: ''
+  - group: Tools 工具
+    en: oscilloscope
+    zh: 示波镜
+    py: shì bō jìng
+    note: ''
+  - group: Tools 工具
+    en: calipers
+    zh: 卡尺
+    py: kǎ chǐ
+    note: ''
+  - group: Tools 工具
+    en: digital calipers
+    zh: 数显卡尺
+    py: shù xiǎn kǎ chǐ
+    note: ''
+  - group: Tools 工具
+    en: ruler
+    zh: 直尺
+    py: zhí chǐ
+    note: ''
+  - group: Tools 工具
+    en: microscope
+    zh: 显微镜
+    py: xiǎn wéi jìng
+    note: ''
+  - group: Tools 工具
+    en: magnifying lens
+    zh: 放大镜
+    py: fàng dà jìng
+    note: ''
+  - group: Tools 工具
+    en: magnet
+    zh: 磁铁
+    py: cí tiě
+    note: ''
+  - group: Tools 工具
+    en: battery
+    zh: 电池
+    py: diàn chí
+    note: ''
+  - group: Tools 工具
+    en: lithium ion battery
+    zh: 锂离子电池
+    py: lǐ lí zǐ diàn chí
+    note: ''
+  - group: Tools 工具
+    en: protection circuit
+    zh: 保护电路
+    py: bǎo hù diàn lù
+    note: ''
+  - group: Tools 工具
+    en: test jig
+    zh: 测试治具
+    py: cè shì zhì jù
+    note: ''
+  - group: Tools 工具
+    en: power strip
+    zh: "(几插)延长线"
+    py: "(jǐ chā) yán cháng xiàn"
+    note: ''
+  - group: Tools 工具
+    en: battery charger
+    zh: 电池充电器
+    py: diàn chí chōng diàn qì
+    note: ''
+  values: []
+- id: tools-mechanical
+  en: Tools & Mechanical
+  zh: 工具 & 机械
+  py: gōng jù & jī xiè
+  note: ''
+  phrases:
+  - group: Tools & Mechanical 工具 & 机械
+    en: wrench
+    zh: 扳手
+    py: bān shǒu
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: drill
+    zh: 钻头
+    py: zuàn tóu
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: bolt
+    zh: 螺栓
+    py: luó shuān
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: nut
+    zh: 螺母
+    py: luó mǔ
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: washer
+    zh: 垫圈
+    py: diàn quān
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: screwdriver
+    zh: 螺丝刀
+    py: luó sī dāo
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: screw
+    zh: 螺丝钉
+    py: luó sī dīng
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: flat head
+    zh: 平头
+    py: píng tóu
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: socket cap
+    zh: 圆柱头
+    py: yuán zhù tóu
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: button head
+    zh: 半圆头
+    py: bàn yuán tóu
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: phillips
+    zh: 十字头
+    py: shí zì tóu
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: slotted
+    zh: 一字头
+    py: yī zì tóu
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: torx
+    zh: 梅花头
+    py: méi huā tou
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: pentalobular
+    zh: 五角星头
+    py: iPhone luó sī
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: hex socket cap
+    zh: 圆柱头内六角头
+    py: yuán zhù tóu nèi liù jiǎo tóu
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: motor
+    zh: 马达
+    py: mǎ dá
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: servo
+    zh: 伺服器
+    py: sì fú qì
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: leadscrew
+    zh: 丝杆
+    py: sī gǎn
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: bushing
+    zh: 套管
+    py: tào guǎn
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: anti-backlash nut
+    zh: 消隙螺母
+    py: xiāo xì luó mǔ
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: shaft
+    zh: 轴
+    py: zhóu
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: knob
+    zh: 把手
+    py: bǎ shǒu
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: switch
+    zh: 开关
+    py: kāi guān
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: pushbutton
+    zh: 按钮开关
+    py: àn niǔ kāi guān
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: tact switch
+    zh: 触动开关
+    py: chù dòng kāi guān
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: rocker switch
+    zh: 摇臂开关
+    py: yáo bì kāi guān
+    note: ''
+  - group: Tools & Mechanical 工具 & 机械
+    en: slide switch
+    zh: 滑动开关
+    py: huá dòng kāi guān
+    note: ''
+  values: []
+- id: materials
+  en: Materials
+  zh: 材质
+  py: cái zhì
+  note: ''
+  phrases:
+  - group: Materials 材质
+    en: aluminum
+    zh: 铝
+    py: lǚ
+    note: ''
+  - group: Materials 材质
+    en: steel
+    zh: 钢
+    py: gāng
+    note: ''
+  - group: Materials 材质
+    en: stainless steel
+    zh: 不锈钢
+    py: bù xiù gāng
+    note: ''
+  - group: Materials 材质
+    en: titanium
+    zh: 钛
+    py: tài
+    note: ''
+  - group: Materials 材质
+    en: chrome
+    zh: 铬
+    py: gè
+    note: ''
+  - group: Materials 材质
+    en: bronze
+    zh: 青铜
+    py: qīng tóng
+    note: ''
+  - group: Materials 材质
+    en: copper
+    zh: 铜
+    py: tóng
+    note: ''
+  - group: Materials 材质
+    en: tin
+    zh: 锡
+    py: xī
+    note: ''
+  - group: Materials 材质
+    en: lead
+    zh: 铅
+    py: qiān
+    note: ''
+  - group: Materials 材质
+    en: lead-free
+    zh: 无铅
+    py: wú qiān
+    note: ''
+  - group: Materials 材质
+    en: gold
+    zh: 金
+    py: jīn
+    note: ''
+  - group: Materials 材质
+    en: silver
+    zh: 银
+    py: yín
+    note: ''
+  - group: Materials 材质
+    en: platinum
+    zh: 铂
+    py: bó
+    note: ''
+  - group: Materials 材质
+    en: wood
+    zh: 木
+    py: mù
+    note: ''
+  - group: Materials 材质
+    en: ceramic
+    zh: 陶瓷
+    py: táo cí
+    note: ''
+  - group: Materials 材质
+    en: tantalum
+    zh: 钽
+    py: tǎn
+    note: ''
+  - group: Materials 材质
+    en: aluminum electrolytic
+    zh: 铝电解
+    py: lǚ diàn jiě
+    note: ''
+  - group: Materials 材质
+    en: carbon
+    zh: 碳
+    py: tàn
+    note: ''
+  - group: Materials 材质
+    en: plastic
+    zh: 塑胶
+    py: sù jiāo
+    note: ''
+  - group: Materials 材质
+    en: epoxy
+    zh: 环氧树脂
+    py: huán yǎng shù zhī
+    note: ''
+  - group: Materials 材质
+    en: superglue
+    zh: 强力胶
+    py: qiáng lì jiāo
+    note: ''
+  - group: Materials 材质
+    en: glue
+    zh: 胶水
+    py: jiāo shuǐ
+    note: ''
+  - group: Materials 材质
+    en: fiberglass
+    zh: 玻璃纤维
+    py: bō li xiān wéi
+    note: ''
+  - group: Materials 材质
+    en: carbon fiber
+    zh: 碳纤维
+    py: tàn xiān wéi
+    note: ''
+  - group: Materials 材质
+    en: PCB
+    zh: 电路板
+    py: diàn lù bǎn
+    note: ''
+  - group: Materials 材质
+    en: flex PCB
+    zh: 软板
+    py: ruǎn bǎn
+    note: ''
+  - group: Materials 材质
+    en: rigid PCB
+    zh: 硬板
+    py: yìng bǎn
+    note: ''
+  - group: Finishing 表面处理
+    en: plating
+    zh: 电镀
+    py: diàn dù
+    note: ''
+  - group: Finishing 表面处理
+    en: anodization
+    zh: 阳极氧化
+    py: yáng jí yǎng huà
+    note: ''
+  - group: Finishing 表面处理
+    en: powder coating
+    zh: 粉末涂料
+    py: fěn mò tú liào
+    note: ''
+  - group: Finishing 表面处理
+    en: painting
+    zh: 涂装
+    py: tú zhuāng
+    note: ''
+  values: []
+- id: injection-molding
+  en: Injection Molding
+  zh: 注塑模
+  py: zhù sù mó
+  note: ''
+  phrases:
+  - group: Common terms 常用术语
+    en: tool / mold
+    zh: 模具
+    py: mó jù
+    note: ''
+  - group: Common terms 常用术语
+    en: mold base
+    zh: 模胚
+    py: mó pēi
+    note: ''
+  - group: Common terms 常用术语
+    en: parting line
+    zh: 分型线
+    py: fēn xíng xiàn
+    note: ''
+  - group: Common terms 常用术语
+    en: tonnage
+    zh: 吨位
+    py: dùn wèi
+    note: ''
+  - group: Common terms 常用术语
+    en: die casting
+    zh: 拉模铸造
+    py: lā mó zhù zào
+    note: ''
+  - group: Common terms 常用术语
+    en: ejector pin
+    zh: 顶针
+    py: dǐng zhēn
+    note: ''
+  - group: Common terms 常用术语
+    en: slider
+    zh: 滑块
+    py: huá kuài
+    note: ''
+  - group: Common terms 常用术语
+    en: lifter
+    zh: 斜顶
+    py: xié dǐng
+    note: ''
+  - group: Common terms 常用术语
+    en: gate
+    zh: 入水口
+    py: rù shuǐ kǒu
+    note: ''
+  - group: Common terms 常用术语
+    en: runner
+    zh: 分流道
+    py: fēn liú dào
+    note: ''
+  - group: Common terms 常用术语
+    en: hot runner
+    zh: 热流道
+    py: rè liú dào
+    note: ''
+  - group: Common terms 常用术语
+    en: sprue
+    zh: 主流道
+    py: zhǔ liú dào
+    note: ''
+  - group: Defects 常见不良
+    en: ejector mark
+    zh: 顶针印
+    py: dǐng zhēn yìn
+    note: ''
+  - group: Defects 常见不良
+    en: sink mark
+    zh: 缩水
+    py: suō shuǐ
+    note: ''
+  - group: Defects 常见不良
+    en: knit line
+    zh: 分模线
+    py: fēn mó xiàn
+    note: ''
+  - group: Defects 常见不良
+    en: flow line
+    zh: 气纹
+    py: qì wén
+    note: ''
+  - group: Defects 常见不良
+    en: warpage
+    zh: 变形
+    py: biàn xíng
+    note: ''
+  - group: Defects 常见不良
+    en: scratch
+    zh: 刮花
+    py: guā huā
+    note: ''
+  - group: Defects 常见不良
+    en: discoloration
+    zh: 变色
+    py: biàn sè
+    note: ''
+  - group: Defects 常见不良
+    en: wrong color
+    zh: 颜色错误
+    py: yán sè cuò wù
+    note: ''
+  - group: Other 其他
+    en: draft angle
+    zh: 拔模斜度
+    py: bá mó xié dù
+    note: ''
+  - group: Other 其他
+    en: mirror finish
+    zh: 镜面加工
+    py: jìng miàn jiā gōng
+    note: ''
+  - group: Other 其他
+    en: satin finish
+    zh: 抛光处理
+    py: pāo guāng chǔ lǐ
+    note: ''
+  values: []

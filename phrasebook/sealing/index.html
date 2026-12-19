@@ -1,0 +1,13 @@
+---
+layout: default
+title: "Phrasebook: Sealing the Deal"
+bunnie: true
+bunnie_changes: "transcribed into structured data (English, 汉字, pinyin, notes), made searchable; notes kept as printed"
+---
+{% assign s = site.data.phrasebook_sets | where: "key", "sealing" | first %}
+<p><a href="{{ '/phrasebook/' | relative_url }}">← Phrasebook</a></p>
+<h1>{{ s.title }} <span class="zh">{{ s.zh }}</span></h1>
+<p class="lead">{{ s.desc }}</p>
+{% include phrasebook-ui.html key="sealing" %}
+{% include phrasebook-set.html key="sealing" %}
+{% include bunnie-credit.html %}

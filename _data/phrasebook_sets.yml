@@ -1,0 +1,16 @@
+- key: components
+  title: Components
+  zh: 元器件
+  desc: Resistors, capacitors, diodes, connectors, displays and more. Point at the spec, the vendor reads the 汉字.
+- key: tools
+  title: Tools & Tooling
+  zh: 工具与模具
+  desc: Hand tools, mechanical parts, materials, finishes and injection-moulding terms.
+- key: sealing
+  title: Sealing the Deal
+  zh: 成交
+  desc: "\"Almost right\" parts, packaging, quantities, ordering and shipping."
+- key: getting-around
+  title: Getting Around
+  zh: 出行
+  desc: Taxi, metro, SIM cards, survival phrases, money, and the border.

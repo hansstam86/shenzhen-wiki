@@ -15,6 +15,14 @@ Anyone can edit. You need a free GitHub account. You don't need to know Git.
 ### Front matter fields
 `name_en`, `name_zh` (汉字), `pinyin`, `district` (e.g. `huaqiangbei`), `type` (market, mall, tower, street, metro, hotel, hostel, food, lost), `lat`, `lon`, `coords` (`osm`, `approx` or `none`), `floors`, `opened` (only if sourced), `what_to_buy`, `metro` (nearest station + exit), `hours` (only if sourced), `tags`, `sources` (list of title + url), `last_checked` (YYYY-MM-DD), and `status` (`stub`, `basic` or `good`).
 
+## Add a phrase to the phrasebook
+Phrases live in `_data/phrasebook/*.yml` (components, tools, sealing, getting-around). Each section has `phrases:` entries like:
+
+```yaml
+- {group: "Specs 详情", en: "tolerance", zh: "容差", py: "róng chà", note: ""}
+```
+Add yours under the right section (or a new section with `id`, `en`, `zh`, `py`), with pinyin tone marks and a note if the term is slang or regional. Send a pull request. Phrases adapted from bunnie's guide keep their credit; new ones are yours (CC BY-NC-SA 4.0).
+
 ## Rules
 - **Only write what you know or can source.** If unsure, write "unverified" or leave it out. A short true page beats a long made-up one.
 - **Never invent** shop names, floor numbers, hours or dates.
@@ -29,4 +37,4 @@ Anyone can edit. You need a free GitHub account. You don't need to know Git.
 See the [wanted list](https://hansstam86.github.io/shenzhen-wiki/wanted/).
 
 ## Licence
-By contributing you agree your text is released under CC BY-SA 4.0 and code under MIT.
+By contributing you agree your text is released under CC BY-NC-SA 4.0 and code under MIT.

@@ -1,0 +1,1748 @@
+pdf_pages: 23-44
+intro: 'Point-to-Translate Guide: Components (page 23 is the section title page, no phrases).'
+sections:
+- id: resistors
+  en: Resistors
+  zh: 电阻器
+  py: diàn zǔ qì
+  note: 'Note: SMT case sizes are on page 31. Values table (p.24, facing the resistor page): Table of E96 (1%) and E24 (5%) standard values; E24 values are the ones in brackets (bold in the book; the book
+    marks 21 of them, 3.6, 5.1, 6.8 are not marked). This is provided for engineering reference. When specifying values, write them down. Vendors will understand the prefixes "K" and "M". "m" is much more
+    rare and therefore it''s recommended to write out values as e.g. "0.01" instead of 10mOhm.'
+  phrases:
+  - group: Specs 详情
+    en: tolerance
+    zh: 容差
+    py: róng chà
+    note: ''
+  - group: Specs 详情
+    en: tolerance options
+    zh: ''
+    py: ''
+    note: 0.1%, 0.5%, 1%, 5%, 10%, 20%
+  - group: Specs 详情
+    en: any (tolerance)
+    zh: 随便
+    py: ''
+    note: printed as 随便 (any)
+  - group: Specs 详情
+    en: wattage
+    zh: 功率
+    py: gōng lǜ
+    note: ''
+  - group: Specs 详情
+    en: wattage options
+    zh: ''
+    py: ''
+    note: 0.05W, 0.1W, 0.16W, 0.25W, 0.5W, 1W, 2W, 5W
+  - group: Specs 详情
+    en: composition
+    zh: 成分
+    py: chéng fèn
+    note: ''
+  - group: Specs 详情
+    en: thick film
+    zh: 厚膜
+    py: hòu mó
+    note: ''
+  - group: Specs 详情
+    en: thin film
+    zh: 薄膜
+    py: bó mó
+    note: ''
+  - group: Specs 详情
+    en: wirewound
+    zh: 绕线
+    py: rào xiàn
+    note: ''
+  - group: Specs 详情
+    en: carbon film
+    zh: 炭膜
+    py: tàn mó
+    note: ''
+  - group: Specs 详情
+    en: metal film
+    zh: 金属箔
+    py: jīn shǔ bó
+    note: ''
+  - group: Specs 详情
+    en: ceramic
+    zh: 陶瓷
+    py: táo cí
+    note: ''
+  - group: Specs 详情
+    en: tempco
+    zh: 温度系数
+    py: wēn dù xì shù
+    note: ''
+  - group: Specs 详情
+    en: tempco options
+    zh: ''
+    py: ''
+    note: 1ppm, 5ppm, 10ppm, 25ppm, 50ppm, 100ppm, 500ppm, 1000ppm
+  - group: Specs 详情
+    en: any (tempco)
+    zh: 随便
+    py: ''
+    note: printed as 随便 (any)
+  - group: Specs 详情
+    en: cheapest
+    zh: 最便宜的
+    py: zuì pián yí de
+    note: ''
+  - group: Specs 详情
+    en: finest
+    zh: 最好的
+    py: zuì hǎo de
+    note: ''
+  - group: Specs 详情
+    en: general use
+    zh: 通用的
+    py: tōng yòng de
+    note: ''
+  - group: Specs 详情
+    en: what's in stock
+    zh: 有现货的
+    py: yǒu xiàn huò de
+    note: ''
+  - group: Specs 详情
+    en: anything is OK
+    zh: 什么都可以
+    py: shén me dōu kě yǐ
+    note: ''
+  - group: Mounting 封装
+    en: through-hole
+    zh: 插件式
+    py: chā jiàn shì
+    note: ''
+  - group: Mounting 封装
+    en: surface mount
+    zh: 贴片式
+    py: tiē piàn shì
+    note: ''
+  - group: Other 其他
+    en: resistor network
+    zh: 电阻器网络,阵列
+    py: diàn zǔ qì wǎng luò, zhèn liè
+    note: ''
+  - group: Other 其他
+    en: isolated
+    zh: 隔离
+    py: gé lí
+    note: ''
+  - group: Other 其他
+    en: bussed
+    zh: 总线式
+    py: zǒng xiàn shì
+    note: ''
+  - group: Other 其他
+    en: convex
+    zh: 凸面
+    py: tū miàn
+    note: ''
+  - group: Other 其他
+    en: concave
+    zh: 凹面
+    py: āo miàn
+    note: ''
+  - group: Units 单位
+    en: Ohm
+    zh: 欧
+    py: ōu
+    note: ''
+  - group: Units 单位
+    en: K (kilo-ohm)
+    zh: 千欧
+    py: qiān ōu
+    note: ''
+  - group: Units 单位
+    en: M (mega-ohm)
+    zh: 兆欧
+    py: zhào ōu
+    note: ''
+  - group: Units 单位
+    en: m (milli-ohm)
+    zh: 毫欧
+    py: háo ōu
+    note: ''
+  values:
+  - 1.00 (1.0)
+  - '1.02'
+  - '1.05'
+  - '1.07'
+  - 1.10 (1.1)
+  - '1.13'
+  - '1.15'
+  - '1.18'
+  - 1.21 (1.2)
+  - '1.24'
+  - '1.27'
+  - 1.30 (1.3)
+  - '1.33'
+  - '1.37'
+  - '1.40'
+  - '1.43'
+  - '1.47'
+  - 1.50 (1.5)
+  - '1.54'
+  - '1.58'
+  - 1.62 (1.6)
+  - '1.65'
+  - '1.69'
+  - '1.74'
+  - '1.78'
+  - 1.82 (1.8)
+  - '1.87'
+  - '1.91'
+  - '1.96'
+  - 2.00 (2.0)
+  - '2.05'
+  - '2.10'
+  - '2.15'
+  - 2.21 (2.2)
+  - '2.26'
+  - '2.32'
+  - 2.37 (2.4)
+  - '2.43'
+  - '2.49'
+  - '2.55'
+  - '2.61'
+  - 2.67 (2.7)
+  - '2.74'
+  - '2.80'
+  - '2.87'
+  - '2.94'
+  - 3.01 (3.0)
+  - '3.09'
+  - '3.16'
+  - '3.24'
+  - 3.32 (3.3)
+  - '3.40'
+  - '3.48'
+  - '3.57'
+  - '3.65'
+  - '3.74'
+  - '3.83'
+  - 3.92 (3.9)
+  - '4.02'
+  - '4.12'
+  - '4.22'
+  - 4.32 (4.3)
+  - '4.42'
+  - '4.53'
+  - '4.64'
+  - 4.75 (4.7)
+  - '4.87'
+  - '4.99'
+  - '5.11'
+  - '5.23'
+  - '5.36'
+  - '5.49'
+  - 5.62 (5.6)
+  - '5.76'
+  - '5.90'
+  - '6.04'
+  - 6.19 (6.2)
+  - '6.34'
+  - '6.49'
+  - '6.65'
+  - '6.81'
+  - '6.98'
+  - '7.15'
+  - '7.32'
+  - 7.50 (7.5)
+  - '7.68'
+  - '7.87'
+  - '8.06'
+  - 8.25 (8.2)
+  - '8.45'
+  - '8.66'
+  - '8.87'
+  - 9.09 (9.1)
+  - '9.31'
+  - '9.53'
+  - '9.76'
+- id: capacitors
+  en: Capacitors
+  zh: 电容器
+  py: diàn róng qì
+  note: 'Note: SMT case sizes are on page 31. Values table (p.26): Table of E12 (10%) standard values. This is provided for engineering reference. When specifying values, write them down. Vendors will understand
+    the prefixes "μ", "n", and "p".'
+  phrases:
+  - group: Specs 详情
+    en: tolerance
+    zh: 容差
+    py: róng chà
+    note: ''
+  - group: Specs 详情
+    en: tolerance options
+    zh: ''
+    py: ''
+    note: 0.1pF, 0.25pF, 0.5pF, 1pF, 1%, 5%, 10%, 20%
+  - group: Specs 详情
+    en: voltage (rated)
+    zh: 电压-额定
+    py: diàn yā-é dìng
+    note: ''
+  - group: Specs 详情
+    en: voltage options
+    zh: ''
+    py: ''
+    note: 2.5V, 4V, 6.3V, 10V, 16V, 25V, 50V
+  - group: Specs 详情
+    en: high voltage (HV)
+    zh: 高压(HV)
+    py: ''
+    note: printed as 高压(HV) in the voltage list; no pinyin printed
+  - group: Specs 详情
+    en: dielectric
+    zh: 介电材料
+    py: jiè diàn cái liào
+    note: ''
+  - group: Specs 详情
+    en: ceramic
+    zh: 陶瓷
+    py: táo cí
+    note: ''
+  - group: Specs 详情
+    en: thin film
+    zh: 薄膜
+    py: bó mó
+    note: ''
+  - group: Specs 详情
+    en: tantalum
+    zh: 钽
+    py: tǎn
+    note: ''
+  - group: Specs 详情
+    en: mica
+    zh: 云母
+    py: yún mǔ
+    note: ''
+  - group: Specs 详情
+    en: aluminum
+    zh: 铝
+    py: lǚ
+    note: ''
+  - group: Specs 详情
+    en: tempco
+    zh: 温度系数
+    py: wēn dù xì shù
+    note: ''
+  - group: Specs 详情
+    en: tempco options
+    zh: ''
+    py: ''
+    note: C0G/NP0, X5R, X7R, X7S, Y5V, Z5U
+  - group: Other terms
+    en: temp range
+    zh: 工作温度
+    py: gōng zuò wēn dù
+    note: ''
+  - group: Other terms
+    en: low ESR
+    zh: 低等效串联电阻 (低ESR)
+    py: ''
+    note: no pinyin printed
+  - group: Other terms
+    en: low ESL
+    zh: 低ESL
+    py: ''
+    note: no pinyin printed
+  - group: Other terms
+    en: 'note: reverse geometry (see Wide Construction, p.31)'
+    zh: 注解：倒置结构
+    py: ''
+    note: printed under low ESL; no pinyin printed
+  - group: Other terms
+    en: what brand?
+    zh: 什么品牌?
+    py: shén me pǐn pái
+    note: ''
+  - group: Other terms
+    en: genuine
+    zh: 原装正品
+    py: yuán zhuāng zhèng pǐn
+    note: ''
+  - group: Other terms
+    en: critical spec
+    zh: 关键描述
+    py: guān jiàn miáo shù
+    note: ''
+  - group: Mounting 封装
+    en: through-hole
+    zh: 插件式
+    py: chā jiàn shì
+    note: ''
+  - group: Mounting 封装
+    en: surface mount
+    zh: 贴片式
+    py: tiē piàn shì
+    note: ''
+  - group: Style 类型
+    en: radial
+    zh: 径向
+    py: jìng xiàng
+    note: ''
+  - group: Style 类型
+    en: axial
+    zh: 轴向
+    py: zhóu xiàng
+    note: ''
+  - group: Style 类型
+    en: disc
+    zh: 圆盘
+    py: yuán pán
+    note: ''
+  - group: Style 类型
+    en: dipped
+    zh: 保形涂层
+    py: bǎo xíng tú céng
+    note: ''
+  - group: Style 类型
+    en: molded
+    zh: 模制
+    py: mó zhì
+    note: ''
+  - group: Units 单位
+    en: farad
+    zh: 法拉
+    py: fǎ lā
+    note: printed fǎlā
+  - group: Units 单位
+    en: milli
+    zh: 毫
+    py: háo
+    note: ''
+  - group: Units 单位
+    en: μ (micro)
+    zh: 微
+    py: wēi
+    note: ''
+  - group: Units 单位
+    en: n (nano)
+    zh: 纳[诺]
+    py: nà [nuò]
+    note: ''
+  - group: Units 单位
+    en: p (pico)
+    zh: 皮[可]
+    py: pí [kě]
+    note: ''
+  values:
+  - '1.0'
+  - '1.2'
+  - '1.5'
+  - '1.8'
+  - '2.2'
+  - '2.7'
+  - '3.3'
+  - '3.9'
+  - '4.7'
+  - '5.6'
+  - '6.8'
+  - '8.2'
+- id: led
+  en: LED
+  zh: 光二极管
+  py: guāng èr jí guǎn
+  note: ''
+  phrases:
+  - group: Color 颜色
+    en: pink
+    zh: 粉红
+    py: fěn hóng
+    note: ''
+  - group: Color 颜色
+    en: red
+    zh: 红
+    py: hóng
+    note: ''
+  - group: Color 颜色
+    en: orange
+    zh: 橙
+    py: chéng
+    note: ''
+  - group: Color 颜色
+    en: amber
+    zh: 琥珀
+    py: hǔ pò
+    note: ''
+  - group: Color 颜色
+    en: yellow
+    zh: 黄
+    py: huáng
+    note: ''
+  - group: Color 颜色
+    en: green
+    zh: 绿
+    py: lǜ
+    note: ''
+  - group: Color 颜色
+    en: aqua
+    zh: 水蓝
+    py: shuǐ lán
+    note: ''
+  - group: Color 颜色
+    en: blue
+    zh: 蓝
+    py: lán
+    note: ''
+  - group: Color 颜色
+    en: purple
+    zh: 紫
+    py: zǐ
+    note: ''
+  - group: Color 颜色
+    en: white
+    zh: 白
+    py: bái
+    note: ''
+  - group: Color 颜色
+    en: RGB
+    zh: 七彩
+    py: qī cǎi
+    note: ''
+  - group: Color 颜色
+    en: two-color
+    zh: 双色
+    py: shuāng sè
+    note: ''
+  - group: Color 颜色
+    en: infrared
+    zh: 红外
+    py: hóng wài
+    note: ''
+  - group: Color 颜色
+    en: ultraviolet
+    zh: 紫外
+    py: zǐ wài
+    note: ''
+  - group: Lens 透镜样式
+    en: clear
+    zh: 透明
+    py: tòu míng
+    note: ''
+  - group: Lens 透镜样式
+    en: misty
+    zh: 雾状/ 散射
+    py: wù zhuàng / sǎn shè
+    note: ''
+  - group: Lens 透镜样式
+    en: crystal clear
+    zh: 无色透明
+    py: wú sè tòu míng
+    note: ''
+  - group: Lens 透镜样式
+    en: flat top
+    zh: 平头
+    py: píng tóu
+    note: ''
+  - group: Lens 透镜样式
+    en: domed
+    zh: 带圆顶
+    py: dài yuán dǐng
+    note: ''
+  - group: Mounting 封装
+    en: through-hole
+    zh: 插件式
+    py: chā jiàn shì
+    note: ''
+  - group: Mounting 封装
+    en: long leads
+    zh: 长脚
+    py: cháng jiǎo
+    note: ''
+  - group: Mounting 封装
+    en: short leads
+    zh: 短脚
+    py: duǎn jiǎo
+    note: ''
+  - group: Mounting 封装
+    en: surface mount
+    zh: 贴片式
+    py: tiē piàn shì
+    note: ''
+  - group: Other 其他
+    en: super-bright
+    zh: 高亮
+    py: gāo liàng
+    note: ''
+  - group: Other 其他
+    en: self-flashing
+    zh: 单闪
+    py: dān shǎn
+    note: ''
+  - group: Other 其他
+    en: slow flash
+    zh: 慢闪
+    py: màn shǎn
+    note: ''
+  - group: Other 其他
+    en: fast flash
+    zh: 快闪
+    py: kuài shǎn
+    note: ''
+  - group: Other 其他
+    en: high power
+    zh: 大功率
+    py: dà gōng lǜ
+    note: ''
+  - group: Other 其他
+    en: common anode
+    zh: 共阳
+    py: gòng yáng
+    note: ''
+  - group: Other 其他
+    en: common cathode
+    zh: 共阴
+    py: gòng yīn
+    note: ''
+  - group: Other 其他
+    en: LED tape
+    zh: LED 灯带
+    py: LED dēng dài
+    note: ''
+  values: []
+- id: smt-case-sizes
+  en: SMT Case Sizes
+  zh: 封装大小
+  py: fēng zhuāng dà xiǎo
+  note: Imperial/Metric size pairs, standard and wide construction (see values).
+  phrases:
+  - group: Headings
+    en: Imperial
+    zh: 英制
+    py: yīng zhì
+    note: ''
+  - group: Headings
+    en: Metric
+    zh: 公制
+    py: gōng zhì
+    note: ''
+  - group: Headings
+    en: Wide Construction
+    zh: 倒置结构
+    py: dào zhì jié gòu
+    note: ''
+  values:
+  - Imperial 01005 = Metric 0402
+  - Imperial 0201 = Metric 0603
+  - Imperial 0402 = Metric 1005
+  - Imperial 0603 = Metric 1608
+  - Imperial 0805 = Metric 2012
+  - Imperial 1206 = Metric 3216
+  - Imperial 1210 = Metric 3225
+  - Imperial 1812 = Metric 4532
+  - Imperial 2010 = Metric 5025
+  - Imperial 2512 = Metric 6332
+  - Imperial C-case = Metric 6032
+  - Imperial D-case = Metric 7343
+  - 'Wide Construction: Imperial 0204 = Metric 0510'
+  - 'Wide Construction: Imperial 0306 = Metric 0816'
+  - 'Wide Construction: Imperial 0508 = Metric 1220'
+  - 'Wide Construction: Imperial 0612 = Metric 1632'
+  - 'Wide Construction: Imperial 0815 = Metric 2037'
+  - 'Wide Construction: Imperial 0830 = Metric 2075'
+  - 'Wide Construction: Imperial 1020 = Metric 2550'
+  - 'Wide Construction: Imperial 1218 = Metric 3245'
+  - 'Wide Construction: Imperial 1225 = Metric 3264'
+  - 'Wide Construction: Imperial 2030 = Metric 5176'
+- id: inductors
+  en: Inductors
+  zh: 电感器
+  py: diàn gǎn qì
+  note: Page 33 is the last page in this range; section may continue on page 34.
+  phrases:
+  - group: Specs 参数
+    en: power inductor
+    zh: 功率电感器
+    py: gōng lǜ diàn gǎn qì
+    note: ''
+  - group: Specs 参数
+    en: high current
+    zh: 高电流
+    py: gāo diàn liú
+    note: ''
+  - group: Specs 参数
+    en: rated current
+    zh: 额定电流
+    py: é dìng diàn liú
+    note: ''
+  - group: Specs 参数
+    en: DC-DC converter
+    zh: DC-DC 转换器
+    py: DC-DC zhuǎn huàn qì
+    note: ''
+  - group: Specs 参数
+    en: tolerance
+    zh: 容差
+    py: róng chà
+    note: ''
+  - group: Specs 参数
+    en: impedance
+    zh: 阻抗
+    py: zǔ kàng
+    note: ''
+  - group: Specs 参数
+    en: DCR
+    zh: DC电阻
+    py: DC diàn zǔ
+    note: ''
+  - group: Specs 参数
+    en: amps
+    zh: 安培
+    py: ān bèi
+    note: ''
+  - group: Specs 参数
+    en: shielded
+    zh: 屏蔽
+    py: píng bì
+    note: ''
+  - group: Specs 参数
+    en: unshielded
+    zh: 无屏蔽
+    py: wú píng bì
+    note: ''
+  - group: Specs 参数
+    en: saturation current
+    zh: 饱和电流
+    py: bǎo hé diàn liú
+    note: ''
+  - group: Specs 参数
+    en: RF inductor
+    zh: 射频电感器
+    py: shè pín diàn gǎn qì
+    note: ''
+  - group: Specs 参数
+    en: high Q
+    zh: 高Q
+    py: gāo Q
+    note: ''
+  - group: Specs 参数
+    en: high frequency
+    zh: 高频
+    py: gāo pín
+    note: ''
+  - group: Specs 参数
+    en: SRF
+    zh: 自谐振频率
+    py: zì xié zhèn pín lǜ
+    note: ''
+  - group: Specs 参数
+    en: test frequency
+    zh: 测试频率
+    py: cè shì pín lǜ
+    note: ''
+  - group: Specs 参数
+    en: filter
+    zh: 滤波器
+    py: lǜ bō qì
+    note: ''
+  - group: Specs 参数
+    en: ferrite bead
+    zh: 铁氧体磁珠
+    py: tiě yǎng tǐ cí zhū
+    note: ''
+  - group: Specs 参数
+    en: through-hole
+    zh: 插件式
+    py: chā jiàn shì
+    note: ''
+  - group: Specs 参数
+    en: surface mount
+    zh: 贴片式
+    py: tiē piàn shì
+    note: ''
+  - group: Specs 参数
+    en: similar is OK
+    zh: 相似就可以
+    py: xiāng sì jiù kě yǐ
+    note: ''
+  - group: Specs 参数
+    en: exact match
+    zh: 完全相同
+    py: wán quán xiāng tóng
+    note: ''
+  - group: Material 材料
+    en: core material
+    zh: 磁芯材料
+    py: cí xīn cái liào
+    note: ''
+  - group: Material 材料
+    en: wirewound
+    zh: 绕线
+    py: rào xiàn
+    note: ''
+  - group: Material 材料
+    en: ceramic
+    zh: 陶瓷
+    py: táo cí
+    note: ''
+  - group: Material 材料
+    en: ferrite
+    zh: 铁氧体
+    py: tiě yǎng tǐ
+    note: ''
+  - group: Material 材料
+    en: iron
+    zh: 铁
+    py: tiě
+    note: ''
+  - group: Material 材料
+    en: air
+    zh: 空气
+    py: kōng qì
+    note: ''
+  - group: Material 材料
+    en: metal composite
+    zh: 金属合成物
+    py: jīn shǔ hé chéng wù
+    note: ''
+  - group: Other 其他
+    en: selection guide
+    zh: 选择指南
+    py: xuǎn zé zhǐ nán
+    note: ''
+  - group: Other 其他
+    en: catalog
+    zh: 产品目录
+    py: chǎn pǐn mù lù
+    note: ''
+  - group: Other 其他
+    en: datasheet
+    zh: 规格书
+    py: guī gé shū
+    note: ''
+  - group: Other 其他
+    en: online datasheet
+    zh: 网上规格书
+    py: wǎng shàng guī gé shū
+    note: ''
+  values: []
+- id: diodes
+  en: Diodes
+  zh: 二极管
+  py: èr jí guǎn
+  note: Market traders are not engineers. Don't expect them to know much about the technical details of a product. Best to come with a part number in hand, rather than a description.
+  phrases:
+  - group: Types 类型
+    en: Schottky
+    zh: 肖特基二极管
+    py: xiào tè jī èr jí guǎn
+    note: ''
+  - group: Types 类型
+    en: rectifier diode
+    zh: 整流二极管
+    py: zhěng liú èr jí guǎn
+    note: ''
+  - group: Types 类型
+    en: bridge rectifier
+    zh: 桥式整流器
+    py: qiáo shì zhěng liú qì
+    note: ''
+  - group: Types 类型
+    en: Zener diode
+    zh: 稳压二极管
+    py: wěn yā èr jí guǎn
+    note: ''
+  - group: Types 类型
+    en: ESD diode
+    zh: TVS二极管
+    py: ''
+    note: 'Second name printed beneath: 瞬态抑制二极管 (pinyin not printed; no pinyin given for either)'
+  - group: Types 类型
+    en: ESD diode (alternate name)
+    zh: 瞬态抑制二极管
+    py: ''
+    note: Printed under TVS二极管 with no pinyin
+  - group: Types 类型
+    en: switching diode
+    zh: 开关二极管
+    py: kāi guān èr jí guǎn
+    note: ''
+  - group: Types 类型
+    en: general purpose diode
+    zh: 标准二极管
+    py: biāo zhǔn èr jí guǎn
+    note: ''
+  - group: Types 类型
+    en: LED
+    zh: 发光二极管
+    py: fā guāng èr jí guǎn
+    note: ''
+  - group: Specs 参数
+    en: Vf
+    zh: 正向电压
+    py: zhèng xiàng diàn yā
+    note: ''
+  - group: Specs 参数
+    en: Vr
+    zh: 最大反向电压
+    py: zuì dà fǎn xiàng diàn yā
+    note: ''
+  - group: Specs 参数
+    en: high voltage
+    zh: 高电压
+    py: gāo diàn yā
+    note: ''
+  - group: Specs 参数
+    en: high current
+    zh: 高电流
+    py: gāo diàn liú
+    note: ''
+  - group: Specs 参数
+    en: average current
+    zh: 平均整流电流
+    py: píng jūn zhěng liú diàn liú
+    note: ''
+  - group: Specs 参数
+    en: reverse leakage
+    zh: 反向漏电流
+    py: fǎn xiàng lòu diàn liú
+    note: ''
+  - group: Specs 参数
+    en: current
+    zh: 电流
+    py: diàn liú
+    note: ''
+  - group: Specs 参数
+    en: package
+    zh: 封装
+    py: fēng zhuāng
+    note: ''
+  - group: Material 材料
+    en: germanium
+    zh: 锗
+    py: zhě
+    note: ''
+  - group: Material 材料
+    en: silicon
+    zh: 硅
+    py: guī
+    note: ''
+  - group: Other 其他
+    en: catalog
+    zh: 商品目录
+    py: shāng pǐn mù lù
+    note: ''
+  - group: Other 其他
+    en: datasheet
+    zh: 规格书
+    py: guī gé shū
+    note: ''
+  - group: Other 其他
+    en: online datasheet
+    zh: 下载规格书的网站
+    py: xià zài guī gé shū de wǎng zhàn
+    note: ''
+  - group: Other 其他
+    en: similar is OK
+    zh: 相似就可以
+    py: xiāng sì jiù kě yǐ
+    note: ''
+  - group: Other 其他
+    en: exact match
+    zh: 完全相同
+    py: wán quán xiāng tóng
+    note: ''
+  values: []
+- id: transistors
+  en: Transistors
+  zh: 晶体管
+  py: jīng tǐ guǎn
+  note: Market traders are not engineers. Don't expect them to know much about the technical details of a product. Best to come with a part number in hand, rather than a description. Some of the terms are
+    "translated" as English acronyms. In many cases transistors are basically classified by their English acronyms. However, it's still helpful to show the letters because Mandarin speakers pronounce the
+    English alphabet differently from native English speakers.
+  phrases:
+  - group: Types 类型
+    en: BJT
+    zh: 双极性晶体管
+    py: shuāng jí xìng jīng tǐ guǎn
+    note: ''
+  - group: Types 类型
+    en: NPN
+    zh: NPN
+    py: NPN
+    note: ''
+  - group: Types 类型
+    en: PNP
+    zh: PNP
+    py: PNP
+    note: ''
+  - group: Types 类型
+    en: Darlington
+    zh: 达林顿
+    py: dá lín dùn
+    note: ''
+  - group: Types 类型
+    en: FET
+    zh: 场效应晶体管
+    py: chǎng xiào yìng jīng tǐ guǎn
+    note: ''
+  - group: Types 类型
+    en: JFET
+    zh: 结型场效应管
+    py: jié xíng chǎng xiào yìng guǎn
+    note: ''
+  - group: Types 类型
+    en: MOSFET
+    zh: 金属-氧化物-半导体型场效应管
+    py: jīn shǔ - yǎng huà wù - bàn dǎo tǐ xíng chǎng xiào yìng guǎn
+    note: ''
+  - group: Types 类型
+    en: Single
+    zh: 单
+    py: dān
+    note: ''
+  - group: Types 类型
+    en: Dual
+    zh: 双
+    py: shuāng
+    note: ''
+  - group: Types 类型
+    en: Array
+    zh: 阵列
+    py: zhèn liè
+    note: ''
+  - group: Types 类型
+    en: N-channel
+    zh: N-沟道
+    py: N-gōu dào
+    note: ''
+  - group: Types 类型
+    en: P-channel
+    zh: P-沟道
+    py: P-gōu dào
+    note: ''
+  - group: Other 其他
+    en: catalog
+    zh: 产品目录
+    py: chǎn pǐn mù lù
+    note: ''
+  - group: Other 其他
+    en: datasheet
+    zh: 规格书
+    py: guī gé shū
+    note: ''
+  - group: Other 其他
+    en: online datasheet
+    zh: 网上规格书
+    py: wǎng shàng guī gé shū
+    note: ''
+  - group: Other 其他
+    en: similar is OK
+    zh: 相似就可以
+    py: xiāng sì jiù kě yǐ
+    note: ''
+  - group: Other 其他
+    en: exact match
+    zh: 完全相同
+    py: wán quán xiāng tóng
+    note: ''
+  values: []
+- id: connectors
+  en: Connectors
+  zh: 连接器
+  py: lián jiē qì
+  note: Connectors are a challenge to describe in any language. Thus, it is recommended to bring technical drawings or preferably samples of the connector to the market.
+  phrases:
+  - group: Types 类型
+    en: pin header
+    zh: 排针
+    py: pái zhēn
+    note: ''
+  - group: Types 类型
+    en: rectangular
+    zh: 矩形
+    py: jǔ xíng
+    note: ''
+  - group: Types 类型
+    en: circular
+    zh: 圆形
+    py: yuán xíng
+    note: ''
+  - group: Types 类型
+    en: card edge
+    zh: 卡边缘
+    py: kǎ biān yuán
+    note: ''
+  - group: Types 类型
+    en: FPC
+    zh: 柔性电路板
+    py: róu xìng diàn lù bǎn
+    note: ''
+  - group: Types 类型
+    en: IC socket
+    zh: 芯片插座
+    py: xīn piàn chā zuò
+    note: ''
+  - group: Types 类型
+    en: barrel (power)
+    zh: 套管-电源用
+    py: tào guǎn-diàn yuán yòng
+    note: ''
+  - group: Types 类型
+    en: DIMM
+    zh: 存储模块插座
+    py: cún chú mó kuài chā zuò
+    note: ''
+  - group: Types 类型
+    en: memory card
+    zh: 内存卡
+    py: nèi cún kǎ
+    note: ''
+  - group: Types 类型
+    en: coaxial
+    zh: 同轴
+    py: tóng zhóu
+    note: ''
+  - group: Types 类型
+    en: female pin header
+    zh: 排针母插口
+    py: pái zhēn mǔ chā kǒu
+    note: ''
+  - group: Specs 参数
+    en: pitch
+    zh: 间距
+    py: jiān jù
+    note: ''
+  - group: Specs 参数
+    en: pin count
+    zh: 脚数
+    py: jiǎo shù
+    note: ''
+  - group: Specs 参数
+    en: '# rows'
+    zh: 排数
+    py: pái shù
+    note: ''
+  - group: Specs 参数
+    en: single row
+    zh: 单排
+    py: pān pái
+    note: pinyin printed as 'pān pái' in the book
+  - group: Specs 参数
+    en: dual row
+    zh: 双排
+    py: shuāng pái
+    note: ''
+  - group: Specs 参数
+    en: inner diameter
+    zh: 内径
+    py: nèi jìng
+    note: ''
+  - group: Specs 参数
+    en: outer diameter
+    zh: 外径
+    py: wài jìng
+    note: ''
+  - group: Specs 参数
+    en: orientation
+    zh: 方向
+    py: fāng xiàng
+    note: ''
+  - group: Specs 参数
+    en: side entry
+    zh: 侧插
+    py: cè chā
+    note: ''
+  - group: Specs 参数
+    en: right angle
+    zh: 直角
+    py: zhí jiǎo
+    note: ''
+  - group: Specs 参数
+    en: top entry
+    zh: 顶插
+    py: dǐng chā
+    note: ''
+  - group: Specs 参数
+    en: through hole
+    zh: 通孔
+    py: tōng kǒng
+    note: ''
+  - group: Specs 参数
+    en: surface mount
+    zh: 表面贴装
+    py: biǎo miàn tiē zhuāng
+    note: ''
+  - group: Specs 参数
+    en: mated height
+    zh: 组合高度
+    py: zǔ hé gāo dù
+    note: ''
+  - group: Specs 参数
+    en: height
+    zh: 高度
+    py: gāo dù
+    note: ''
+  - group: Specs 参数
+    en: microUSB
+    zh: 微型USB
+    py: wéi xíng USB
+    note: ''
+  - group: Specs 参数
+    en: miniUSB
+    zh: 迷你USB
+    py: mí nǐ USB
+    note: ''
+  - group: Specs 参数
+    en: plug
+    zh: 插头
+    py: chā tóu
+    note: side with pins
+  - group: Specs 参数
+    en: jack
+    zh: 插孔
+    py: chā kǒng
+    note: side with holes
+  - group: Specs 参数
+    en: socket
+    zh: 插座
+    py: chā zuò
+    note: ''
+  - group: Specs 参数
+    en: male
+    zh: 公插/公头
+    py: gōng chā/gōng tóu
+    note: ''
+  - group: Specs 参数
+    en: female
+    zh: 母插/母头
+    py: mǔ chā/mǔ tóu
+    note: ''
+  - group: Specs 参数
+    en: mating connector
+    zh: 配套连接器
+    py: pèi tào lián jiē qì
+    note: ''
+  values: []
+- id: displays
+  en: Displays
+  zh: 显示器
+  py: xiǎn shì qì
+  note: ''
+  phrases:
+  - group: Synonyms 也稱
+    en: panels
+    zh: 面板
+    py: miàn bǎn
+    note: ''
+  - group: Synonyms 也稱
+    en: screens
+    zh: 显示屏
+    py: xiǎn shì píng
+    note: ''
+  - group: Types 类型
+    en: LCD
+    zh: 液晶屏
+    py: yè jīng píng
+    note: ''
+  - group: Types 类型
+    en: OLED
+    zh: OLED屏
+    py: OLED píng
+    note: ''
+  - group: Types 类型
+    en: EPD
+    zh: 电子纸
+    py: diàn zǐ zhǐ
+    note: ''
+  - group: Types 类型
+    en: LC cell
+    zh: 液晶玻璃
+    py: yè jīng bō lí
+    note: ''
+  - group: Specs 参数
+    en: diagonal
+    zh: 尺寸
+    py: chǐ cùn
+    note: ''
+  - group: Specs 参数
+    en: resolution
+    zh: 分辨率
+    py: fēn biàn lǜ
+    note: ''
+  - group: Specs 参数
+    en: ppi
+    zh: 点距
+    py: ''
+    note: 'Also called 也稱像素间距 (printed as ''also called'' in a pinyin-size line: 也稱像素间距, no pinyin printed)'
+  - group: Specs 参数
+    en: contrast ratio
+    zh: 对比度
+    py: duì bǐ dù
+    note: ''
+  - group: Specs 参数
+    en: IPS
+    zh: IPS
+    py: ''
+    note: 平面转换 printed beneath
+  - group: Specs 参数
+    en: backlight
+    zh: 背光
+    py: bèi guāng
+    note: ''
+  - group: Specs 参数
+    en: brightness
+    zh: 亮度
+    py: liàng dù
+    note: ''
+  - group: Specs 参数
+    en: backlight driver
+    zh: 背光电路
+    py: bèi guāng diàn lù
+    note: ''
+  - group: Specs 参数
+    en: anti-glare
+    zh: 雾面
+    py: wù miàn
+    note: ''
+  - group: Specs 参数
+    en: shiny
+    zh: 镜面
+    py: jìng miàn
+    note: ''
+  - group: Specs 参数
+    en: interface
+    zh: 信号接口
+    py: xìn hào jiē kǒu
+    note: ''
+  - group: Specs 参数
+    en: connector
+    zh: 端子/连接器
+    py: duān zǐ / lián jiē qì
+    note: ''
+  - group: Specs 参数
+    en: bias IC
+    zh: 驱动芯片
+    py: qū dòng xīn piàn
+    note: ''
+  - group: Specs 参数
+    en: controller IC
+    zh: 控制芯片
+    py: kòng zhì xīn piàn
+    note: ''
+  - group: Specs 参数
+    en: touchpanel
+    zh: 触摸屏
+    py: chù mō píng
+    note: ''
+  - group: Specs 参数
+    en: captouch
+    zh: 电容触摸屏
+    py: diàn róng chù mō píng
+    note: ''
+  - group: Specs 参数
+    en: resistive
+    zh: 电阻式触摸屏
+    py: diàn zǔ shì chù mō píng
+    note: ''
+  - group: Specs 参数
+    en: optical/IR
+    zh: 红外线式触摸屏
+    py: hóng wài xiàn shì chù mō píng
+    note: ''
+  - group: Specs 参数
+    en: landscape
+    zh: 横屏
+    py: héng píng
+    note: ''
+  - group: Specs 参数
+    en: portrait
+    zh: 竖屏
+    py: shù píng
+    note: ''
+  - group: Specs 参数
+    en: monochrome
+    zh: 单色
+    py: dān sè
+    note: ''
+  - group: Specs 参数
+    en: full color
+    zh: 彩色
+    py: cǎi sè
+    note: ''
+  - group: Specs 参数
+    en: make
+    zh: 品牌
+    py: pǐn pái
+    note: ''
+  - group: Specs 参数
+    en: model
+    zh: 型号
+    py: xíng hào
+    note: ''
+  - group: Other
+    en: please help test
+    zh: 请帮忙测试一下
+    py: qǐng bāng máng cè shì yī xià
+    note: Most vendors will have a pattern generator available for testing.
+  - group: Grade 等级
+    en: grade
+    zh: 等级
+    py: děng jí
+    note: ''
+  - group: Grade 等级
+    en: A+ grade
+    zh: A+级
+    py: ''
+    note: pinyin not printed
+  - group: Grade 等级
+    en: A grade
+    zh: A级
+    py: ''
+    note: pinyin not printed
+  - group: Grade 等级
+    en: A- grade
+    zh: A-级
+    py: ''
+    note: pinyin not printed
+  - group: Grade 等级
+    en: B grade
+    zh: B级
+    py: ''
+    note: pinyin not printed
+  - group: Grade 等级
+    en: rejects
+    zh: 次品
+    py: ''
+    note: printed '(rejects)'; pinyin not printed
+  - group: Condition
+    en: brand new
+    zh: 新屏
+    py: xīn píng
+    note: ''
+  - group: Condition
+    en: recycled
+    zh: 旧屏
+    py: jiù píng
+    note: ''
+  values: []
+- id: display-resolutions
+  en: Display resolutions (engineering reference)
+  zh: ''
+  py: ''
+  note: For engineering reference, tables of common resolutions are provided. Significantly, many panel vendors don't know the resolution of the panels they are selling (just the make and model), so inquiries
+    on resolution may be met with confusion or blank stares.
+  phrases: []
+  values:
+  - '4:3 aspect resolutions: CGA 320x200'
+  - QVGA 320x240
+  - VGA 640x480
+  - PAL 768x576
+  - SVGA 800x600
+  - XGA 1024x768
+  - XGA+ 1152x864
+  - SXGA 1280x1024
+  - SXGA+ 1400x1050
+  - UXGA 1600x1200
+  - QXGA 2048x1536
+  - WQXGA 2560x1600
+  - QSXGA 2560x2048
+  - 'Wide aspect resolutions: WVGA 800x480'
+  - WSVGA 1024x600
+  - HD720 1280x720
+  - WXGA 1280x768
+  - (unnamed) 1280x800
+  - FWXGA 1366x768
+  - WXGA+ 1440x900
+  - FWXGA+ 1440x960
+  - HD+ 1600x900
+  - WSXGA+ 1680x1050
+  - HD1080 1920x1080
+  - WUXGA 1920x1200
+  - UWHD 2560x1080
+  - QHD 2560x1440
+  - UWQHD 3440x1440
+  - UHD 3840x2160
+  - 4K 4096x2160
+- id: display-panel-makers
+  en: Display panel makers
+  zh: ''
+  py: ''
+  note: A few of the most prolific panel makers and their Chinese names are listed below.
+  phrases:
+  - group: Panel makers
+    en: Samsung
+    zh: 三星
+    py: sān xīng
+    note: ''
+  - group: Panel makers
+    en: LG
+    zh: LG
+    py: ''
+    note: ''
+  - group: Panel makers
+    en: DLC
+    zh: 德尔西
+    py: dé ’ěr xī
+    note: ''
+  - group: Panel makers
+    en: Innolux
+    zh: 群创
+    py: qún chuàng
+    note: ''
+  - group: Panel makers
+    en: Tianma
+    zh: 天马
+    py: tiān mǎ
+    note: ''
+  - group: Panel makers
+    en: E Ink
+    zh: 元太
+    py: yuán tài
+    note: ''
+  - group: Panel makers
+    en: AUO
+    zh: 友达
+    py: yǒu dá
+    note: ''
+  - group: Panel makers
+    en: Sharp
+    zh: 夏普
+    py: xià pǔ
+    note: ''
+  - group: Panel makers
+    en: CPT
+    zh: 中华映管
+    py: zhōng huá yìng guǎn
+    note: ''
+  - group: Panel makers
+    en: Hannstar
+    zh: 瀚宇彩晶
+    py: hàn yǔ cǎi jīng
+    note: ''
+  - group: Panel makers
+    en: BOE
+    zh: 京东方
+    py: jīng dōng fāng
+    note: ''
+  - group: Panel makers
+    en: Toshiba
+    zh: 东芝
+    py: dōng zhī
+    note: ''
+  - group: Panel makers
+    en: Kyocera
+    zh: 京瓷
+    py: jīng cí
+    note: ''
+  - group: Panel makers
+    en: KOE
+    zh: 日立
+    py: rì lì / hitachi
+    note: ''
+  - group: Panel makers
+    en: Mitsubishi
+    zh: 三菱
+    py: sān líng
+    note: ''
+  values: []
+- id: computer-parts
+  en: Computer Parts
+  zh: 电脑零件
+  py: diàn nǎo líng jiàn
+  note: ''
+  phrases:
+  - group: Computer Parts
+    en: CPU
+    zh: 中央处理器
+    py: zhōng yāng chǔ lǐ qì
+    note: ''
+  - group: Computer Parts
+    en: dual-core
+    zh: 双核
+    py: shuāng hé
+    note: ''
+  - group: Computer Parts
+    en: single-core
+    zh: 单核
+    py: dān hé
+    note: ''
+  - group: Computer Parts
+    en: quad-core
+    zh: 四核
+    py: sì hé
+    note: ''
+  - group: Computer Parts
+    en: heat sink
+    zh: 散热器
+    py: sàn rè qì
+    note: ''
+  - group: Computer Parts
+    en: heat sink paste
+    zh: 散热膏
+    py: sàn rè gāo
+    note: ''
+  - group: Computer Parts
+    en: keyboard
+    zh: 键盘
+    py: jiàn pán
+    note: ''
+  - group: Computer Parts
+    en: mouse
+    zh: 鼠标
+    py: shǔ biāo
+    note: ''
+  - group: Computer Parts
+    en: USB stick
+    zh: 闪存盘
+    py: shǎn cún pán
+    note: ''
+  - group: Computer Parts
+    en: SD card
+    zh: SD卡
+    py: SD kǎ
+    note: ''
+  - group: Computer Parts
+    en: serial port
+    zh: 串行端口
+    py: chuàn xíng duān kǒu
+    note: ''
+  - group: Computer Parts
+    en: USB port
+    zh: USB接口
+    py: USB jiē kǒu
+    note: ''
+  - group: Computer Parts
+    en: fan
+    zh: 风扇
+    py: fēng shàn
+    note: ''
+  - group: Computer Parts
+    en: case
+    zh: 机箱
+    py: jī xiāng
+    note: ''
+  - group: Computer Parts
+    en: RAM (stick)
+    zh: 内存(条)
+    py: nèi cún (tiáo)
+    note: ''
+  - group: Computer Parts
+    en: hard disk
+    zh: 硬盘
+    py: yìng pán
+    note: ''
+  - group: Computer Parts
+    en: SSD
+    zh: 固态硬盘
+    py: gùtài yìng pán
+    note: ''
+  - group: Computer Parts
+    en: microUSB
+    zh: 微型USB
+    py: wéi xíng USB
+    note: ''
+  - group: Computer Parts
+    en: miniUSB
+    zh: 迷你USB
+    py: mí nǐ USB
+    note: ''
+  - group: Computer Parts
+    en: cable
+    zh: 电缆
+    py: diàn lǎn
+    note: ''
+  - group: Computer Parts
+    en: power supply
+    zh: 电源
+    py: diàn yuán
+    note: ''
+  - group: Computer Parts
+    en: motherboard
+    zh: 主板
+    py: zhǔ bǎn
+    note: ''
+  - group: Computer Parts
+    en: desktop PC
+    zh: 台式电脑
+    py: tái shì diàn nǎo
+    note: ''
+  - group: Computer Parts
+    en: laptop
+    zh: 笔记本电脑
+    py: bǐ jì běn diàn nǎo
+    note: ''
+  - group: Computer Parts
+    en: ultrabook
+    zh: 超极本电脑
+    py: chāo jí běn diàn nǎo
+    note: ''
+  - group: Computer Parts
+    en: netbook
+    zh: 上网本电脑
+    py: shàng wǎng běn diàn nǎo
+    note: ''
+  - group: Computer Parts
+    en: LCD
+    zh: 液晶屏
+    py: yè jīng píng
+    note: ''
+  - group: Computer Parts
+    en: diagonal
+    zh: 尺寸
+    py: chǐ cùn
+    note: ''
+  - group: Computer Parts
+    en: resolution
+    zh: 分辨率
+    py: fēn biàn lǜ
+    note: ''
+  - group: Computer Parts
+    en: ppi
+    zh: 点距
+    py: ''
+    note: Also called 也稱像素间距 (no pinyin printed)
+  - group: Computer Parts
+    en: contrast ratio
+    zh: 对比度
+    py: duì bǐ dù
+    note: ''
+  - group: Computer Parts
+    en: IPS
+    zh: IPS
+    py: ''
+    note: 平面转换 printed beneath
+  - group: Computer Parts
+    en: anti-glare
+    zh: 雾面
+    py: wù miàn
+    note: ''
+  - group: Computer Parts
+    en: shiny
+    zh: 镜面
+    py: jìng miàn
+    note: ''
+  - group: Computer Parts
+    en: backlight
+    zh: 背光
+    py: bèi guāng
+    note: ''
+  - group: Computer Parts
+    en: brightness
+    zh: 亮度
+    py: liàng dù
+    note: ''
+  - group: Computer Parts
+    en: captouch
+    zh: 电容式触
+    py: diàn róng shì chù
+    note: Text appears cut off as printed (probably 电容式触摸屏)
+  - group: Computer Parts
+    en: resistive
+    zh: 电阻式触
+    py: diàn zǔ shì chù
+    note: Text appears cut off as printed (probably 电阻式触摸屏)
+  - group: Computer Parts
+    en: entry level
+    zh: 入门级
+    py: rù mén jí
+    note: ''
+  - group: Computer Parts
+    en: high end
+    zh: 高端
+    py: gāo duān
+    note: ''
+  values: []

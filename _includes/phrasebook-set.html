@@ -1,0 +1,21 @@
+{% assign pb = site.data.phrasebook[include.key] %}
+{% for sec in pb.sections %}
+<section class="pb-sec" id="{{ include.key }}-{{ sec.id }}" data-set="{{ include.key }}">
+<h2>{{ sec.en }} {% if sec.zh != "" %}<span class="zh">{{ sec.zh }}</span>{% endif %} <small class="pinyin">{{ sec.py }}</small></h2>
+{% if sec.note and sec.note != "" %}<p class="pb-note">{{ sec.note }}</p>{% endif %}
+{% assign last = "" %}
+<ul class="pb-list">
+{% for ph in sec.phrases %}
+{% if ph.group and ph.group != last %}{% assign last = ph.group %}</ul><h3 class="pb-group">{{ ph.group }}</h3><ul class="pb-list">{% endif %}
+<li class="pb-item{% if ph.zh == "" or ph.zh == nil %} nozh{% endif %}" data-en="{{ ph.en | escape }}" data-zh="{{ ph.zh | escape }}" data-py="{{ ph.py | escape }}" data-q="{{ ph.en | append: ' ' | append: ph.zh | append: ' ' | append: ph.py | append: ' ' | append: ph.note | append: ' ' | append: sec.en | downcase | escape }}">
+<span class="en">{{ ph.en }}</span>
+<span class="zh">{{ ph.zh }}</span>
+{% if ph.py and ph.py != "" %}<span class="py">{{ ph.py }}</span>{% endif %}
+{% if ph.note and ph.note != "" %}<span class="nt">{{ ph.note }}</span>{% endif %}
+<button type="button" class="pb-show-btn">📱 Show to vendor</button>
+</li>
+{% endfor %}
+</ul>
+{% if sec.values and sec.values.size > 0 %}<details><summary>Reference values ({{ sec.values.size }})</summary><p class="pb-values">{{ sec.values | join: " · " }}</p></details>{% endif %}
+</section>
+{% endfor %}

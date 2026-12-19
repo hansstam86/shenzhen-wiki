@@ -50,5 +50,6 @@ Few of these are written rules. Where a source supports it, we cite it. Everythi
 <!-- HANS: etiquette you'd add: photos, tea, bargaining after an offer, English level, when counters close. -->
 
 ## Related
+- [Huaqiangbei in 2016: bunnie's ten-block field guide](../../topics/huaqiangbei-2016-field-guide/) and the [phrasebook](../../phrasebook/).
 - [hqb-routes](https://hansstam86.github.io/hqb-routes/), a walking-route builder for Huaqiangbei (OSM-based).
 - [The district map](../../map/).
