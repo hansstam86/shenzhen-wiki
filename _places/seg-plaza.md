@@ -34,6 +34,8 @@ On 18 May 2021 the tower began to shake and was evacuated. Inspections ruled out
 ## In 2016 (bunnie's guide)
 bunnie's market map labels SEG Plaza **6A** and calls it "the iconic SEG plaza": octagonal with twin spires, "a great landmark". The first two floors were **electronic components**; the upper floors consumer products and retail goods. Sector 6 around it was anchored by SEG Plaza in the southwest. See the [2016 field guide](../../topics/huaqiangbei-2016-field-guide/).
 
+**Block match: bunnie's 6A, confidence high.** bunnie names this building himself and its position on his map fits, so the match is solid.
+
 ## Getting there
 Metro Line 1 to [Huaqiang Road](../huaqiang-road-station/) (exit A) or Line 7 to [Huaqiang North](../huaqiang-north-station/) (exit D1).
 

@@ -20,3 +20,5 @@ Hotel next to [Huaqiang Plaza](../huaqiang-plaza/) on the pedestrian street. OSM
 
 ## In 2016 (bunnie's guide)
 bunnie labels it **5A** on his market map: "the Hua Qiang Plaza Hotel (华强广场酒店)". He called its distinctive marquee shape and height "a great landmark" and "a solid place to stay when visiting the market", with a **Starbucks on the ground floor** (2016; not re-checked). See the [2016 field guide](../../topics/huaqiangbei-2016-field-guide/).
+
+**Block match: bunnie's 5A, confidence high.** bunnie names this building himself and its position on his map fits, so the match is solid.

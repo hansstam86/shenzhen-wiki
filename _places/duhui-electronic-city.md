@@ -27,3 +27,5 @@ Address and coordinates. We could not locate it on a map.
 
 ## In 2016 (bunnie's guide)
 bunnie's map calls it **5D, "the Duhui mall"**. He says its **third floor** had "a nice collection of shops that sell tools ranging from soldering irons to BGA rework stations, as well as test equipment and cases". The JingSourcing floor list above (4F test equipment and tools, 3F connectors) differs in the floor numbers; floors move. See the [2016 field guide](../../topics/huaqiangbei-2016-field-guide/).
+
+**Block match: bunnie's 5D, confidence medium.** He names the Duhui mall himself, but OSM has no building by that name; the match is by the label's position (west of Huaqiang North Road, just north of Huaqiang Electronic World) and is a best guess.

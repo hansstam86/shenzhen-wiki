@@ -34,5 +34,7 @@ Arrive knowing the exact model. Compare three or four counters. See [Counterfeit
 ## In 2016 (bunnie's guide)
 bunnie labels it **2A**. In 2016 the **2nd and 3rd floors** were "a commodity exchange for mobile phones": booths posted lists with the current spot price of imported brand-name phones, and phones were traded by the dozen for stacks of cash. Hot new Shenzhen releases and deals could be found there. His warning: leave the DSLR at the hotel, because "quick-reacting and aggressive security guards confiscate memory cards or force the deletion of photos taken by tourists". The area right behind it (**2B**) had a few phone-repair shops, some accessories, and phone-shipping vendors. See the [2016 field guide](../../topics/huaqiangbei-2016-field-guide/).
 
+**Block match: bunnie's 2A, confidence high.** bunnie names this building himself and its position on his map fits, so the match is solid.
+
 ## Getting there
 Line 2 or 7 to [Huaqiang North](../huaqiang-north-station/), exit B (Travel China Guide). Listed hours 10:30–20:00 (unverified).
