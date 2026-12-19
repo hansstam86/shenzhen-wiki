@@ -43,9 +43,9 @@ bunnie's 2016 floor notes, next to the guides above. Where the numbers differ, f
 | Duhui | 3F tools: soldering irons to BGA rework stations, test equipment, cases. | 4F test equipment and tools; 3F FPC/USB connectors and tactile switches. |
 | Yuanwang | 2F–3F phone commodity exchange (spot prices, trades by the dozen). | 3F new phones at wholesale; upper floors refurbished-phone trade; 1F used or new phones (guides disagree). |
 | Mingtong | Wholesale of locally made phones and imitations; ~25% of shops closed for renovation. | Phones and accessories (see its page). |
-| International LED market (2016, building unmatched) | 5F–6F LED lighting; ground floor components and accessories; upper floors the exception to "better prices upstairs". | Not matched. |
-| "Golconda building" (2016, unmatched) | 3F–4F overstock and second-hand LCD panels, 7-inch to 50-inch+. | Not matched. |
-| Block 10A phone-parts building (2016, unmatched) | 2F–3F wall-to-wall iPhone spare parts; "assume nothing is factory-new". | See [Phone repair and refurb](../phone-repair-and-refurb/). |
+| International LED market (2016, building unmatched) | 5F–6F LED lighting; ground floor components and accessories; upper floors the exception to "better prices upstairs". | Best guess: Huaqiang Plaza (low confidence); see the [2016 block table](../huaqiangbei-2016-field-guide/). |
+| "Golconda building" (2016, unmatched) | 3F–4F overstock and second-hand LCD panels, 7-inch to 50-inch+. | Best guess: the [Gaokede Building](../../places/gaokede-building/) (closed 2019; medium confidence). |
+| Block 10A phone-parts building (2016) | 2F–3F wall-to-wall iPhone spare parts; "assume nothing is factory-new". | Best guess: [Feiyang Times Building](../../places/feiyang-times-building/) (medium confidence); see [Phone repair and refurb](../phone-repair-and-refurb/). |
 
 Takeaway: the **rules of thumb survive** (components low in SEG, upstairs for better prices), the **floor numbers don't**. More in [Huaqiangbei in 2016](../huaqiangbei-2016-field-guide/).
 

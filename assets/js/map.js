@@ -47,5 +47,20 @@
       chips.appendChild(b);
     });
   }
+  // 2016 blocks layer (bunnie's market map matched to buildings; guesses)
+  var blocks = window.BLOCKS || [];
+  var BC = {high:'#2f9e44', medium:'#e68a00', low:'#e03131'};
+  var bgroup = L.layerGroup();
+  blocks.forEach(function (b) {
+    var icon = L.divIcon({className: '', html: '<div class="blk" style="background:' + BC[b.conf] + (b.area ? ';border-style:dashed' : '') + '">' + esc(b.code) + '</div>', iconSize: [30, 20], iconAnchor: [15, 10]});
+    var m = L.marker([b.lat, b.lon], {icon: icon, title: 'bunnie ' + b.code});
+    m.bindPopup('<b>bunnie 2016 block ' + esc(b.code) + '</b> <small>(' + esc(b.conf) + ' confidence, best guess' + (b.area ? ', position read off his map' : '') + ')</small><br>2016: ' + esc(b.what) + '<br>Today: ' + (b.url ? '<a href="' + b.url + '">' + esc(b.now) + '</a>' : esc(b.now)) + (b.zh ? ' ' + esc(b.zh) : '') + '<br><small><a href="' + (window.BLOCKS_URL || '') + '">block table</a></small>');
+    m.addTo(bgroup);
+  });
+  var bl = document.getElementById('blocks-toggle');
+  if (bl) {
+    if (/blocks=1/.test(location.hash)) { bl.checked = true; bgroup.addTo(map); }
+    bl.onchange = function () { if (bl.checked) bgroup.addTo(map); else map.removeLayer(bgroup); };
+  }
   renderChips(); draw();
 })();

@@ -5,6 +5,7 @@ title: Map
 <h1>Huaqiangbei map <span class="zh">华强北地图</span></h1>
 <p>Every place with coordinates. Filter by type; tap a dot for the page. Dashed dots are approximate positions. Want a route? Try <a href="https://hansstam86.github.io/hqb-routes/">hqb-routes</a>, a walking-route builder for Huaqiangbei on OpenStreetMap footpaths.</p>
 <div id="chips" class="chips"></div>
+<p class="blocks-ctl"><label><input type="checkbox" id="blocks-toggle"> <b>2016 blocks</b> (bunnie's market map matched to buildings; <span style="color:#2f9e44">high</span> / <span style="color:#e68a00">medium</span> / <span style="color:#e03131">low</span> confidence, best guesses; <a href="{{ '/topics/huaqiangbei-2016-field-guide/' | relative_url }}">table</a>)</label></p>
 <div id="bigmap"></div>
 <p class="legend">Map data © OpenStreetMap contributors. Most coordinates come from OSM; a few are approximate and marked as such on each page.</p>
 {% assign unmapped = site.places | where_exp: "p", "p.lat == nil" %}
@@ -21,5 +22,12 @@ window.PLACES = [
 {% for p in site.places %}{"name_en": {{ p.name_en | jsonify }}, "name_zh": {{ p.name_zh | jsonify }}, "type": {{ p.type | jsonify }}, "lat": {{ p.lat | default: 0 | jsonify }}, "lon": {{ p.lon | default: 0 | jsonify }}, "status": {{ p.status | jsonify }}, "coords": {{ p.coords | jsonify }}, "url": {{ p.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}
 {% endfor %}
 ].map(function(p){ if(!p.lat) { p.lat = null; p.lon = null; } return p; });
+</script>
+<script>
+window.BLOCKS_URL = {{ "/topics/huaqiangbei-2016-field-guide/" | relative_url | jsonify }};
+window.BLOCKS = [
+{% for b in site.data.blocks2016 %}{"code": {{ b.code | jsonify }}, "conf": {{ b.conf | jsonify }}, "lat": {{ b.lat }}, "lon": {{ b.lon }}, "area": {{ b.area | default: false }}, "now": {{ b.now_en | jsonify }}, "zh": {{ b.now_zh | jsonify }}, "what": {{ b.what | jsonify }}, "url": {% if b.place != "" and b.place %}{{ "/places/" | append: b.place | append: "/" | relative_url | jsonify }}{% else %}null{% endif %}}{% unless forloop.last %},{% endunless %}
+{% endfor %}
+];
 </script>
 <script src="{{ '/assets/js/map.js' | relative_url }}"></script>

@@ -86,3 +86,6 @@ h1 .zh{color:var(--red);font-size:.85em;margin-left:.3rem}
 #pb-show .small{margin-top:1rem;font-size:1.3rem;color:#ccc}
 #pb-show .small i{display:block;color:#999;font-size:1rem}
 #pb-show .close{position:absolute;top:.8rem;right:.8rem;background:#fff;color:#000;border:0;border-radius:6px;padding:.6rem 1rem;font-size:1rem}
+
+.blk{min-width:28px;height:20px;border-radius:4px;border:2px solid #fff;box-shadow:0 0 3px #000;color:#fff;font:700 11px/16px sans-serif;text-align:center}
+.blocks-ctl{margin:.4rem 0}

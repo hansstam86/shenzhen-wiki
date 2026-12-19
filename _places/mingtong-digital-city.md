@@ -27,5 +27,7 @@ Elecrow lists it among places for phone accessories and repair parts; guides dis
 ## In 2016 (bunnie's guide)
 bunnie labels it **2C, "the Mingtong Digital Mall"**: a wholesale market for locally produced phones, with "all manner of amusing phones", some "stunning reproductions of brand-name phones" and second-hand phones. At the time of writing it was being renovated and about a quarter of the shops were closed. See the [2016 field guide](../../topics/huaqiangbei-2016-field-guide/).
 
+**Block match: bunnie's 2C, confidence high.** bunnie names this building himself and its position on his map fits, so the match is solid.
+
 ## Getting there
 Line 2/7 [Huaqiang North](../huaqiang-north-station/), exit B (Travel China Guide). Listed hours 10:00–20:00 (unverified).

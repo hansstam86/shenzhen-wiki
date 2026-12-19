@@ -33,6 +33,7 @@ Rough mental model:
 - **Middle:** [Huaqiang North station](../../places/huaqiang-north-station/), accessories, cameras, used Apple.
 - **North:** phones and wholesale ([Yuanwang](../../places/yuanwang-digital-mall/), [Mingtong](../../places/mingtong-digital-city/)).
 - **Underground:** the [metro street](../../places/huaqiang-north-metro-street/) joins three stations.
+- **West edge, for a proper meal:** [9-Square Shopping Mall](../../places/9-square-shopping-mall/) (九方). Founder's pick: its basement food, especially the dumpling place.
 
 See [Which floor sells what](../../topics/which-floor-sells-what/).
 
