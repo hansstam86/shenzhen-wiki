@@ -17,6 +17,7 @@ tags: ["makerspace", "prototyping", "coworking", "community", "hardware"]
 status: "good"
 last_checked: "2026-12-19"
 sources: [{"title": "TroubleMaker Shenzhen (official site)", "url": "https://troublemakershenzhen.com/"}, {"title": "TroubleMaker contact & location", "url": "https://troublemakershenzhen.com/contact/"}]
+image: ""
 ---
 
 A shared hardware lab and coworking space in the middle of Huaqiangbei, in the building next to SEG Plaza. It has been running since May 2016, and it is very much alive: we visited in December 2026. If you're a foreign hardware founder in HQB, this is the place to get things made, ask questions and meet people doing the same.
@@ -42,3 +43,5 @@ A shared hardware lab and coworking space in the middle of Huaqiangbei, in the b
 They run workshops, talks and group activities (their own Yunnan coffee tasting among them), and they've hosted hardware meetups over the years. Event dates go out through their newsletter, not a public calendar.
 
 <!-- HANS: what's the best thing to do there as a first-timer? Who to ask for (Henk?), and any meetup history worth telling? -->
+
+<!-- HANS: photo wanted -->

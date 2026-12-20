@@ -8,6 +8,9 @@ last_checked: "2026-12-19"
 bunnie: true
 bunnie_changes: "split into 2026 update and bunnie's 2016 notes; 2016 prices kept as printed"
 sources: [{"title": "Andrew bunnie Huang: The Essential Guide to Electronics in Shenzhen (2016, CC BY-NC-SA 4.0), free PDF", "url": "https://bunniefoo.com/bunnie/essential/essential-guide-shenzhen-web.pdf"}, {"title": "Shenzhen Government Online: checkpoints", "url": "https://www.sz.gov.cn/en_szgov/news/infocus/szhighqualitydevelopment/services/checkpoints/"}, {"title": "Cathay Pacific: Hong Kong airport to Shenzhen airport (ferry transfer note)", "url": "https://www.cathaypacific.com/cx/en_CN/inspiration/travel/how-to-get-to-shenzhen-airport-from-hong-kong-airport.html"}, {"title": "Travel China Guide: Hong Kong to Shenzhen high-speed trains", "url": "https://travelchinaguide.com/china-trains/high-speed/hongkong-shenzhen.htm"}]
+image: "luohu-port-front-2023.jpg"
+image_alt: "The Luohu Port building from the footbridge"
+image_caption: "The Luohu Port building (Aug 2023)."
 ---
 
 Most first-timers from the West arrive via **Hong Kong airport (HKG)**. See also [Getting to Huaqiangbei](../getting-there/) for the Huaqiangbei side, and [Which border crossing](../which-border-crossing/).

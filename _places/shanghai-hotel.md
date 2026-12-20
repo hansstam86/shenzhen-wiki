@@ -15,6 +15,7 @@ bunnie_changes: "text-only summary of one 2016 map note, plus the OSM location"
 status: "stub"
 last_checked: "2026-12-19"
 sources: [{"title": "Andrew bunnie Huang: The Essential Guide to Electronics in Shenzhen (2016, CC BY-NC-SA 4.0), free PDF", "url": "https://bunniefoo.com/bunnie/essential/essential-guide-shenzhen-web.pdf"}, {"title": "OpenStreetMap way 616351239", "url": "https://www.openstreetmap.org/way/616351239"}]
+image: ""
 ---
 
 A hotel just west of the market core, mapped in OpenStreetMap as way 616351239 (上海宾馆, "Shanghai Hotel").
@@ -26,3 +27,5 @@ Handy as a taxi destination if you need an easy-to-say landmark near the west en
 
 ## Wanted
 Current star rating, price range and whether the "easy taxi landmark" still holds. We have not stayed here.
+
+<!-- HANS: photo wanted -->

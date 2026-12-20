@@ -17,6 +17,7 @@ feature_pattern: "one product"
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "TMTPost: Henggang eyewear in decline (27 Apr 2022)", "url": "https://www.tmtpost.com/6091290.html"}, {"title": "Longgang Government Online: Henggang builds AI eyewear hub (Jul 2026)", "url": "https://www.lg.gov.cn/english/news/latestnews/content/post_12885388.html"}, {"title": "21st Century Business Herald: Henggang AI+ Eyewear Center opens (8 Jul 2026)", "url": "https://www.sfccn.com/2026/dawanqu_gj_78/2176768.html"}, {"title": "Longgang Government Online: Longgang supplies half of the globe's premium eyewear", "url": "https://www.lg.gov.cn/english/investment/businessenvironment/content/post_12861023.html"}, {"title": "Longgang policy for traditional industries (search summary of oeeee, Aug 2026)", "url": "https://m.mp.oeeee.com/a/BAAFRD0000202608111642054.html"}, {"title": "OpenStreetMap / Nominatim: Tangkeng and Henggang metro stations", "url": "https://nominatim.openstreetmap.org/"}]
+image: ""
 ---
 
 Henggang (横岗, Héngǎng) is a subdistrict of [Longgang](../../districts/longgang/) in the east of Shenzhen, and it is where a very large share of the world's mid-to-high-end glasses frames are made. It was once named in the same breath as Dafen's oil paintings, Huaqiangbei's electronics and [Shuibei](../shuibei-jewelry-district/)'s jewellery (TMTPost, 2022). This is a place of factories and trade malls, not tourist sights.
@@ -53,3 +54,5 @@ For a hardware team this is a deep, old supply chain for a product that is turni
 - Whether the exact metro "Exit" names matter; none are sourced here.
 - Coordinates are approximate (between the two stations, per OSM).
 - No sourced opening hours. The 2026 Longgang policy details were seen only in a search summary.
+
+<!-- HANS: photo wanted -->

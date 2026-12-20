@@ -8,6 +8,9 @@ last_checked: "2026-12-19"
 bunnie: true
 bunnie_changes: "reformatted for the web; 2016 advice marked; arrival-card update added"
 sources: [{"title": "Andrew bunnie Huang: The Essential Guide to Electronics in Shenzhen (2016, CC BY-NC-SA 4.0), free PDF", "url": "https://bunniefoo.com/bunnie/essential/essential-guide-shenzhen-web.pdf"}, {"title": "China consulate (Chicago): online arrival card notice (4 Dec 2025)", "url": "https://chicago.china-consulate.gov.cn/eng/zytz_0/202512/t20251204_11767048.htm"}]
+image: "futian-port-hall.jpg"
+image_alt: "The arrivals hall at Futian Checkpoint"
+image_caption: "The hall at Futian Checkpoint (Jun 2024)."
 ---
 
 ## 2026 update

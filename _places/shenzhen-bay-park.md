@@ -13,11 +13,40 @@ area: "108.07 ha, about 13 km long (Wikipedia)"
 hours: "Open-air coastal park; no fixed gate hours in our sources (unverified)"
 metro: "Shenzhen Bay Park station; one guide names Line 9 (unverified). Talent Park station on Line 13 for the Nanshan end."
 tags: ["waterfront", "cycling", "mangroves", "birds", "sunset", "drone show"]
-image: ""
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "Wikipedia: Shenzhen Bay Park", "url": "https://en.wikipedia.org/wiki/Shenzhen_Bay_Park"}, {"title": "Eye Shenzhen: 10,197-drone show at Shenzhen Bay Park (27 Sep 2024)", "url": "https://www.eyeshenzhen.com/content/2024-09/27/content_31240034.htm"}, {"title": "Wikipedia: Shenzhen Bay Port (Bay Bridge opening, 1 July 2007)", "url": "https://en.wikipedia.org/wiki/Shenzhen_Bay_Port"}, {"title": "HK Highways Department factsheet: Shenzhen Bay Bridge", "url": "https://www.hyd.gov.hk/en/information_corner/hyd_factsheets/doc/e_Shenzhen_Bay_Bridge.pdf"}, {"title": "OpenStreetMap node 3433943197", "url": "https://www.openstreetmap.org/node/3433943197"}]
+image: "shenzhen-bay-park-promenade.jpg"
+image_alt: "Shenzhen Bay Park waterfront promenade with the Houhai skyline"
+image_caption: "The bay promenade with the Houhai towers (2024)."
 ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="shenzhen-bay-park-lighthouse.jpg" caption="A lighthouse-style marker on the promenade (2024)." %}<!-- /img -->
 
 ## What it is
 Shenzhen's waterfront. Shenzhen Bay Park is a car-free strip of reclaimed land about **13 km** long along the north shore of Shenzhen Bay (Deep Bay), 108 hectares, from near the Shenzhen Bay Bridge at Wanghai Road to the mangrove reserve in the east (Wikipedia). It runs across Nanshan and Futian and consists of two parts: the Shenzhen Bay Coastal Leisure Zone in the south-west and the Mangrove Coastal Eco-Park in the east. Wikipedia estimates about 12 million visitors a year. The Hong Kong hills (the New Territories) are across the water.
@@ -32,6 +61,33 @@ It started as an intertidal flat. The land was reclaimed for Binhe Boulevard. To
 - **The Bay Bridge in the distance.** The Shenzhen Bay Bridge (Hong Kong–Shenzhen Western Corridor) crosses the bay from Shekou. It opened on 1 July 2007 and is about 5.5 km long. It is a **vehicle crossing**; we found nothing about walking or cycling across.
 - **Shows.** A drone show with 10,197 drones was held at Shenzhen Bay Park on 26 September 2024 (two Guinness records). We found no official recurring schedule for 2026. See [Talent Park](../talent-park/) for the weekly show claim.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="shenzhen-bay-park-bridge-view.jpg" caption="Looking across the bay from the promenade (2024)." %}<!-- /img -->
+
 ## Best time to go
 - **Sunset** is the highlight, and the park is busiest on weekend evenings.
 - **Weekday mornings** are best for running. Midday in summer is hot, with little shade.
@@ -43,6 +99,33 @@ Wikipedia says a Shenzhen Bay Park metro station and buses serve the park. One g
 
 ## Nearby
 [Talent Park](../talent-park/), [Futian Mangrove Nature Reserve](../futian-mangrove-nature-reserve/), [Houhai](../../districts/houhai/), [Shekou](../../districts/shekou/) and [Shenzhen Bay Port](../shenzhen-bay-port/).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="shenzhen-bay-park-rainbow.jpg" caption="A rainbow over the bay, looking towards the Hong Kong side." %}<!-- /img -->
 
 ## Local tips
 - Locals cycle the whole length at an easy pace in the evening; take it as a casual 90-minute ride.

@@ -5,7 +5,7 @@ title: Topics
 <h1>Topics &amp; guides <span class="zh">专题</span></h1>
 <div class="cards">
 {% assign ts = site.topics | sort: "title" %}
-{% for t in ts %}<a class="card" href="{{ t.url | relative_url }}"><b>{{ t.title }}</b><span class="zh">{{ t.title_zh }}</span><br><span>{{ t.summary }}</span></a>
+{% for t in ts %}<a class="card" href="{{ t.url | relative_url }}">{% include thumb.html doc=t %}<b>{{ t.title }}</b><span class="zh">{{ t.title_zh }}</span><br><span>{{ t.summary }}</span></a>
 {% endfor %}
 </div>
 <p><a href="{{ '/wanted/' | relative_url }}">Topics we want but don't have yet →</a></p>

@@ -5,8 +5,10 @@ title_zh: "深圳周末去哪儿"
 summary: "A half-day, a full day and a rainy-day plan for a free afternoon or Sunday, built from the landmark and park pages. Mostly free; confirm hours and booking before you go."
 status: "good"
 last_checked: "2026-12-20"
-image: ""
 sources: [{"title": "Shenzhen Government Online: Futian CBD light show pause (China Daily HK, 22 Apr 2026)", "url": "https://www.chinadailyhk.com/article/632386"}, {"title": "Shenzhen Government Online: Shenzhen Opera House expected to finish by end of 2028", "url": "https://www.sz.gov.cn/en_szgov/news/latest/content/post_13045027.html"}, {"title": "Designboom: Jean Nouvel's Shenzhen Opera House, completion set for 2028", "url": "https://www.designboom.com/architecture/jean-nouvel-shenzhen-opera-house-waterfront-completion-2028/"}, {"title": "Eye Shenzhen: drone show at Talent Park and Civic Center, Aug 2025", "url": "https://www.eyeshenzhen.com/content/2025-08/27/content_31675808.htm"}, {"title": "Each linked place page lists its own sources", "url": "https://hansstam86.github.io/shenzhen-wiki/map/"}]
+image: "shenzhen-bay-park-promenade.jpg"
+image_alt: "Shenzhen Bay Park promenade with towers in the distance"
+image_caption: "The Shenzhen Bay promenade (2024)."
 ---
 
 You have a free afternoon or a Sunday and you are tired of markets. These plans use the pages in this wiki. **Always check hours and any booking before you go:** several sources conflict, and every page says what is unverified. Metro is the default way to move; allow time for walking between places.

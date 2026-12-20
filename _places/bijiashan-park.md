@@ -13,10 +13,12 @@ hours: "6:00–23:00 per the Shenzhen government listing and several guides; one
 metro: "Line 10 Donggualing station, Exit E (named by the city government as closest); alternatives per guides: Line 9 Yinhu Exit B, Line 7 Huangmugang Exit C"
 address: "26 Meigang Road, Futian"
 tags: ["park", "hill", "lake", "hiking", "birds"]
-image: ""
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "Wikipedia (zh): 笔架山公园", "url": "https://zh.wikipedia.org/wiki/笔架山公园"}, {"title": "Shenzhen Government Online: Bijiashan Park", "url": "https://www.sz.gov.cn/en_szgov/travel/natural/content/post_1354264.html"}, {"title": "Trip.com: Bijiashan Park", "url": "https://au.trip.com/travel-guide/shenzhen/bijiashan-park-83253/"}, {"title": "OpenStreetMap way 98999987", "url": "https://www.openstreetmap.org/way/98999987"}]
+image: "bijiashan-park-view.jpg"
+image_alt: "Telephoto view of Futian skyscrapers with hills behind, taken from Bijia Hill"
+image_caption: "A telephoto view over Futian from Bijia Hill. (Not a photo of the park itself; a park photo is wanted.)"
 ---
 
 ## What it is

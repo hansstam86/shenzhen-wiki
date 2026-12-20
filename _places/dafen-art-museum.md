@@ -13,9 +13,37 @@ tags: ["museum", "art", "free"]
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "Wikipedia: Dafen Art Museum", "url": "https://en.wikipedia.org/wiki/Dafen_Art_Museum"}, {"title": "Shenzhen Government Online / Nanfang News Network (updated 4 Jul 2025)", "url": "https://www.sz.gov.cn/en_szgov/aboutsz/photos/content/post_12264255.html"}, {"title": "Bendibao (本地宝): 大芬油画村 (27 Jul 2021)", "url": "https://m.bendibao.com/show800192.html"}, {"title": "Bendibao (本地宝): 大芬美术馆 / opening hours page (2026)", "url": "https://m.bendibao.com/show1014171.html"}, {"title": "OpenStreetMap way 248181064 (Dafen Art Museum)", "url": "https://www.openstreetmap.org/way/248181064"}]
+image: "dafen-art-museum.jpg"
+image_alt: "The low, dark-grey Dafen Art Museum building seen from the plaza"
+image_caption: "Dafen Art Museum (Feb 2025)."
 ---
 
 The Dafen Art Museum (大芬美术馆) was completed in 2007 and designed by the architecture firm Urbanus (Wikipedia). Wikipedia says the Chinese government paid 100 million yuan; the Shenzhen government (2025) says it covers about 20,000 m² and was then the largest museum in Shenzhen by exhibition area, and that it won a "Best Public Project" award in 2008. The aim was to change Dafen's image from replica factory to art centre (Wikipedia).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="dafen-art-museum-night.jpg" caption="The museum sign at night (Oct 2023)." %}<!-- /img -->
 
 ## Visiting
 - **Free** entry (Bendibao, 2021).

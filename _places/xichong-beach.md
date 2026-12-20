@@ -12,10 +12,12 @@ area: "Several km of beach, split into numbered sections (No. 1 to 4 on OSM)"
 hours: "Unverified; the resort has been operated by OCT Group since August 2020, so fees or gates may apply"
 metro: "Line 8 Xichong station per our earlier note and a January 2026 notice about feeder buses (E92, 2 RMB); exact distance to the beach unverified. Or Line 3 to He'ao (Exit D) then bus 833 to Nan'ao terminal (official guide)."
 tags: ["beach", "Dapeng", "coast", "hiking", "Qiniangshan"]
-image: ""
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "Wikipedia (zh): 西涌", "url": "https://zh.wikipedia.org/wiki/西涌"}, {"title": "Wikipedia: Dapeng New District", "url": "https://en.wikipedia.org/wiki/Dapeng_New_District"}, {"title": "Shenzhen Government Online: Xichong scenic spot", "url": "https://www.sz.gov.cn/en_szgov/travel/natural/content/post_9984862.html"}, {"title": "Shenzhen Government Online: Xichong beach (city walk)", "url": "https://www.sz.gov.cn/en_szgov/news/infocus/SZCitywalk/Explore/Attractions/content/post_11857065.html"}, {"title": "Shenzhen Government Online notice on Line 8 feeder buses (Jan 2026)", "url": "https://www.sz.gov.cn/en_szgov/news/notices/content/post_12589348.html"}, {"title": "OpenStreetMap node 6726139335 (beach No. 1) and 6726139345 (beaches No. 3-4)", "url": "https://www.openstreetmap.org/node/6726139335"}]
+image: "xichong-beach-sunset.jpg"
+image_alt: "Sunset over Xichong beach with two small islands offshore"
+image_caption: "Sunset on Xichong beach (2009)."
 ---
 
 ## What it is

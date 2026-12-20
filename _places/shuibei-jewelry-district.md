@@ -17,6 +17,7 @@ feature_pattern: "one product, urban village"
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "People's Daily: Shuibei, China's jewelry capital (Dec 2024)", "url": "https://en.people.cn/n3/2024/1205/c90000-20250581.html"}, {"title": "China News Service: why Shuibei became the biggest gold-jewellery cluster (Jun 2024)", "url": "https://www.chinanews.com.cn/gsztc/2024/06-17/10235009.shtml"}, {"title": "Shenzhen Government Online: Shuibei", "url": "https://www.sz.gov.cn/en_szgov/news/infocus/SZCitywalk/Explore/Attractions/content/post_12465458.html"}, {"title": "10jqka: field visit to Shuibei (14 Nov 2026)", "url": "https://news.10jqka.com.cn/20261114/c681826223.shtml"}, {"title": "Guangming Daily (gmw.cn): traps in the gold market (14 Mar 2026)", "url": "https://m.gmw.cn/2026-03/14/content_1304375412.htm"}, {"title": "Wikipedia: Shuibei station", "url": "https://en.wikipedia.org/wiki/Shuibei_station"}, {"title": "Eastmoney: Shuibei livestream sales (Aug 2026)", "url": "https://finance.eastmoney.com/a/202608153842411852.html"}, {"title": "SCMP: Shenzhen market, golden week tourists (Oct 2025; search snippet only)", "url": "https://www.scmp.com/economy/china-economy/article/3370336/shenzhen-market-golden-week-tourists-flock-buy-discount-gold-jewellery"}, {"title": "Bendibao: Shuibei station / trade center address", "url": "https://m.bendibao.com/ditie/zd_shuibei.shtml"}, {"title": "OpenStreetMap / Nominatim: Shuibei station", "url": "https://nominatim.openstreetmap.org/"}]
+image: ""
 ---
 
 Shuibei (水贝, Shuǐbèi) is a village in northern [Luohu](../../districts/luohu/) that sells gold by the gram, in buildings where a quote can change while you are still talking. It is not electronics, but it is the closest thing Shenzhen has to a second [Huaqiangbei](../../districts/huaqiangbei/): one small area, one product, an entire supply chain within walking distance. Hardware people tend to find it oddly familiar.
@@ -73,3 +74,5 @@ Shuibei shows the Shenzhen pattern in a different material: dense cluster, short
 ## Unverified
 - The claim that Hong Kong jewellers moved *into* Shuibei in the 1990s; sources say Hong Kong makers moved factories to Shenzhen in the late 1980s.
 - Current opening hours, whether free purity testing is still offered, and the exact status of the 2024-2026 street redevelopment.
+
+<!-- HANS: photo wanted -->

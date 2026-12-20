@@ -14,6 +14,7 @@ tags: ["stadium", "sports", "metro"]
 status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "Wikipedia: Shenzhen Universiade Sports Centre", "url": "https://en.wikipedia.org/wiki/Shenzhen_Universiade_Sports_Centre"}]
+image: ""
 ---
 
 A large sports complex in Longgang that opened in 2011 for the Summer Universiade. It has a 60,334-seat main stadium, an 18,000-seat arena, a cricket ground and an aquatic centre (Wikipedia). It has also hosted an NHL pre-season game (15 September 2018).
@@ -26,3 +27,5 @@ Mostly as a landmark and transit point. Universiade station is where Metro Lines
 - Events decide whether the grounds are open; check before you go.
 
 <!-- HANS: Do you ever change here for Line 14 to Pingshan, and is the interchange easy? -->
+
+<!-- HANS: photo wanted -->

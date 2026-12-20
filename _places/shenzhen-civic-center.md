@@ -14,11 +14,40 @@ hours: "Public plaza and park open; opening hours for the interior and museums u
 metro: "Civic Center station, Line 4 (existing note); Children's Palace on Lines 3/4 also nearby (one guide, unverified)"
 address: "Fuzhong 3rd Road, Futian"
 tags: ["landmark", "government", "CBD", "architecture", "light show"]
-image: ""
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "Wikipedia: Civic Center (Shenzhen)", "url": "https://en.wikipedia.org/wiki/Shenzhen_Civic_Center"}, {"title": "Wikipedia (zh): 市民中心 (深圳)", "url": "https://zh.wikipedia.org/wiki/深圳市民中心"}, {"title": "China Daily HK: Futian CBD light show pause (22 Apr 2026)", "url": "https://www.chinadailyhk.com/article/632386"}, {"title": "Shenzhen Government Online: APEC 2026 light show coverage", "url": "https://www.sz.gov.cn/en_szgov/news/infocus/APEC2026/News/content/post_13067312.html"}, {"title": "Eye Shenzhen: Civic Center and Talent Park drone show, Aug 2025", "url": "https://www.eyeshenzhen.com/content/2025-08/27/content_31675808.htm"}, {"title": "OpenStreetMap relation 10837975", "url": "https://www.openstreetmap.org/relation/10837975"}]
+image: "shenzhen-civic-center-plaza.jpg"
+image_alt: "The Civic Center roof across the long plaza, with Ping An tower behind"
+image_caption: "The Civic Center on the central axis, with the Ping An tower behind (Sep 2026)."
 ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="shenzhen-civic-center-wing.jpg" caption="The flying roof and a corner of the complex." %}<!-- /img -->
 
 ## What it is
 The Civic Center is Shenzhen's town hall: a long, low building with a huge blue roof that looks like a bird about to take off, set in the middle of the Futian CBD. It houses the city government, the municipal people's congress, the Shenzhen Museum (see [Shenzhen Museum](../shenzhen-museum/)), an industry exhibition hall, an archive and a conference hall (zh Wikipedia). It is the middle of a **2 km central axis** that starts at [Lianhuashan Park](../lianhuashan-park/) in the north, passes through the Civic Center and ends at the convention and exhibition centre in the south (English Wikipedia).
@@ -37,6 +66,33 @@ The Civic Center is Shenzhen's town hall: a long, low building with a huge blue 
 - **Follow the axis.** Walk from [Lianhuashan](../lianhuashan-park/) (the Deng statue faces the Civic Center), across the footbridge, through the plaza, and south toward the convention centre and the CBD towers.
 - **Light and drone shows.** The Futian CBD facade light show is the signature "nightscape". The district announced that it would **pause from 30 April to 1 October 2026** for upgrades (China Daily HK). A four-night show ran for APEC on 12–15 November on the upgraded system, and viewing at Civic Center Square needed a reservation through the "Futian CBD Nightscape Lighting Reservation and Guidance" mini-program (Shenzhen government APEC coverage). We could not confirm the regular schedule after that. Separately, a drone and one-hour light show took place at the Civic Center and Talent Park in August 2025 and all reservations were gone in 46 minutes (Eye Shenzhen). The Glow Shenzhen 2026 light season opened 10 December with a Futian programme at the Civic Center (city press).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="shenzhen-civic-center-from-lianhuashan.jpg" caption="From Lianhuashan hill, looking down the axis (2018)." %}<!-- /img -->
+
 ## Best time to go
 - **Weekday mornings:** empty plaza, clean light, no queue at the museum.
 - **Dusk and after:** the roof and the CBD facades. Check whether a show is on and if reservations are required.
@@ -48,6 +104,33 @@ Line 4 to Civic Center station (existing page); Children's Palace station (Lines
 
 ## Nearby
 [Lianhuashan Park](../lianhuashan-park/), [Shenzhen Museum](../shenzhen-museum/), [Shenzhen Library and Concert Hall](../shenzhen-library-concert-hall/), [Ping An Finance Centre](../ping-an-finance-centre/), and the rest of [Futian CBD](../../districts/futian-cbd/).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="shenzhen-civic-center-night.jpg" caption="The roof lit at night (2018)." %}<!-- /img -->
 
 ## Local tips
 - Security may ask for ID when you enter government parts of the building; carry your passport (a reasonable precaution, unverified for the museum).

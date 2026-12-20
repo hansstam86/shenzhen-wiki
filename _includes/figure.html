@@ -1,0 +1,7 @@
+{% comment %}Body image: {% include figure.html file="x.jpg" caption="..." alt="..." %}{% endcomment %}
+{% assign im = site.data.images[include.file] %}{% if im %}
+<figure class="photo">
+<a href="{{ im.dir | prepend: '/assets/img/' | append: '/' | append: include.file | relative_url }}"><img src="{{ im.dir | prepend: '/assets/img/' | append: '/' | append: include.file | relative_url }}" alt="{{ include.alt | default: include.caption | escape }}" loading="lazy" decoding="async" width="{{ im.w }}" height="{{ im.h }}"></a>
+<figcaption>{{ include.caption }}<span class="credit">{% include credit.html file=include.file %}</span></figcaption>
+</figure>
+{% endif %}

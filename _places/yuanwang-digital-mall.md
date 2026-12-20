@@ -18,9 +18,25 @@ bunnie_changes: "text-only summary of the 2016 map notes; current details from o
 status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "Andrew bunnie Huang: The Essential Guide to Electronics in Shenzhen (2016, CC BY-NC-SA 4.0), free PDF", "url": "https://bunniefoo.com/bunnie/essential/essential-guide-shenzhen-web.pdf"}, {"title": "Wikipedia: Yuanwang digital mall", "url": "https://en.wikipedia.org/wiki/Yuanwang_digital_mall"}, {"title": "Cathay Pacific: Where to buy tech in Shenzhen (Jun 2026)", "url": "https://www.cathaypacific.com/cx/en_GB/inspiration/shopping/shenzhen-guide-huaqiangbei-electronics-market.html"}, {"title": "JingSourcing: Huaqiangbei Electronics Market guide", "url": "https://jingsourcing.com/b-huaqiangbei-electronics-market/"}, {"title": "Travel China Guide: Top 8 Shenzhen Electronics Malls", "url": "https://www.travelchinaguide.com/cityguides/guangdong/shenzhen-electronics-malls.htm"}, {"title": "OpenStreetMap way 351753044", "url": "https://www.openstreetmap.org/way/351753044"}]
+image: "yuanwang-digital-mall-front.jpg"
+image_alt: "The 远望 Yuanwang Digital Mall facade on Huaqiang North Road"
+image_caption: "The Yuanwang Digital Mall (远望数码城) frontage (Jul 2023)."
 ---
 
 The big phone building. Cathay Pacific places it in the **Hualianfa Building (华联发大厦)**, 2006 North Huaqiang Road, which is how we located it on the map. Wikipedia calls it the world's largest one-stop cellphone and digital procurement centre.
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="yuanwang-digital-mall-escalators.jpg" caption="Escalators and counters inside (Mar 2024)." %}<!-- /img -->
 
 ## Which floor
 - **1F:** used phones, accessories, phone repair services (JingSourcing); new handsets from major brands (Cathay). The guides disagree, so look.

@@ -21,9 +21,22 @@ status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "Wikipedia: Nanshan District, Shenzhen", "url": "https://en.wikipedia.org/wiki/Nanshan_District,_Shenzhen"}, {"title": "Chinese Wikipedia: 南山区 (深圳市)", "url": "https://zh.wikipedia.org/wiki/南山区_(深圳市)"}, {"title": "Wikipedia: Shekou", "url": "https://en.wikipedia.org/wiki/Shekou"}, {"title": "Wikipedia: Qianhai", "url": "https://en.wikipedia.org/wiki/Qianhai"}, {"title": "Wikipedia: Line 1 (Shenzhen Metro)", "url": "https://en.wikipedia.org/wiki/Line_1_(Shenzhen_Metro)"}, {"title": "Wikipedia: Line 2 (Shenzhen Metro)", "url": "https://en.wikipedia.org/wiki/Line_2_(Shenzhen_Metro)"}, {"title": "Wikipedia: Shenzhen Bay Port", "url": "https://en.wikipedia.org/wiki/Shenzhen_Bay_Port"}]
 wanted: [{"title": "Nantou Ancient City (南头古城)", "slug": "nantou-ancient-city", "hint": "The old Bao'an county seat; what is left, how to visit."}, {"title": "Shenzhen University and University Town", "slug": "university-town", "hint": "SUSTech, Tsinghua SIGS, PKU Shenzhen, HIT Shenzhen: how the campuses fit together."}, {"title": "Tencent and the Science Park HQ cluster", "slug": "science-park-hq-cluster", "hint": "Which big companies sit where; what is visible from the street."}, {"title": "Shekou ferry terminal", "slug": "shekou-ferry-terminal", "hint": "Routes to Hong Kong, Macau, Zhuhai; schedule and baggage tips."}, {"title": "Dachong and Baishizhou urban villages", "slug": "baishizhou", "hint": "Urban village next to Window of the World; what it is like, redevelopment status."}, {"title": "Nanshan Park (南山公园) and Tanglangshan", "slug": "tanglangshan", "hint": "Hiking and views over the bay."}, {"title": "Xili Lake and Xili", "slug": "xili", "hint": "Universities, lake, the northern subdistrict."}, {"title": "Shenzhen Talent Park (人才公园)", "slug": "talent-park", "hint": "Houhai waterfront park and the skyline."}]
+image: "nanshan-shenzhen-bay-skyline.jpg"
+image_alt: "The Shenzhen Bay skyline in Nanshan with towers beside the water"
+image_caption: "The Shenzhen Bay skyline in Nanshan (Nov 2020)."
 ---
 
 Nanshan (南山) is the southwest corner of Shenzhen, facing Hong Kong across Shenzhen Bay. It is where the SEZ story started on the ground (Shekou, 1979), and today it is the tech district: Science Park, Qianhai, university campuses and a long waterfront. It is greener and calmer than Huaqiangbei, and more expensive.
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="nanshan-shekou-skyline.jpg" caption="The Shekou waterfront from the sea (Feb 2021)." %}<!-- /img -->
 
 ## Hardware and industry
 - **Science Park / Hi-Tech Park (科技园 / 高新区).** Shenzhen's first high-tech cluster. Chinese Wikipedia says Tencent and Huawei were born here. Public big names with headquarters in the district: Tencent, ZTE, DJI, China Merchants Shekou, China Resources (English Wikipedia list). See [Nanshan Science Park](../nanshan-science-park/).
@@ -47,6 +60,16 @@ Eight subdistricts, 105 community committees (Chinese Wikipedia, checked Dec 202
 | 招商街道 | Zhāoshāng | Sea World area; named after China Merchants |
 | 粤海街道 | Yuèhǎi | [Science Park](../nanshan-science-park/) and [Houhai](../houhai/) |
 | 桃源街道 | Táoyuán | SUSTech (per OSM address) |
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="nanshan-china-resources-hq.jpg" caption="China Resources Headquarters and the Shenzhen Bay Sports Center from Talent Park (Dec 2020)." %}<!-- /img -->
 
 ## Getting there
 - **Metro:** seven or eight lines serve Nanshan (Lines 1, 2, 5, 7, 9, 11, 12, 13; Chinese Wikipedia). Line 1 runs Window of the World, Baishizhou, Hi-Tech Park, Shenzhen University, Taoyuan, Daxin, Qianhaiwan. Line 2 runs along the coast: Hongshuwan, Houhai, Dongjiaotou, Sea World, Shekou Port, Chiwan. Line 13 serves Shenzhen Bay Checkpoint.

@@ -16,6 +16,9 @@ Anyone can edit. You need a free GitHub account. You don't need to know Git.
 2. On GitHub: *Add file → Create new file*, name it `_places/your-place.md`, paste, fill in.
 3. Open a pull request.
 
+## Add a photo
+📷 Got a photo of a market, exit, floor directory or street? That's the most useful thing you can add. Release it as CC BY-SA 4.0 and either open a [GitHub issue]({{ site.repo }}/issues/new) with the photo attached (we add it), or follow the [photo steps]({{ site.repo }}/blob/main/CONTRIBUTING.md#adding-photos). All credits are on the [image credits page]({{ '/about/image-credits/' | relative_url }}).
+
 ## Rules, short version
 - Only write what you know or can source. Unsure? Write "unverified" or skip it.
 - Never invent shop names, floor numbers, hours or dates.

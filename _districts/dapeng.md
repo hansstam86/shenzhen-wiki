@@ -23,9 +23,21 @@ status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "Wikipedia: Dapeng New District", "url": "https://en.wikipedia.org/wiki/Dapeng_New_District"}, {"title": "Wikipedia (zh): 大鹏新区", "url": "https://zh.wikipedia.org/wiki/大鹏新区"}, {"title": "Wikipedia: Dapeng Fortress", "url": "https://en.wikipedia.org/wiki/Dapeng_Fortress"}, {"title": "Shenzhen Government Online: Line 8 Phase III to Dapeng", "url": "https://www.sz.gov.cn/en_szgov/news/notices/content/post_12574766.html"}]
 wanted: [{"title": "Nan'ao old town (南澳)", "slug": "nanao", "hint": "Fishing town on the east coast; seafood"}, {"title": "Kuichong (葵涌)", "slug": "kuichong", "hint": "Northern subdistrict; industry and schools"}, {"title": "Jiaochangwei (较场尾)", "slug": "jiaochangwei", "hint": "Beach strip by Dapeng old town"}, {"title": "Getting to Dapeng", "slug": "getting-to-dapeng", "hint": "Metro Line 8 to Xichong, buses, taxi times"}, {"title": "Dongchong beach (东冲)", "slug": "dongchong", "hint": "Hiking and coast"}, {"title": "China National GeneBank", "slug": "genebank", "hint": "Landmark, public facts only"}]
+image: "dapeng-fortress-gate.jpg"
+image_alt: "The brick gate tower of Dapeng Fortress"
+image_caption: "A gate of Dapeng Fortress (Dapeng Suocheng)."
 ---
 
 Dapeng (大鹏) is the green, coastal south-east of Shenzhen, on the Dapeng Peninsula. It is not an industrial hub. Come for the Ming-era fortress, beaches and seafood.
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="xichong-beach-sunset.jpg" caption="Sunset on Xichong beach (2009)." %}<!-- /img -->
 
 ## Hardware and industry
 - Not a hardware district. Kuichong in the north has some industry (unverified).

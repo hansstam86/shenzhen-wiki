@@ -2,5 +2,6 @@
 {% if page.status %}<span class="status status-{{ page.status }}">{{ page.status }}</span>{% endif %}
 {% if page.last_checked %}Last checked <time>{{ page.last_checked }}</time>. {% endif %}
 <a class="edit" href="{{ site.repo }}/edit/main/{{ page.path }}">✏️ Edit this page</a>
+{% if page.layout == "place" or page.layout == "district" %} · <a class="edit" href="{{ site.repo }}/blob/main/CONTRIBUTING.md#adding-photos">📷 Got a photo? Add it</a>{% endif %}
 </p>
 {% if page.status == 'stub' %}<p class="stubnote">This page is a <b>stub</b>. If you know more, please edit it.</p>{% endif %}

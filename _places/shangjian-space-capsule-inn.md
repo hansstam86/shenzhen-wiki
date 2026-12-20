@@ -12,6 +12,9 @@ tags: ["hostel", "capsule", "unverified"]
 status: "stub"
 last_checked: "2026-12-19"
 sources: [{"title": "OpenStreetMap node 7107083085", "url": "https://www.openstreetmap.org/node/7107083085"}]
+image: ""
 ---
 
 Capsule inn mapped in OSM as "Shangjian Space Capsule Inn Shenzhen Huaqiangbei". **Unverified whether it still operates in 2026.**
+
+<!-- HANS: photo wanted -->

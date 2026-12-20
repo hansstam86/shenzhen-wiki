@@ -14,11 +14,40 @@ hours: "6:00–23:00, last entry about 22:30; free (Shenzhen Government Online a
 metro: "Children's Palace station (Lines 3 and 4 per one guide); the south gate is a few minutes' walk, one guide says via Exit F1 (single source, check on arrival)"
 address: "6030 Hongli Road, Futian"
 tags: ["park", "hill", "view", "kites", "Deng Xiaoping", "CBD axis"]
-image: ""
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "Wikipedia: Lianhuashan Park", "url": "https://en.wikipedia.org/wiki/Lianhuashan_Park"}, {"title": "Wikipedia (zh): 莲花山 (深圳)", "url": "https://zh.wikipedia.org/wiki/莲花山_(深圳)"}, {"title": "Shenzhen Government Online: Lianhuashan Park (hours, free entry)", "url": "https://www.sz.gov.cn/en_szgov/news/infocus/park/csgy/content/post_11190503.html"}, {"title": "Wikipedia: Shenzhen Civic Center (central axis)", "url": "https://en.wikipedia.org/wiki/Civic_Center_(Shenzhen)"}, {"title": "Futian CBD light show pause notice, China Daily HK (22 Apr 2026)", "url": "https://www.chinadailyhk.com/article/632386"}, {"title": "OpenStreetMap way 41281446", "url": "https://www.openstreetmap.org/way/41281446"}]
+image: "lianhuashan-park-entrance.jpg"
+image_alt: "The red steel entrance gate of Lianhuashan Park"
+image_caption: "An entrance of Lianhuashan Park (2010)."
 ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="lianhuashan-park-lawn-skyline.jpg" caption="The big lawn with the Futian skyline behind it (Mar 2024)." %}<!-- /img -->
 
 ## What it is
 Lianhuashan (Lotus Hill) is the green hill at the north end of the Futian CBD, and the best free seat in the city for the skyline. The summit is only about 106 m high (zh Wikipedia), but because everything around it is flat and built up, the view from the top is excellent. The park is free to enter, and the English Wikipedia gives its area as about 150 hectares (the Chinese article says more than 185; the boundary depends on what you count).
@@ -38,6 +67,33 @@ It also anchors the city's central axis. The Futian master plan runs a line of a
 - **Walking loops.** Trails climb from several sides, including up the smaller Xiaodengqi ridge on the east. Wear shoes with grip: the steps and shaded sections are damp in the rainy season.
 - **Museums next door.** The Guan Shanyue Art Museum sits at the foot of the hill (zh Wikipedia lists it), and the [Shenzhen Library and Concert Hall](../shenzhen-library-concert-hall/) are directly across the road.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="lianhuashan-park-view-2010.jpg" caption="View over the city from the hill (2010)." %}<!-- /img -->
+
 ## Best time to go
 - **Weekday morning:** fewest people, cooler, and the best light for photos looking south in clear weather.
 - **Sunset into blue hour:** the towers light up and the view over the CBD is at its best. Allow time to walk down in the dusk; paths are lit but not everywhere.
@@ -50,6 +106,33 @@ Metro to Children's Palace station (Lines 3 and 4 per one guide) and walk to the
 
 ## Nearby
 [Shenzhen Civic Center](../shenzhen-civic-center/), [Shenzhen Library and Concert Hall](../shenzhen-library-concert-hall/), [Shenzhen Museum](../shenzhen-museum/), [Ping An Finance Centre](../ping-an-finance-centre/), [Bijiashan Park](../bijiashan-park/) to the north-east. In the [Futian CBD](../../districts/futian-cbd/) see the rest of the axis.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="lianhuashan-park-lanterns.jpg" caption="Red 茶 (tea) lanterns in the park (2010)." %}<!-- /img -->
 
 ## Local tips
 - Locals come early in the morning to walk, stretch and do tai chi in the forest sections; the park is open from 06:00.

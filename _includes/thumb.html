@@ -1,0 +1,2 @@
+{% comment %}Card thumbnail for include.doc (uses its `image` front matter). 600 px wide *-t.jpg variant.{% endcomment %}
+{% assign tf = include.doc.image %}{% if tf and tf != '' %}{% assign tim = site.data.images[tf] %}{% if tim %}<img class="thumb" src="{{ tim.dir | prepend: '/assets/img/' | append: '/' | append: tf | replace: '.jpg', '-t.jpg' | relative_url }}" alt="" loading="lazy" decoding="async">{% endif %}{% endif %}

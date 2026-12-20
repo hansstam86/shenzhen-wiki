@@ -23,9 +23,22 @@ status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "Wikipedia: Shenshan Special Cooperation Zone", "url": "https://en.wikipedia.org/wiki/Shenshan_Special_Cooperation_Zone"}]
 wanted: [{"title": "Getting to Shenshan", "slug": "getting-to-shenshan", "hint": "Rail and road from Shenzhen"}, {"title": "Industry in Shenshan", "slug": "shenshan-industry", "hint": "Public parks and big companies, verified"}]
+image: "shenshan-xincuolin-village.jpg"
+image_alt: "A cobbled lane between old houses in Xincuolin ancient village, Shenshan"
+image_caption: "A lane inside Xincuolin ancient village (新厝林古寨), a protected heritage site in the Shenshan Special Cooperation Zone (May 2025)."
 ---
 
 The Shenzhen-Shantou Special Cooperation Zone (深汕特别合作区, "Shenshan") is a detached area of about 468 km2 on the coast of Shanwei, Guangdong, far east of the main city. It is not contiguous with Shenzhen: it borders Huidong County (Huizhou) and Haifeng County (Shanwei), and faces Honghai Bay.
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="shenshan-xincuolin-lake.jpg" caption="The village seen across the water (May 2025)." %}<!-- /img -->
 
 ## Hardware and industry
 Industry details are not verified here. Do not assume specific factories. 

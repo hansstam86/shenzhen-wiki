@@ -13,6 +13,7 @@ Two-level hierarchy. Official districts: `level: district`. Neighbourhoods: `lev
 <article class="article district">
 <h1>{{ page.title }} <span class="zh">{{ page.title_zh }}</span></h1>
 <p class="pinyin">{{ page.pinyin }}{% if parent_doc %} · <a href="{{ parent_doc.url | relative_url }}">{{ parent_doc.title }} District</a>{% elsif is_district %} · district of Shenzhen{% endif %}</p>
+{% include hero.html %}
 <aside class="infobox">
   <h2>{{ page.title }}{% if is_district %} District{% endif %}</h2>
   <p class="zh big">{{ page.title_zh }}{% if is_district and page.title_zh_suffix != false %}{{ page.title_zh_suffix | default: "区" }}{% endif %}</p>

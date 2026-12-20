@@ -8,6 +8,9 @@ last_checked: "2026-12-19"
 bunnie: true
 bunnie_changes: "text-only summary of the map notes, reorganised as tables; the map images are not reproduced; best-guess building matches (with confidence) added from the map geometry and OpenStreetMap"
 sources: [{"title": "Bendibao: dumpling restaurants in Futian (Gaokede address)", "url": "https://m.bendibao.com/wangdian/dongbeicai/futian/list6.htm"}, {"title": "Meiri Jingji Xinwen (NBD), 26 Sep 2018: smart-band shops on the ground floor of Baohua Building", "url": "https://www.nbd.com.cn/articles/2018-09-26/1258476.html"}, {"title": "ifanr: 山寨平板电脑概览 (c. 2013; Sangda 2F let to tablet vendors)", "url": "https://www.ifanr.com/22183"}, {"title": "Andrew bunnie Huang: The Essential Guide to Electronics in Shenzhen (2016, CC BY-NC-SA 4.0), free PDF", "url": "https://bunniefoo.com/bunnie/essential/essential-guide-shenzhen-web.pdf"}, {"title": "OpenStreetMap (Overpass query of the Huaqiangbei area, 19 Dec 2026)", "url": "https://www.openstreetmap.org/"}]
+image: "huaqiang-electronic-world-inside-2016.jpg"
+image_alt: "Crowded aisles inside Huaqiang Electronic World in 2016"
+image_caption: "Inside Huaqiang Electronic World in 2016, the year of bunnie's guide."
 ---
 
 In 2016 bunnie divided the market into **ten numbered blocks** on a hand-drawn map (not reproduced here; the book's copyright covers the illustrations). Roughly: blocks 1–3 are north of Zhenhua Road, 4–7 are the core between the two metro stations, and 8–10 are south of Shennan Road. The metro stations he draws are Hua Qiang North (orange line, now Line 2/7 area) and Hua Qiang (green line, now Line 1).

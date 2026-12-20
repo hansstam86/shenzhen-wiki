@@ -21,9 +21,21 @@ status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "Wikipedia: Longgang District, Shenzhen", "url": "https://en.wikipedia.org/wiki/Longgang_District,_Shenzhen"}, {"title": "Chinese Wikipedia: 龙岗区", "url": "https://zh.wikipedia.org/wiki/龙岗区"}, {"title": "Longgang Government Online: Hehu New Residence", "url": "https://www.lg.gov.cn/english/travel/culture/content/post_12840953.html"}, {"title": "Wikipedia: Pinghu South railway station", "url": "https://en.wikipedia.org/wiki/Pinghu_South_railway_station"}, {"title": "Wikipedia: Line 3 (Shenzhen Metro)", "url": "https://en.wikipedia.org/wiki/Line_3_(Shenzhen_Metro)"}, {"title": "Wikipedia: Line 14 (Shenzhen Metro)", "url": "https://en.wikipedia.org/wiki/Line_14_(Shenzhen_Metro)"}, {"title": "Wikipedia: Line 16 (Shenzhen Metro)", "url": "https://en.wikipedia.org/wiki/Line_16_(Shenzhen_Metro)"}, {"title": "Wikipedia: Shenzhen Universiade Sports Centre", "url": "https://en.wikipedia.org/wiki/Shenzhen_Universiade_Sports_Centre"}, {"title": "Shenzhen Government Online: Dapeng New Area", "url": "https://www.sz.gov.cn/en_szgov/news/infocus/talent/Dapeng/content/post_8729361.html"}]
 wanted: [{"title": "Henggang (横岗)", "slug": "henggang", "hint": "Neighbourhood page: what is there, metro Line 3 Henggang, eyewear and industrial parks (verify)."}, {"title": "Buji (布吉)", "slug": "buji", "hint": "Interchange for Lines 3, 5 and 14 and Shenzhen East railway station; Dafen is in this subdistrict."}, {"title": "Longgang Hakka walled villages", "slug": "longgang-hakka-walled-villages", "hint": "Topic page: Hehu plus other walled villages; which are open, how to reach them."}, {"title": "Dapeng New Area", "slug": "dapeng", "hint": "Beaches and hiking; administratively still a New Area under Longgang. Needs its own page."}, {"title": "Pinghu South logistics hub in depth", "slug": "pinghu-south-hub-explained", "hint": "How sea-rail freight works here; what a visitor can and cannot see."}, {"title": "Universiade area: what is around the stadium", "slug": "universiade-area", "hint": "Metro interchange of Lines 3, 14, 16; Longgang Sports New Town; food and hotels."}, {"title": "Longgang to Huaqiangbei by metro", "slug": "longgang-to-huaqiangbei", "hint": "Real timings, best interchange, what to avoid at rush hour."}]
+image: "dafen-sign.jpg"
+image_alt: "The Dafen Oil Painting Village sign 大芬油画村"
+image_caption: "The Dafen Oil Painting Village sign in Longgang (Feb 2025)."
 ---
 
 Longgang (龙岗) is the big district in Shenzhen's north-east. It is mostly residential and industrial, with a few headline names: Huawei's headquarters campus in Bantian, the Dafen oil painting village, and one of the largest Hakka walled houses in the country. Few tourists come here. Hardware people mostly come for a company visit or to cross it on the way somewhere else.
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="dafen-art-museum.jpg" caption="Dafen Art Museum (Feb 2025)." %}<!-- /img -->
 
 ## Hardware and industry
 - **Huawei, Bantian.** Huawei's headquarters campus sits in Bantian. See [Huawei Bantian Campus](../../places/huawei-bantian-campus/) and the [Bantian page](../bantian/). Visits are by invitation only.

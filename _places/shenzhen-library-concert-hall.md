@@ -14,11 +14,33 @@ hours: "Library: 9:00–21:00, closed Mondays (older government listing); librar
 metro: "Short walk from the Civic Center / Children's Palace area; exact station and exit unverified"
 address: "2001 Fuzhong 1st Road (library) and 2016 Fuzhong 1st Road (concert hall), Futian"
 tags: ["library", "concert hall", "Arata Isozaki", "culture", "free", "architecture"]
-image: ""
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "Wikipedia (zh): 深圳图书馆", "url": "https://zh.wikipedia.org/wiki/深圳图书馆"}, {"title": "Wikipedia (zh): 深圳音乐厅", "url": "https://zh.wikipedia.org/wiki/深圳音乐厅"}, {"title": "Wikipedia: Shenzhen Library", "url": "https://en.wikipedia.org/wiki/Shenzhen_Library"}, {"title": "Wikipedia: Shenzhen Concert Hall", "url": "https://en.wikipedia.org/wiki/Shenzhen_Concert_Hall"}, {"title": "Shenzhen Government Online: library listing (hours)", "url": "https://www.sz.gov.cn/en_szgov/life/cultural/libraries/content/post_10791995.html"}, {"title": "Shenzhen Library: applying for a library card", "url": "https://yun.szlib.org.cn/szlib_new/page/accreditation-guide.html"}, {"title": "OpenStreetMap way 146867406 (library) and 146867409 (concert hall)", "url": "https://www.openstreetmap.org/way/146867406"}]
+image: "shenzhen-library-concert-hall-street.jpg"
+image_alt: "The Shenzhen Library and Concert Hall buildings with their glass roofs along a tree-lined street"
+image_caption: "The Library and Concert Hall seen along the street."
 ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="shenzhen-concert-hall-entrance.jpg" caption="The Concert Hall entrance with its angled glass roof." %}<!-- /img -->
 
 ## What it is
 The Shenzhen Library and the Shenzhen Concert Hall face each other across Fuzhong 1st Road, directly across from [Lianhuashan Park](../lianhuashan-park/) and next to the [Civic Center](../shenzhen-civic-center/). Both were designed by Japanese architect **Arata Isozaki**, and together they form the Shenzhen Cultural Centre (zh Wikipedia). The library's front gate is meant as a "silver tree" in a cultural forest, the concert hall's gate a "golden tree", and together they are described as the "city gate" to the Futian cultural quarter.
@@ -41,6 +63,26 @@ The Shenzhen Library and the Shenzhen Concert Hall face each other across Fuzhon
 - **Evenings** for concerts: check the schedule well ahead.
 - **Rainy day:** one of the best indoor "free" options in the centre. The library's 6 floors of open stacks are comfortable in the heat.
 - Monday: one listing says the library is closed on Mondays and another says Tuesday to Sunday; confirm before you travel.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="shenzhen-concert-hall-foyer.jpg" caption="Inside the Concert Hall foyer (2010)." %}<!-- /img -->
 
 ## Getting there and around
 Both buildings stand on Fuzhong 1st Road across from Lianhuashan's south side. The nearest metro is probably at Children's Palace or Civic Center, but we have no sourced exit. Allow a short walk.

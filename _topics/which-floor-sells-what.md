@@ -8,6 +8,9 @@ bunnie: true
 bunnie_changes: "added a 2016-vs-today comparison from the map notes; text-only"
 last_checked: "2026-12-19"
 sources: [{"title": "Andrew bunnie Huang: The Essential Guide to Electronics in Shenzhen (2016, CC BY-NC-SA 4.0), free PDF", "url": "https://bunniefoo.com/bunnie/essential/essential-guide-shenzhen-web.pdf"}, {"title": "Cathay Pacific: Where to buy tech in Shenzhen (Jun 2026)", "url": "https://www.cathaypacific.com/cx/en_GB/inspiration/shopping/shenzhen-guide-huaqiangbei-electronics-market.html"}, {"title": "JingSourcing: Huaqiangbei Electronics Market guide", "url": "https://jingsourcing.com/b-huaqiangbei-electronics-market/"}, {"title": "Travel China Guide: Top 8 Shenzhen Electronics Malls", "url": "https://www.travelchinaguide.com/cityguides/guangdong/shenzhen-electronics-malls.htm"}]
+image: "mingtong-digital-city-directory.jpg"
+image_alt: "A floor directory board listing what each floor of Mingtong Digital City sells"
+image_caption: "A floor directory at Mingtong Digital City (2013). Most big markets have one by the entrance."
 ---
 
 Floors shift as tenants change. This is a rough map from published guides. Where guides disagree, we say so.

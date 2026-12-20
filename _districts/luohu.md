@@ -21,9 +21,21 @@ status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "Wikipedia: Luohu District", "url": "https://en.wikipedia.org/wiki/Luohu_District"}, {"title": "Wikipedia: Shenzhen railway station", "url": "https://en.wikipedia.org/wiki/Shenzhen_railway_station"}, {"title": "Wikipedia: Lo Wu Control Point", "url": "https://en.wikipedia.org/wiki/Lo_Wu_Control_Point"}, {"title": "Wikipedia: Shun Hing Square", "url": "https://en.wikipedia.org/wiki/Shun_Hing_Square"}, {"title": "Shenzhen Government Online: Shuibei search results (sz.gov.cn)", "url": "https://www.sz.gov.cn/en_szgov/news/infocus/SZCitywalk/Explore/Attractions/content/post_12465458.html"}, {"title": "People's Daily: Shuibei, China's jewelry capital (Dec 2024)", "url": "https://en.people.cn/n3/2024/1205/c90000-20250581.html"}, {"title": "Shenzhen Government Online: Dongmen", "url": "https://www.sz.gov.cn/en_szgov/news/infocus/SZCitywalk/Explore/Districts/LuohuDistrict/content/post_11892515.html"}]
 wanted: [{"title": "Luohu Commercial City (罗湖商业城)", "slug": "luohu-commercial-city", "hint": "The mall by the border: what it sells, how it has changed."}, {"title": "Cuizhu and Sungang (笋岗) warehouse areas", "slug": "luohu-sungang-cuizhu", "hint": "What is actually there now, logistics, old industrial blocks."}, {"title": "EKing / Diwang area (地王)", "slug": "luohu-diwang", "hint": "Diwang tower district, shopping, offices."}, {"title": "Shuibei gold-trading centres", "slug": "shuibei-gold-trading-centres", "hint": "Named centres, how to visit, what is open to visitors."}, {"title": "Crossing to Hong Kong at Luohu: step by step", "slug": "luohu-border-crossing-guide", "hint": "Documents, queues, signs, Octopus vs WeChat."}, {"title": "Dongmen food list", "slug": "dongmen-food", "hint": "Verified eats on and around the old street."}, {"title": "Liantang and Wutong Mountain", "slug": "luohu-liantang-wutong", "hint": "Metro Line 8 end, hiking, border crossing at Liantang."}, {"title": "Luohu's older neighbourhoods and Dongxiao (东晓)", "slug": "luohu-dongxiao", "hint": "What a visitor finds there."}]
+image: "shun-hing-square-skyline.jpg"
+image_alt: "Shun Hing Square's twin-spired tower on the Luohu skyline with KK100 behind it"
+image_caption: "Shun Hing Square (Diwang) on the Luohu skyline at dusk (2021)."
 ---
 
 Luohu (罗湖) is where modern Shenzhen began. It was the city's first district, it holds the oldest border crossing with Hong Kong, and the old market town of Shenzhen (Dongmen) is here. Today it is dense, a little older than Futian, and home to the gold and jewellery trade of Shuibei.
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="luohu-port-front-2023.jpg" caption="The Luohu Port (Lo Wu) building, the main land border crossing to Hong Kong (Aug 2023)." %}<!-- /img -->
 
 ## Hardware and industry
 - **Border and rail hub:** [Luohu Port](../../places/luohu-port/) and [Shenzhen Railway Station](../../places/shenzhen-railway-station/) sit side by side. Many hardware visitors cross here.

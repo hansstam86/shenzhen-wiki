@@ -8,6 +8,9 @@ last_checked: "2026-12-19"
 bunnie: true
 bunnie_changes: "reformatted as tables, merged with 2026 opening hours; 2016 opinions attributed to bunnie"
 sources: [{"title": "Andrew bunnie Huang: The Essential Guide to Electronics in Shenzhen (2016, CC BY-NC-SA 4.0), free PDF", "url": "https://bunniefoo.com/bunnie/essential/essential-guide-shenzhen-web.pdf"}, {"title": "Shenzhen Government Online: checkpoints", "url": "https://www.sz.gov.cn/en_szgov/news/infocus/szhighqualitydevelopment/services/checkpoints/"}, {"title": "Wikipedia: Futian Checkpoint station", "url": "https://en.wikipedia.org/wiki/Futian_Checkpoint_station"}]
+image: "shenzhen-bay-port-aerial.jpg"
+image_alt: "Aerial view of Shenzhen Bay Port and the bridge to Hong Kong"
+image_caption: "Shenzhen Bay Port from above (2021)."
 ---
 
 Land transport can take you to any of the three big Hong Kong to Shenzhen crossings. These are bunnie's **2016 opinions**, with a 2026 hours column from Shenzhen government pages (secondary reading; confirm before late crossings). For other crossings (Shenzhen Bay), see the official list.

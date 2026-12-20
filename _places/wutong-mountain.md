@@ -13,11 +13,27 @@ height: "943.7 m, the highest point in Shenzhen"
 hours: "Official city page: natural parks 6:00–19:00; other sites say 7:00–19:00 (last entry 17:00) or 8:00–18:00 (conflict, checked Dec 2026). The mountain is free; the botanical garden at its foot charges separately."
 metro: "Line 2 / Line 8 Wutong Mountain South station for the south gate (one guide); Liantang station on Line 8 is the northern access, about 800 m from the north gate (several sources); a weekend/holiday shuttle to the Lingyun trailhead was reported in Dec 2025 (verify)"
 tags: ["mountain", "hiking", "view", "national scenic area", "Hong Kong view"]
-image: ""
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "Wikipedia: Wutong Mountain", "url": "https://en.wikipedia.org/wiki/Wutong_Mountain"}, {"title": "Wikipedia (zh): 梧桐山", "url": "https://zh.wikipedia.org/wiki/梧桐山"}, {"title": "Shenzhen Government Online: Wutong Mountain", "url": "https://www.sz.gov.cn/en_szgov/news/infocus/park/zrgy/content/post_10870484.html"}, {"title": "Eye Shenzhen, 24 Dec 2025: Wutong hiking / shuttle report", "url": "https://www.eyeshenzhen.com/content/2025-12/24/content_31835121.htm"}, {"title": "Travel of China: Shenzhen Wutong Mountain free hiking guide", "url": "https://www.travelofchina.com/shenzhen-wutong-mountain-free-hiking-azalea-trails-and-views-all-the-way-to-hong-kong/"}, {"title": "OpenStreetMap node 9131873008 (position of the mountain label)", "url": "https://www.openstreetmap.org/node/9131873008"}]
+image: "utong-mountain-peaks.jpg"
+image_alt: "Wutong Mountain's twin ridges seen from the valley"
+image_caption: "Wutong Mountain seen from below (Sep 2022)."
 ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="utong-mountain-cloud.jpg" caption="Cloud rolling over the ridge." %}<!-- /img -->
 
 ## What it is
 Wutong Mountain is the highest point in Shenzhen: the main peak, **Da Wutong (大梧桐), stands 943.7 m** above sea level (Wikipedia). It rises over Luohu, Yantian and Longgang, south of it the border runs through Liantang and Hong Kong, to the west lies the Shenzhen Reservoir, and from the summit you see Yantian Port and Shatoujiao to the east and the whole city to the west (zh Wikipedia). It is a national scenic area and national forest park, covering about 31.8 km², and it is also where the Shenzhen River rises (Wikipedia). Locals call it the city's lung; forest coverage is given as 88.6% (Wikipedia). The mountain itself is free to enter.
@@ -45,6 +61,20 @@ Another classic is the route that starts at Fairy Lake Botanical Garden: up to L
 - **Cloud, mist and rain:** the summit is often in cloud (zh Wikipedia says the clouds are changeable), so check the forecast and the air quality. Do not go up in thunderstorms.
 - **Spring** brings azalea flowers (Wikipedia mentions "ten miles of azalea").
 - Start before 9:00 and leave the summit by about 15:00 so you are down before the official close at 19:00.
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="utong-mountain-pavilion.jpg" caption="A pavilion on the ridge line in the haze." %}<!-- /img -->
 
 ## Getting there and around
 - **South side.** Line 2 or Line 8 to Wutong Mountain South station, then follow signs to the south gate (one guide).

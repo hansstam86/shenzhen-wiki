@@ -21,9 +21,21 @@ status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "Wikipedia: Bao'an District", "url": "https://en.wikipedia.org/wiki/Bao'an_District"}, {"title": "Wikipedia: Shenzhen Bao'an International Airport", "url": "https://en.wikipedia.org/wiki/Shenzhen_Bao'an_International_Airport"}, {"title": "Shenzhen Government Online: Shenzhen World opens (4 Nov 2019)", "url": "https://www.sz.gov.cn/en_szgov/news/latest/content/post_1366573.html"}, {"title": "Wikipedia: Convention & Exhibition City station", "url": "https://en.wikipedia.org/wiki/Convention_%26_Exhibition_City_station"}, {"title": "Wikipedia: Airport station (Shenzhen Metro)", "url": "https://en.wikipedia.org/wiki/Airport_station_(Shenzhen_Metro)"}, {"title": "Shenzhen Government Online: Exploring Bao'an, must-eat food", "url": "https://www.sz.gov.cn/en_szgov/news/infocus/SZCitywalk/Explore/Dining/"}]
 wanted: [{"title": "Xixiang (西乡)", "slug": "xixiang", "hint": "Neighbourhood page: Line 1 / Line 5 area, markets, food, where the old industrial parks are."}, {"title": "Songgang (松岗)", "slug": "songgang", "hint": "Industrial belt at the north end of the district; what is made there, how to get there."}, {"title": "Fuyong (福永)", "slug": "fuyong", "hint": "Airport-side town; electronics parks, Line 11 / Line 20."}, {"title": "Xin'an and Bao'an Center (新安 / 宝安中心区)", "slug": "xinan-baoan-center", "hint": "Government and commercial centre: malls, hotels, restaurants."}, {"title": "Shiyan (石岩)", "slug": "shiyan", "hint": "Lakes, hills and light-industry parks at the Longhua border."}, {"title": "Hangcheng (航城)", "slug": "hangcheng", "hint": "Subdistrict at the airport's inland side; what is actually there."}, {"title": "Qianhai-Bao'an waterfront", "slug": "qianhai-baoan-waterfront", "hint": "Where Bao'an meets Nanshan's Qianhai; parks and skyline."}, {"title": "Shenzhen Airport T3 tips", "slug": "szx-t3-tips", "hint": "Arrival, SIM/eSIM, immigration queues, ground transport, lounges."}]
+image: "shenzhen-bao-an-airport-terminal3.jpg"
+image_alt: "The white honeycomb ceiling of Terminal 3 at Shenzhen Bao'an Airport"
+image_caption: "Terminal 3 of Shenzhen Bao'an Airport, the district's best-known landmark."
 ---
 
 Bao'an (宝安) is Shenzhen's western district, on the east bank of the Pearl River estuary. It is big, flat and industrial, with the airport on its coast. Most visitors only pass through it. Anyone who works in hardware will end up here sooner or later.
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="baoan-jw-marriott.jpg" caption="The JW Marriott tower in Bao'an Centre." %}<!-- /img -->
 
 ## Hardware and industry
 - **Factory belts.** The district's northern and western towns (Shajing, Songgang, Fuyong, Xixiang) are known for a dense mix of PCB, assembly, plastics and metalwork plants. This is general, well-known knowledge about the Pearl River Delta; we list no individual factories.

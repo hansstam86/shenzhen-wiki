@@ -21,9 +21,21 @@ status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "Wikipedia: Pingshan District, Shenzhen", "url": "https://en.wikipedia.org/wiki/Pingshan_District,_Shenzhen"}, {"title": "Chinese Wikipedia: 坪山区", "url": "https://zh.wikipedia.org/wiki/坪山区"}, {"title": "Wikipedia: Line 14 (Shenzhen Metro)", "url": "https://en.wikipedia.org/wiki/Line_14_(Shenzhen_Metro)"}, {"title": "Wikipedia: Line 16 (Shenzhen Metro)", "url": "https://en.wikipedia.org/wiki/Line_16_(Shenzhen_Metro)"}, {"title": "Wikipedia: BYD Company", "url": "https://en.wikipedia.org/wiki/BYD_Company"}, {"title": "Wikipedia: Longgang District, Shenzhen", "url": "https://en.wikipedia.org/wiki/Longgang_District,_Shenzhen"}]
 wanted: [{"title": "Pingshan Subdistrict town centre", "slug": "pingshan-centre", "hint": "Pingshan Center / Pingshan Square metro area, what is within walking distance."}, {"title": "Kengzi (坑梓)", "slug": "kengzi", "hint": "Neighbourhood page, industrial parks and old town."}, {"title": "Pingshan railway station", "slug": "pingshan-railway-station", "hint": "Xiamen-Shenzhen railway stop; which trains stop, link to metro."}, {"title": "Pingshan biomedicine cluster", "slug": "pingshan-biomedicine", "hint": "Needs a source: which parks and companies are public and notable."}, {"title": "Hakka heritage in Pingshan", "slug": "pingshan-hakka-heritage", "hint": "Dawan Shiju plus other old houses; opening hours."}, {"title": "Pingshan cloud-bus (云巴)", "slug": "pingshan-cloudbus", "hint": "Pingshan Yunba line 1: route, fares, how it works."}, {"title": "Pingshan to Huaqiangbei", "slug": "pingshan-to-huaqiangbei", "hint": "Real travel times by metro and taxi."}]
+image: "pingshan-sztu-campus.jpg"
+image_alt: "The Shenzhen Technology University sign on a lawn in front of the campus"
+image_caption: "The Shenzhen Technology University campus in Pingshan (Mar 2025)."
 ---
 
 Pingshan (坪山) is Shenzhen's east-side district, the youngest of the main ones. It was part of Longgang until 2016. The name most people know here is BYD, whose headquarters is on its own BYD Road. Otherwise it is a quiet, newer city area with hills, parks and a growing metro network.
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="byd-pingshan-headquarters.jpg" caption="BYD's headquarters entrance in Pingshan." %}<!-- /img -->
 
 ## Hardware and industry
 - **BYD.** The BYD Company headquarters address is on BYD Road in Pingshan. The Pingshan base, completed in 2007 per press coverage, became BYD's automotive headquarters. See [BYD Pingshan Headquarters](../../places/byd-pingshan-headquarters/). Factory access is not public.

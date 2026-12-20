@@ -15,11 +15,32 @@ ticket: "Most sources: about 15–20 CNY for adults; young children and seniors 
 metro: "Xianhu Road station, Exit C2, then walk to the Fairy Lake bus stop (Wikipedia); lines unverified"
 address: "160 Xianhu Road, Liantang Subdistrict, Luohu"
 tags: ["garden", "temple", "plants", "cycads", "Wutong"]
-image: ""
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "Wikipedia: Fairy Lake Botanical Garden", "url": "https://en.wikipedia.org/wiki/Fairy_Lake_Botanical_Garden"}, {"title": "Wikipedia (zh): 仙湖植物园", "url": "https://zh.wikipedia.org/wiki/仙湖植物园"}, {"title": "Shenzhen Government Online: Xianhu Botanical Garden", "url": "https://www.sz.gov.cn/en_szgov/news/infocus/park/csgy/content/post_11027180.html"}, {"title": "East China Trip: Shenzhen Fairy Lake Botanical Garden guide", "url": "https://www.eastchinatrip.com/shenzhen-fairy-lake-botanical-garden-guide/"}, {"title": "Wikipedia: Wutong Mountain", "url": "https://en.wikipedia.org/wiki/Wutong_Mountain"}, {"title": "OpenStreetMap way 270859682", "url": "https://www.openstreetmap.org/way/270859682"}]
+image: "xianhu-botanical-garden-gate.jpg"
+image_alt: "The orange-roofed main gate of Xianhu Botanical Garden"
+image_caption: "A gate of Xianhu Botanical Garden (Nov 2023)."
 ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="xianhu-botanical-garden-lawn.jpg" caption="A lawn in the Hongfa Temple area of the garden." %}<!-- /img -->
 
 ## What it is
 A big botanical garden and arboretum at the foot of [Wutong Mountain](../wutong-mountain/), beside the Shenzhen Reservoir in Liantang, [Luohu](../../districts/luohu/). It covers about 546 hectares, was rated a national AAAA tourist site in 2007 and a "national key park" in 2008 (Wikipedia). The man-made Fairy Lake in the middle has bridges, pagodas and halls. It is the place in Shenzhen where you can spend an afternoon walking among plants that are not palm trees and banyans in a city plaza.
@@ -40,6 +61,25 @@ A big botanical garden and arboretum at the foot of [Wutong Mountain](../wutong-
 - Weekday mornings are quietest. The garden stays green year-round (average temperature 23°C, annual rainfall about 1,608 mm, per Wikipedia).
 - Spring and autumn are best for flowers and comfortable walking; summer is hot and humid, and the rainy season brings sudden showers; carry a light rain jacket.
 - Avoid public holidays, when the garden and Wutong both get crowded.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="xianhu-botanical-garden-temple.jpg" caption="A temple roof among the trees on the hillside." %}<!-- /img -->
 
 ## Getting there and around
 Metro: Wikipedia says Xianhu Road station, exit C2, then walk to the bus stop for the garden. Buses 382, 363, 220 and 202 stop at the "Fairy Lake Botanical Garden" bus stop, and others at the Luohu Foreign Language School stop (Wikipedia). We could not confirm the lines that serve Xianhu Road; check the current network map. Tickets can be bought at the window or via the garden's WeChat account (East China Trip).
