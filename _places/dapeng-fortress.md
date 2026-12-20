@@ -26,6 +26,18 @@ A Ming-dynasty coastal garrison town in Dapeng. Chinese government sources say w
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="dapeng-fortress-street.jpg" caption="A lane inside the walls, looking towards a gate." %}<!-- /img -->
 
 ## Why it matters
@@ -33,6 +45,18 @@ A Ming-dynasty coastal garrison town in Dapeng. Chinese government sources say w
 - It became a state-protected heritage site in 2001.
 - In 1571 it reportedly withstood a siege of over forty days by Japanese pirates, and in 1839 local forces fought British ships off Kowloon.
 - The gate tower, a warehouse and the mansions of General Liu Qilong and other officers still stand.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -48,6 +72,18 @@ A Ming-dynasty coastal garrison town in Dapeng. Chinese government sources say w
 - Not a hardware stop, but a good change of pace after a factory week.
 
 <!-- HANS: have you been? how long from the city centre? -->
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

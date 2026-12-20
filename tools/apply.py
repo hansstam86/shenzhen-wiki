@@ -35,5 +35,6 @@ for key,v in P.items():
             if pos is None or pos>n: tail.append(blk)
             else: parts[pos]=blk+parts[pos]
         body="".join([parts[0]]+parts[1:])+"".join(tail)
-    open(path,"w").write("---\n"+fm+"\n---\n"+body)
+    out="---\n"+fm+"\n---\n"+body
+    open(path,"w").write(out)
 print("applied",len(P))

@@ -32,6 +32,18 @@ image_caption: "Ping An Finance Centre (2017)."
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="ping-an-finance-centre-tower.jpg" caption="The tower among its neighbours (2021)." %}<!-- /img -->
 
 ## What it is
@@ -61,6 +73,18 @@ The observation deck, **Free Sky**, is on floor 116, at 562.5 m, which broke the
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="ping-an-finance-centre-base.jpg" caption="Looking up the facade from the base (2017)." %}<!-- /img -->
 
 ## Best time to go
@@ -73,6 +97,18 @@ Futian station (Wikipedia calls the interchange Lines 2, 3 and 11) is close, and
 
 ## Nearby
 [Shenzhen Civic Center](../shenzhen-civic-center/) about a ten-minute walk north, [Lianhuashan Park](../lianhuashan-park/), [Shenzhen Library and Concert Hall](../shenzhen-library-concert-hall/), and [Futian CBD](../../districts/futian-cbd/).
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

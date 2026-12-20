@@ -450,5 +450,372 @@
   "hero": "xianhu-botanical-garden-gate.jpg",
   "alt": "The orange-roofed main gate of Xianhu Botanical Garden",
   "cap": "A gate of Xianhu Botanical Garden (Nov 2023)."
+ },
+ "places/sea-world-shekou": {
+  "figs": [
+   [
+    "sea-world-shekou-night.jpg",
+    "The waterfront and fountain basin at night."
+   ],
+   [
+    "sea-world-shekou-ship.jpg",
+    "The ship from the upper terrace."
+   ]
+  ],
+  "hero": "sea-world-shekou-plaza.jpg",
+  "alt": "The Minghua cruise ship moored in Sea World plaza with towers behind",
+  "cap": "The Minghua ship and the Sea World plaza at dusk."
+ },
+ "places/shenzhen-museum": {
+  "figs": [
+   [
+    "shenzhen-museum-entrance-2010.jpg",
+    "The entrance sign in Aug 2010."
+   ],
+   [
+    "shenzhen-museum-atrium.jpg",
+    "The central atrium."
+   ]
+  ],
+  "hero": "shenzhen-museum-building.jpg",
+  "alt": "The Shenzhen Museum building with its curved grey roof and entrance courtyard",
+  "cap": "The Shenzhen Museum (Jintian Road building) and its courtyard."
+ },
+ "places/shenzhen-north-station": {
+  "figs": [
+   [
+    "shenzhen-north-station-aerial.jpg",
+    "The station from above."
+   ],
+   [
+    "shenzhen-north-station-concourse-2016.jpg",
+    "The main concourse in 2016."
+   ]
+  ],
+  "hero": "shenzhen-north-station-sign.jpg",
+  "alt": "The long roof of Shenzhen North Railway Station with its red 深圳北站 sign",
+  "cap": "The station frontage with the 深圳北站 sign."
+ },
+ "places/shun-hing-square": {
+  "figs": [
+   [
+    "shun-hing-square-up.jpg",
+    "Looking up the green glass tower."
+   ],
+   [
+    "shun-hing-square-aerial.jpg",
+    "From above, in the Luohu district grid."
+   ]
+  ],
+  "hero": "shun-hing-square-skyline.jpg",
+  "alt": "Shun Hing Square's twin-spired tower on the Luohu skyline with KK100 behind it",
+  "cap": "Shun Hing Square (Diwang) on the skyline at dusk, with KK100 to the left (2021)."
+ },
+ "places/window-of-the-world": {
+  "figs": [
+   [
+    "window-of-the-world-eiffel.jpg",
+    "The Eiffel Tower replica."
+   ],
+   [
+    "window-of-the-world-garden.jpg",
+    "A formal garden section with the Shenzhen skyline behind."
+   ],
+   [
+    "window-of-the-world-miniature-city.jpg",
+    "A miniature city skyline model."
+   ]
+  ],
+  "hero": "window-of-the-world-lake.jpg",
+  "alt": "The Eiffel Tower replica across the lake at Window of the World",
+  "cap": "The lake with the Eiffel Tower replica and other landmark copies."
+ },
+ "places/wutong-mountain": {
+  "figs": [
+   [
+    "utong-mountain-cloud.jpg",
+    "Cloud rolling over the ridge."
+   ],
+   [
+    "utong-mountain-pavilion.jpg",
+    "A pavilion on the ridge line in the haze."
+   ]
+  ],
+  "hero": "utong-mountain-peaks.jpg",
+  "alt": "Wutong Mountain's twin ridges seen from the valley",
+  "cap": "Wutong Mountain seen from below (Sep 2022)."
+ },
+ "places/xichong-beach": {
+  "figs": [],
+  "hero": "xichong-beach-sunset.jpg",
+  "alt": "Sunset over Xichong beach with two small islands offshore",
+  "cap": "Sunset on Xichong beach (2009)."
+ },
+ "places/yantian-port": {
+  "figs": [
+   [
+    "yantian-port-aerial.jpg",
+    "Yantian Port from above (2015): container stacks and quay cranes."
+   ],
+   [
+    "yantian-port-evergreen.jpg",
+    "Ships at the north-eastern berths (Jan 2025)."
+   ]
+  ],
+  "hero": "yantian-port-ships.jpg",
+  "alt": "Container ships docked under gantry cranes at Yantian Port",
+  "cap": "Ships docked at Yantian Port (Jan 2025)."
+ },
+ "places/yuanwang-digital-mall": {
+  "figs": [
+   [
+    "yuanwang-digital-mall-escalators.jpg",
+    "Escalators and counters inside (Mar 2024)."
+   ]
+  ],
+  "hero": "yuanwang-digital-mall-front.jpg",
+  "alt": "The 远望 Yuanwang Digital Mall facade on Huaqiang North Road",
+  "cap": "The Yuanwang Digital Mall (远望数码城) frontage (Jul 2023)."
+ },
+ "places/baishizhou": {
+  "figs": [
+   [
+    "baishizhou-alley.jpg",
+    "A narrow alley between the old village buildings (Apr 2017)."
+   ],
+   [
+    "baishizhou-mural.jpg",
+    "A painted mural on a village wall (Oct 2016)."
+   ]
+  ],
+  "hero": "baishizhou-street.jpg",
+  "alt": "A street in Baishizhou with tall residential towers and crowds",
+  "cap": "A Baishizhou street in 2010: new towers on one side, small village-scale buildings on the other."
+ },
+ "places/bijiashan-park": {
+  "figs": [],
+  "hero": "bijiashan-park-view.jpg",
+  "alt": "Telephoto view of Futian skyscrapers with hills behind, taken from Bijia Hill",
+  "cap": "A telephoto view over Futian from Bijia Hill. (Not a photo of the park itself; a park photo is wanted.)"
+ },
+ "places/byd-pingshan-headquarters": {
+  "figs": [
+   [
+    "byd-pingshan-headquarters-view.jpg",
+    "A view across the area near the headquarters."
+   ]
+  ],
+  "hero": "byd-pingshan-headquarters.jpg",
+  "alt": "The Chinese-style entrance hall of BYD's headquarters in Pingshan",
+  "cap": "The entrance building of BYD's headquarters in Pingshan."
+ },
+ "places/chung-ying-street": {
+  "figs": [],
+  "hero": "chung-ying-street-sign.jpg",
+  "alt": "A Chung Ying Street name sign hanging above a shop",
+  "cap": "A Chung Ying Street name sign (May 2011)."
+ },
+ "districts/futian": {
+  "figs": [
+   [
+    "futian-civic-centre-cbd.jpg",
+    "The Civic Center and CBD from the top of Lianhuashan (Dec 2025)."
+   ]
+  ],
+  "hero": "futian-cbd-skyline.jpg",
+  "alt": "Aerial view of the Futian CBD skyline with Ping An Finance Centre and parkland in front",
+  "cap": "The Futian CBD seen from the west, with Ping An Finance Centre (2020)."
+ },
+ "districts/longhua": {
+  "figs": [
+   [
+    "longhua-government-building.jpg",
+    "The Longhua District government building (Jan 2018)."
+   ]
+  ],
+  "hero": "longhua-art-museum.jpg",
+  "alt": "The big overhanging concrete roof of Shenzhen Art Museum in Longhua",
+  "cap": "Shenzhen Art Museum in Longhua (Aug 2026)."
+ },
+ "districts/nanshan": {
+  "figs": [
+   [
+    "nanshan-shekou-skyline.jpg",
+    "The Shekou waterfront from the sea (Feb 2021)."
+   ],
+   [
+    "nanshan-china-resources-hq.jpg",
+    "China Resources Headquarters and the Shenzhen Bay Sports Center from Talent Park (Dec 2020)."
+   ]
+  ],
+  "hero": "nanshan-shenzhen-bay-skyline.jpg",
+  "alt": "The Shenzhen Bay skyline in Nanshan with towers beside the water",
+  "cap": "The Shenzhen Bay skyline in Nanshan (Nov 2020)."
+ },
+ "districts/shenshan": {
+  "figs": [
+   [
+    "shenshan-xincuolin-lake.jpg",
+    "The village seen across the water (May 2025)."
+   ]
+  ],
+  "hero": "shenshan-xincuolin-village.jpg",
+  "alt": "A cobbled lane between old houses in Xincuolin ancient village, Shenshan",
+  "cap": "A lane inside Xincuolin ancient village (新厝林古寨), a protected heritage site in the Shenshan Special Cooperation Zone (May 2025)."
+ },
+ "districts/luohu": {
+  "figs": [
+   [
+    "luohu-port-front-2023.jpg",
+    "The Luohu Port (Lo Wu) building, the main land border crossing to Hong Kong (Aug 2023)."
+   ]
+  ],
+  "hero": "shun-hing-square-skyline.jpg",
+  "alt": "Shun Hing Square's twin-spired tower on the Luohu skyline with KK100 behind it",
+  "cap": "Shun Hing Square (Diwang) on the Luohu skyline at dusk (2021)."
+ },
+ "districts/yantian": {
+  "figs": [
+   [
+    "yantian-port-ships.jpg",
+    "Ships docked at Yantian Port (Jan 2025)."
+   ],
+   [
+    "dameisha-beach.jpg",
+    "Dameisha beach (May 2025)."
+   ]
+  ],
+  "hero": "yantian-from-wutong.jpg",
+  "alt": "Yantian district's coastline and bays seen from Wutong Mountain",
+  "cap": "Yantian's coast and port area seen from Wutong Mountain."
+ },
+ "districts/baoan": {
+  "figs": [
+   [
+    "baoan-jw-marriott.jpg",
+    "The JW Marriott tower in Bao'an Centre."
+   ]
+  ],
+  "hero": "shenzhen-bao-an-airport-terminal3.jpg",
+  "alt": "The white honeycomb ceiling of Terminal 3 at Shenzhen Bao'an Airport",
+  "cap": "Terminal 3 of Shenzhen Bao'an Airport, the district's best-known landmark."
+ },
+ "districts/longgang": {
+  "figs": [
+   [
+    "dafen-art-museum.jpg",
+    "Dafen Art Museum (Feb 2025)."
+   ]
+  ],
+  "hero": "dafen-sign.jpg",
+  "alt": "The Dafen Oil Painting Village sign 大芬油画村",
+  "cap": "The Dafen Oil Painting Village sign in Longgang (Feb 2025)."
+ },
+ "districts/pingshan": {
+  "figs": [
+   [
+    "byd-pingshan-headquarters.jpg",
+    "BYD's headquarters entrance in Pingshan."
+   ]
+  ],
+  "hero": "pingshan-sztu-campus.jpg",
+  "alt": "The Shenzhen Technology University sign on a lawn in front of the campus",
+  "cap": "The Shenzhen Technology University campus in Pingshan (Mar 2025)."
+ },
+ "districts/guangming": {
+  "figs": [
+   [
+    "guangming-tcl-csot.jpg",
+    "The TCL CSOT display factory area seen from the air (Dec 2024)."
+   ]
+  ],
+  "hero": "guangming-hongqiao-park.jpg",
+  "alt": "Hongqiao Park with its red elevated walkway and Guangming towers behind",
+  "cap": "Hongqiao Park (红桥公园) across Guangming district."
+ },
+ "districts/dapeng": {
+  "figs": [
+   [
+    "xichong-beach-sunset.jpg",
+    "Sunset on Xichong beach (2009)."
+   ]
+  ],
+  "hero": "dapeng-fortress-gate.jpg",
+  "alt": "The brick gate tower of Dapeng Fortress",
+  "cap": "A gate of Dapeng Fortress (Dapeng Suocheng)."
+ },
+ "districts/shekou": {
+  "figs": [
+   [
+    "shekou-nanhai-hotel.jpg",
+    "The Nanhai Hotel and the Shekou waterfront from above."
+   ],
+   [
+    "shekou-night-skyline.jpg",
+    "The Shekou waterfront at night."
+   ]
+  ],
+  "hero": "shekou-fishing-harbor.jpg",
+  "alt": "Aerial view of Shekou's fishing harbour with towers behind",
+  "cap": "Shekou fishing harbour from above (2021)."
+ },
+ "districts/nanshan-science-park": {
+  "figs": [],
+  "hero": "nanshan-science-park-zte.jpg",
+  "alt": "Aerial view of the ZTE campus and surrounding buildings in the Shenzhen High-Tech Industrial Park",
+  "cap": "The ZTE campus in the Shenzhen High-Tech Industrial Park (2007)."
+ },
+ "districts/qianhai": {
+  "figs": [
+   [
+    "qianhai-youth-hub.jpg",
+    "The Qianhai Shenzhen-Hong Kong Youth Innovation and Entrepreneurship Hub (2017)."
+   ],
+   [
+    "qianhai-stone-park.jpg",
+    "The 前海 rock sign at Qianhai Stone Park (Nov 2026)."
+   ]
+  ],
+  "hero": "qianhai-exhibition-hall.jpg",
+  "alt": "The dark angular Qianhai Exhibition Hall building with a reflecting pool",
+  "cap": "The Qianhai Exhibition Hall (2016)."
+ },
+ "districts/bantian": {
+  "figs": [
+   [
+    "bantian-street.jpg",
+    "A street in Bantian (2010)."
+   ]
+  ],
+  "hero": "huawei-bantian-campus.jpg",
+  "alt": "Buildings and lawns of the Huawei headquarters campus in Bantian",
+  "cap": "Huawei's headquarters campus in Bantian (2012)."
+ },
+ "districts/houhai": {
+  "figs": [],
+  "hero": "houhai-skyline.jpg",
+  "alt": "The Houhai skyline in Shenzhen with a pointed tower and glass office blocks",
+  "cap": "The Houhai skyline (Nov 2021)."
+ },
+ "districts/futian-cbd": {
+  "figs": [
+   [
+    "futian-cbd-panorama.jpg",
+    "A panorama of the CBD with Ping An Finance Centre (2021)."
+   ],
+   [
+    "futian-cbd-towers.jpg",
+    "Office towers in the Central Business District (Jan 2017)."
+   ]
+  ],
+  "hero": "futian-cbd-fuhua-road.jpg",
+  "alt": "Fuhua Road in Futian CBD with glass towers and a shopping district",
+  "cap": "Fuhua Road and the shopping district in Futian CBD (Dec 2019)."
+ },
+ "districts/shajing": {
+  "figs": [],
+  "hero": "shajing-road.jpg",
+  "alt": "A wide road through Shajing under a grey sky",
+  "cap": "A main road in Shajing (2010)."
  }
 }

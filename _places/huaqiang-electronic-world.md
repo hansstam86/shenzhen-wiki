@@ -35,10 +35,34 @@ JingSourcing says well-known brands such as Sony, Canon, DJI and Logitech have s
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="huaqiang-electronic-world-atrium.jpg" caption="The glass atrium, looking up from the ground-floor escalators (Feb 2025)." %}<!-- /img -->
 
 ## Getting there
 Line 1 [Huaqiang Road](../huaqiang-road-station/) exit A or Line 7 [Huaqiang North](../huaqiang-north-station/) exit D1 (Travel China Guide).
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -63,12 +87,36 @@ Line 1 [Huaqiang Road](../huaqiang-road-station/) exit A or Line 7 [Huaqiang Nor
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="huaqiang-electronic-world-motherboards.jpg" caption="A stack of motherboards on a repair counter (Aug 2025)." %}<!-- /img -->
 
 ## In 2016 (bunnie's guide)
 bunnie's block **5C**: Laptops and laptop parts, up to 4F; entrance next to the Huaqiang Road metro exit.
 
 **Block match: bunnie's 5C, confidence medium.** This is our best guess from position on his map, not a fact stated by bunnie. Reasoning: see the [block table](../../topics/huaqiangbei-2016-field-guide/#block-by-block-today) and [how we matched](../../topics/huaqiangbei-2016-field-guide/#how-we-matched-them).
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

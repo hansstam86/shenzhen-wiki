@@ -24,10 +24,34 @@ Dongmen (东门, "East Gate") is the old market town centre of Shenzhen. The ped
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="dongmen-well-statue.jpg" caption="A bronze water-carrier statue at a well on the pedestrian street (Nov 2024)." %}<!-- /img -->
 
 ## History
 Sources differ on how old it is. A Shenzhen government source traces the old street to the middle of the Ming dynasty. Wikipedia puts the market centre about 300 years ago. The renovated pedestrian street opened on 1 October 1999 (search result summary from official and travel sources, check). An upgrade programme started on 18 December 2022.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

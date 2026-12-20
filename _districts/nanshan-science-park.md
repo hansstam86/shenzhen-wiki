@@ -12,6 +12,9 @@ coords: "approx"
 status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "Chinese Wikipedia: 南山区 (深圳市)", "url": "https://zh.wikipedia.org/wiki/南山区_(深圳市)"}, {"title": "Wikipedia: Nanshan District, Shenzhen", "url": "https://en.wikipedia.org/wiki/Nanshan_District,_Shenzhen"}, {"title": "Wikipedia: Line 1 (Shenzhen Metro)", "url": "https://en.wikipedia.org/wiki/Line_1_(Shenzhen_Metro)"}]
+image: "nanshan-science-park-zte.jpg"
+image_alt: "Aerial view of the ZTE campus and surrounding buildings in the Shenzhen High-Tech Industrial Park"
+image_caption: "The ZTE campus in the Shenzhen High-Tech Industrial Park (2007)."
 ---
 
 Science Park (科技园, Kējìyuán; also called Hi-Tech Park 高新区) is the best-known tech zone in Shenzhen. Chinese Wikipedia calls it one of the district's earliest high-tech clusters and says Tencent and Huawei were born here. English Wikipedia lists Tencent, ZTE, Coolpad, DJI and China Resources among headquarters in the area. Treat the exact addresses as something to check on a map; tower names change.

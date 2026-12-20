@@ -29,6 +29,18 @@ image_caption: "The bay promenade with the Houhai towers (2024)."
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenzhen-bay-park-lighthouse.jpg" caption="A lighthouse-style marker on the promenade (2024)." %}<!-- /img -->
 
 ## What it is
@@ -52,6 +64,18 @@ It started as an intertidal flat. The land was reclaimed for Binhe Boulevard. To
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenzhen-bay-park-bridge-view.jpg" caption="Looking across the bay from the promenade (2024)." %}<!-- /img -->
 
 ## Best time to go
@@ -65,6 +89,18 @@ Wikipedia says a Shenzhen Bay Park metro station and buses serve the park. One g
 
 ## Nearby
 [Talent Park](../talent-park/), [Futian Mangrove Nature Reserve](../futian-mangrove-nature-reserve/), [Houhai](../../districts/houhai/), [Shekou](../../districts/shekou/) and [Shenzhen Bay Port](../shenzhen-bay-port/).
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

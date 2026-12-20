@@ -30,6 +30,18 @@ image_caption: "An entrance of Lianhuashan Park (2010)."
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="lianhuashan-park-lawn-skyline.jpg" caption="The big lawn with the Futian skyline behind it (Mar 2024)." %}<!-- /img -->
 
 ## What it is
@@ -58,6 +70,18 @@ It also anchors the city's central axis. The Futian master plan runs a line of a
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="lianhuashan-park-view-2010.jpg" caption="View over the city from the hill (2010)." %}<!-- /img -->
 
 ## Best time to go
@@ -72,6 +96,18 @@ Metro to Children's Palace station (Lines 3 and 4 per one guide) and walk to the
 
 ## Nearby
 [Shenzhen Civic Center](../shenzhen-civic-center/), [Shenzhen Library and Concert Hall](../shenzhen-library-concert-hall/), [Shenzhen Museum](../shenzhen-museum/), [Ping An Finance Centre](../ping-an-finance-centre/), [Bijiashan Park](../bijiashan-park/) to the north-east. In the [Futian CBD](../../districts/futian-cbd/) see the rest of the axis.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -23,12 +23,36 @@ An art village in a restored Hakka settlement in Guanlan, planned in 2006 and of
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="guanlan-printmaking-studio.jpg" caption="A printing press and prints in an exhibition studio (Jan 2024)." %}<!-- /img -->
 
 ## What's there
 - Artists' studios where printmakers work in view of visitors.
 - The China Printmaking Museum, a dedicated museum building.
 - The China-Guanlan International Print Biennial and an exchange fair are held here.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

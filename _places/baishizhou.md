@@ -16,9 +16,19 @@ feature_pattern: "urban village"
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title":"Wikipedia: Baishizhou","url":"https://en.wikipedia.org/wiki/Baishizhou"},{"title":"Wikipedia zh: 白石洲","url":"https://zh.wikipedia.org/wiki/白石洲"},{"title":"ChinaFile: The Destruction of Baishizhou (2016)","url":"https://chinafile.com/features/destruction-of-baishizhou"},{"title":"Foreign Policy: The Twilight of Shenzhen's Great Urban Village (2016)","url":"https://foreignpolicy.com/2016/09/16/china-demolition-economy-the-twilight-of-shenzhens-great-urban-village-baishizhou/"},{"title":"Jiemian: Shenzhen's biggest urban village exits (2020)","url":"https://m.jiemian.com/article/5340356_toutiao.html"},{"title":"Huxiu: Phase 1 construction starts (Aug 2021)","url":"https://www.huxiu.com/article/450366.html"},{"title":"Zhihu: Baishizhou renewal summary (2022-23, developer marketing, low reliability)","url":"https://zhuanlan.zhihu.com/p/549453294"},{"title":"iTiger: LVGEM H1 2025 results (Aug 2025)","url":"https://www.itiger.com/news/2563028445"},{"title":"OpenStreetMap: Baishizhou station node","url":"https://www.openstreetmap.org/node/6745828846"}]
+image: "baishizhou-street.jpg"
+image_alt: "A street in Baishizhou with tall residential towers and crowds"
+image_caption: "A Baishizhou street in 2010: new towers on one side, small village-scale buildings on the other."
 ---
 
 Take Shenzhen's best-known tourist district, Window of the World, and walk a few minutes west. The theme-park replicas give way to a wall of tightly packed apartment blocks, noodle shops, phone repair stalls and moving-company vans. This is Baishizhou (白石洲), and for a generation of Shenzhen newcomers it was the first address in the city. It is also the clearest single example of how Shenzhen's [urban villages](../hubei-old-village/) (城中村, *chengzhongcun*) work, and why they are disappearing.
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="baishizhou-alley.jpg" caption="A narrow alley between the old village buildings (Apr 2017)." %}<!-- /img -->
 
 ## The story
 
@@ -42,6 +52,13 @@ Take Shenzhen's best-known tourist district, Window of the World, and walk a few
 ## What it's like now
 
 The picture for 2024 to 2026 is patchy. Marketing-style 2022-23 posts described Phase 1 under construction, Phase 2 in demolition and later phases still to come, with handovers pencilled in for 2024 to 2026 (Zhihu, 2022; low reliability, developer estimates). Chinese Wikipedia states that as of 2025 clearance was not complete and a large rental population remains, and attributes the delays to the developer's finances (Wikipedia zh). LVGEM reported sharp falls in revenue and contracted sales in the first half of 2025 (iTiger, August 2025), which fits that picture but does not prove anything about the project. I could not find a dated 2025-26 on-site report, so the current extent of demolition is **unverified**.
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="baishizhou-mural.jpg" caption="A painted mural on a village wall (Oct 2016)." %}<!-- /img -->
 
 ## How to visit
 

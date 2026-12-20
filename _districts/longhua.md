@@ -21,9 +21,17 @@ status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "Wikipedia: Longhua District, Shenzhen", "url": "https://en.wikipedia.org/wiki/Longhua_District,_Shenzhen"}, {"title": "Wikipedia (zh): 龙华区", "url": "https://zh.wikipedia.org/wiki/龙华区_(深圳市)"}, {"title": "Longhua Government Online: Guanlan Original Printmaking Base", "url": "https://www.szlhq.gov.cn/english/explore_longhua/printmaking/content/post_8640753.html"}, {"title": "Wikipedia: Longhua Science and Technology Park", "url": "https://en.wikipedia.org/wiki/Longhua_Park"}, {"title": "Wikiwand: Shenzhen North railway station", "url": "https://wikiwand.com/en/articles/Shenzhen_North_Railway_Station"}]
 wanted: [{"title": "Dalang (大浪)", "slug": "dalang", "hint": "Subdistrict page: the fashion creative city, textile/garment trade (verify)"}, {"title": "Minzhi (民治)", "slug": "minzhi", "hint": "Dense residential subdistrict around Shenzhen North; where people stay"}, {"title": "Fucheng (福城)", "slug": "fucheng", "hint": "Northern subdistrict; industrial parks; verify"}, {"title": "Longhua old market (龙华老墟)", "slug": "longhua-old-market", "hint": "Old town centre; food and history"}, {"title": "Foxconn Longhua campus", "slug": "foxconn-longhua-campus", "hint": "Public facts only, what visitors can and can't see"}, {"title": "Guanlan Lake and Yangtai Mountain", "slug": "guanlan-lake-yangtai", "hint": "Green space for a day off"}, {"title": "Longhua tram", "slug": "longhua-tram", "hint": "Tram lines 1 and 2: stops and use"}]
+image: "longhua-art-museum.jpg"
+image_alt: "The big overhanging concrete roof of Shenzhen Art Museum in Longhua"
+image_caption: "Shenzhen Art Museum in Longhua (Aug 2026)."
 ---
 
 Longhua (龙华) is the big district in northern Shenzhen, between Futian and Bao'an to the south and Dongguan to the north. It is where Shenzhen's factory belt meets its newest high-speed rail hub. Many people pass through it on the way to Hong Kong, Guangzhou or Dongguan without stopping.
+
+
+
+
+<!-- img -->{% include figure.html file="longhua-government-building.jpg" caption="The Longhua District government building (Jan 2018)." %}<!-- /img -->
 
 ## Hardware and industry
 - **Foxconn (Hon Hai, 富士康).** Foxconn's Longhua Science and Technology Park is widely described as its largest factory site, and its first mainland plant opened in Longhua Town in 1988 (Wikipedia). It is a walled campus. Workforce figures in public sources range from about 230,000 to 450,000 and are old, so treat them as unreliable. Visits are not for walk-ins. Foxconn also has operations around Guanlan: unverified.

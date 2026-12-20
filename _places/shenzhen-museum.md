@@ -14,11 +14,26 @@ hours: "Older listings: 10:00–18:00, closed Mondays, free with reservation. A 
 metro: "Civic Center station (Line 4), near the Civic Center east wing"
 address: "Fuzhong 3rd Road, Civic Center Zone A, east wing, Futian"
 tags: ["museum", "history", "reform and opening", "free", "Civic Center", "Dongjiang"]
-image: ""
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "Wikipedia (zh): 深圳博物馆", "url": "https://zh.wikipedia.org/wiki/深圳博物馆"}, {"title": "Wikipedia (zh): 市民中心 (深圳)", "url": "https://zh.wikipedia.org/wiki/深圳市民中心"}, {"title": "Shenzhen Government Online: notice on museum summer hours (July 2026)", "url": "https://www.sz.gov.cn/en_szgov/news/latest/content/post_12932404.html"}, {"title": "China Daily: Shenzhen Museum", "url": "https://govt.chinadaily.com.cn/s/201811/30/WS5c00db82498eefb3fe46d6a2/shenzhen-museum.html"}, {"title": "OpenStreetMap node 3829834370", "url": "https://www.openstreetmap.org/node/3829834370"}]
+image: "shenzhen-museum-building.jpg"
+image_alt: "The Shenzhen Museum building with its curved grey roof and entrance courtyard"
+image_caption: "The Shenzhen Museum (Jintian Road building) and its courtyard."
 ---
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="shenzhen-museum-entrance-2010.jpg" caption="The entrance sign in Aug 2010." %}<!-- /img -->
 
 ## What it is
 Shenzhen's main city museum, in the east wing of the [Civic Center](../shenzhen-civic-center/). It is a "comprehensive local museum" run by the city culture bureau and one of the first prefecture-level museums in Guangdong to be rated a **national first-class museum** (zh Wikipedia, rated in 2012). It has several sites:
@@ -44,6 +59,19 @@ There are also temporary exhibitions on 1F. We have not checked what is currentl
 - **Weekday morning**; rainy days are a good time because it is an indoor visit and next to other indoor options.
 - Allow 2 to 3 hours if you want the Reform and Opening-up floors.
 - Check the booking and Monday status first. Our sources conflict: older listings say Monday closed and booking via WeChat, while the 2024 city announcement removed reservations at many venues and opened on Mondays.
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="shenzhen-museum-atrium.jpg" caption="The central atrium." %}<!-- /img -->
 
 ## Getting there and around
 Civic Center station on Line 4, then walk to the east wing of the Civic Center (see that page). The museum is signposted inside the complex.

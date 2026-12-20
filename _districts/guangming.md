@@ -21,9 +21,16 @@ status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "Wikipedia: Guangming District, Shenzhen", "url": "https://en.wikipedia.org/wiki/Guangming_District,_Shenzhen"}, {"title": "Wikipedia: Bao'an District", "url": "https://en.wikipedia.org/wiki/Bao'an_District"}, {"title": "Shenzhen Government Online: Guangming District (city walk)", "url": "https://www.sz.gov.cn/en_szgov/news/infocus/SZCitywalk/Explore/Districts/GuangmingDistrict/content/post_11843404.html"}, {"title": "Travel China Guide: Guangming District", "url": "https://www.travelchinaguide.com/cityguides/guangdong/shenzhen/guangming-district.htm"}]
 wanted: [{"title": "Guangming Science City (光明科学城)", "slug": "guangming-science-city", "hint": "What is actually open, institutes, how to visit, metro."}, {"title": "Shenzhen Bay Laboratory Guangming campus", "slug": "shenzhen-bay-laboratory-guangming", "hint": "Public facts only: what it does, access rules."}, {"title": "Gongming (公明)", "slug": "gongming", "hint": "Old town and industrial parks in the north."}, {"title": "Guangming Line 6 stations", "slug": "guangming-line-6", "hint": "Verified station names and exits."}, {"title": "Guangming dairy food", "slug": "guangming-dairy-food", "hint": "Guangming milk, pigeons and local snacks, with verified restaurants."}, {"title": "Fenghuang (凤凰)", "slug": "fenghuang", "hint": "Hills and Fenghuang Mountain area."}]
+image: "guangming-hongqiao-park.jpg"
+image_alt: "Hongqiao Park with its red elevated walkway and Guangming towers behind"
+image_caption: "Hongqiao Park (红桥公园) across Guangming district."
 ---
 
 Guangming (光明) is in the north of Shenzhen, on the border with Dongguan. It is the newest district, and the greenest and least crowded of the nine. It is a place for science campuses, new industry parks and a famous farm, not for markets.
+
+
+
+<!-- img -->{% include figure.html file="guangming-tcl-csot.jpg" caption="The TCL CSOT display factory area seen from the air (Dec 2024)." %}<!-- /img -->
 
 ## Hardware and industry
 - Wikipedia describes a "3 + 1" industrial plan: intelligent industries, new materials and life sciences, backed by services. In 2020 the district GDP was 110.77 billion yuan, with 21 locally listed companies and over 1,000 large industrial and high-tech enterprises (Wikipedia).

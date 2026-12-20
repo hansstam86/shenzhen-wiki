@@ -21,9 +21,17 @@ status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "Wikipedia: Futian District", "url": "https://en.wikipedia.org/wiki/Futian_District"}, {"title": "Wikipedia: Futian railway station", "url": "https://en.wikipedia.org/wiki/Futian_railway_station"}, {"title": "Wikipedia: Futian Port", "url": "https://en.wikipedia.org/wiki/Futian_Port"}, {"title": "Wikipedia: Shenzhen Civic Center", "url": "https://en.wikipedia.org/wiki/Shenzhen_Civic_Center"}, {"title": "Wikipedia: Ping An Finance Centre", "url": "https://en.wikipedia.org/wiki/Ping_An_Finance_Centre"}, {"title": "Wikipedia: Lianhuashan Park", "url": "https://en.wikipedia.org/wiki/Lianhuashan_Park"}]
 wanted: [{"title": "Futian Bonded Area (福田保税区)", "slug": "futian-bonded-area", "hint": "What is based there, how to enter, which metro station (Line 3), what visitors can do."}, {"title": "Shenzhen Convention & Exhibition Center", "slug": "shenzhen-convention-exhibition-center", "hint": "Trade fairs that matter for hardware, nearest metro, hotels."}, {"title": "Meilin (梅林) and Xiangmihu (香蜜湖)", "slug": "futian-meilin-xiangmihu", "hint": "What these subdistricts are like, tech offices, food."}, {"title": "Shatou (沙头) and Shangbu (上步) old Futian", "slug": "futian-shatou", "hint": "Older residential and industrial areas, eating, history."}, {"title": "Futian Port vs Huanggang crossing", "slug": "futian-port-vs-huanggang", "hint": "Which crossing to choose, hours, queues, metro."}, {"title": "Getting from Futian station to Hong Kong by rail", "slug": "futian-station-to-hk", "hint": "Tickets, timing, ID needs, how it differs from the border."}, {"title": "Shenzhen Bay edge of Futian", "slug": "futian-shenzhen-bay-edge", "hint": "Which part of the bay shore belongs to Futian."}]
+image: "futian-cbd-skyline.jpg"
+image_alt: "Aerial view of the Futian CBD skyline with Ping An Finance Centre and parkland in front"
+image_caption: "The Futian CBD seen from the west, with Ping An Finance Centre (2020)."
 ---
 
 Futian (福田) is the middle of modern Shenzhen. The city government sits here, the business towers stand here, and the high-speed rail and one of the Hong Kong border crossings land here. [Huaqiangbei](../huaqiangbei/), the famous electronics market district, is one of its ten subdistricts.
+
+
+
+
+<!-- img -->{% include figure.html file="futian-civic-centre-cbd.jpg" caption="The Civic Center and CBD from the top of Lianhuashan (Dec 2025)." %}<!-- /img -->
 
 ## Hardware and industry
 - **[Huaqiangbei](../huaqiangbei/) (华强北):** components, phones, gadgets. Futian's best-known cluster, and the reason most hardware visitors stay in Futian.

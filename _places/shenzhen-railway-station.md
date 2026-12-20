@@ -21,12 +21,36 @@ image_caption: "The east facade of Shenzhen Railway Station."
 
 Shenzhen Railway Station (深圳站, also called Luohu station) is the old main station next to the Hong Kong border. It is the southern terminus of the Guangzhou–Shenzhen railway.
 
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenzhen-railway-station-plaza.jpg" caption="The station plaza and the walkway to the border (older photo)." %}<!-- /img -->
 
 ## Facts (Wikipedia)
 - The original Shumchun station opened on 8 October 1911, as the last stop on the Chinese section of the Kowloon–Canton Railway. It moved close to the current site in 1950. The current building dates from 1990.
 - It is served by intercity trains to Guangzhou, and by Beijing–Kowloon line trains.
 - The Shenzhen Metro Luohu station (Line 1) is on a lower level and is connected. Line 9 Renmin South is also listed.
+
+
+
+
+
+
+
+
+
+
+
+
 
 <!-- img -->{% include figure.html file="shenzhen-railway-station-2023.jpg" caption="The station building along the plaza (2023)." %}<!-- /img -->
 

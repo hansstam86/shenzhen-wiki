@@ -25,6 +25,18 @@ Futian station is an underground station below the Shennan Road and Yitian Road 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="futian-railway-station-plaza.jpg" caption="The landscaped plaza above the underground station, with the CBD skyline." %}<!-- /img -->
 
 ## Facts (Wikipedia)

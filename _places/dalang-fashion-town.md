@@ -29,6 +29,18 @@ Most of Shenzhen's famous clusters sell parts: chips in [Huaqiangbei](../../dist
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="dalang-funmall.jpg" caption="The Funmall frontage with a ballerina sculpture (July 2023)." %}<!-- /img -->
 
 ## The story
@@ -50,6 +62,18 @@ It is an ordinary-looking Longhua industrial district: brand headquarters, desig
 - **By bus:** several bus routes run through Dalang, and OSM has stops named 大浪时尚小镇, 大浪时尚小镇西 and 大浪时尚小镇北, plus a terminus called 大浪时尚小镇公交场站. Show your driver or navigation app "大浪时尚小镇" or "浪静路".
 - **By taxi/ride-hail:** the sensible option from [Longhua](../../districts/longhua/) or Shenzhen North. Use "大浪时尚小镇" as the destination.
 - Hours: showrooms keep ordinary business hours; I found no sourced opening times. Visit on a weekday and write ahead if you want to see inside a brand.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

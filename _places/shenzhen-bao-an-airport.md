@@ -22,10 +22,34 @@ image_caption: "Terminal 3's perforated white ceiling."
 Shenzhen's main airport (code SZX), in Bao'an on the east bank of the Pearl River. Wikipedia puts it about 32 km northwest of the city centre. It opened on 12 October 1991. The older terminals closed on 27 November 2013 and Terminal 3 opened the next day. Wikipedia reports 66.5 million passengers in 2025.
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenzhen-bao-an-airport-checkin.jpg" caption="The check-in hall." %}<!-- /img -->
 
 ## Why it matters
 Most hardware visitors from Europe or the US arrive here or via Hong Kong. It is also a major cargo airport for the factories around it.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 <!-- img -->{% include figure.html file="shenzhen-bao-an-airport-walkway.jpg" caption="A curving walkway with the ceiling structure above." %}<!-- /img -->
@@ -37,6 +61,18 @@ Most hardware visitors from Europe or the US arrive here or via Hong Kong. It is
 - Show the Chinese name to taxi drivers.
 
 <!-- HANS: your usual way from SZX T3 to Huaqiangbei and how long it takes at 22:00? -->
+
+
+
+
+
+
+
+
+
+
+
+
 
 <!-- img -->{% include figure.html file="shenzhen-bao-an-airport-forecourt.jpg" caption="The terminal forecourt road." %}<!-- /img -->
 
