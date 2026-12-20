@@ -58,6 +58,7 @@ Eight subdistricts, 105 community committees (Chinese Wikipedia, checked Dec 202
 - [Window of the World](../../places/window-of-the-world/), the replica-landmark park (opened 1994).
 - [OCT Loft](../../places/oct-loft/), former factories turned galleries and cafes.
 - [Shenzhen Bay Park](../../places/shenzhen-bay-park/), 13 km of bayfront.
+- [Talent Park](../../places/talent-park/) (人才公园), a lakeside park joined to the bay promenade. See [Weekend in Shenzhen](../../topics/weekend-in-shenzhen/).
 - [Sea World, Shekou](../../places/sea-world-shekou/), bars, restaurants and the old ship.
 - [Shenzhen Bay Port](../../places/shenzhen-bay-port/), the Hong Kong crossing.
 - Houhai and Shekou have the most restaurants and bars; see the neighbourhood pages.
