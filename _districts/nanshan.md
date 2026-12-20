@@ -31,6 +31,11 @@ Nanshan (南山) is the southwest corner of Shenzhen, facing Hong Kong across Sh
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="nanshan-shekou-skyline.jpg" caption="The Shekou waterfront from the sea (Feb 2021)." %}<!-- /img -->
 
 ## Hardware and industry
@@ -55,6 +60,11 @@ Eight subdistricts, 105 community committees (Chinese Wikipedia, checked Dec 202
 | 招商街道 | Zhāoshāng | Sea World area; named after China Merchants |
 | 粤海街道 | Yuèhǎi | [Science Park](../nanshan-science-park/) and [Houhai](../houhai/) |
 | 桃源街道 | Táoyuán | SUSTech (per OSM address) |
+
+
+
+
+
 
 
 

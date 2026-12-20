@@ -33,6 +33,11 @@ The Shenzhen-Shantou Special Cooperation Zone (深汕特别合作区, "Shenshan"
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenshan-xincuolin-lake.jpg" caption="The village seen across the water (May 2025)." %}<!-- /img -->
 
 ## Hardware and industry

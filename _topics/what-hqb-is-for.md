@@ -6,6 +6,9 @@ summary: "Samples, parts and gadgets, not mass production."
 status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "JingSourcing: Huaqiangbei Electronics Market guide", "url": "https://jingsourcing.com/b-huaqiangbei-electronics-market/"}, {"title": "Elecrow: Intro about Huaqiangbei Electronic Market (2023)", "url": "https://www.elecrow.com/blog/intro-about-huaqiangbei-electronic-market-and-source-electronic-parts-here.html"}]
+image: "huaqiangbei-market-atrium.jpg"
+image_alt: "The inside of a Huaqiangbei market building with shops on several floors"
+image_caption: "Inside a Huaqiangbei market building (Nov 2026)."
 ---
 
 - **Good for:** small trial orders, quick prototyping parts, flexible customisation, gadgets and accessories at wholesale prices, repair parts, and seeing what is trending (JingSourcing).

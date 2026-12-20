@@ -43,12 +43,22 @@ Dafen (大芬, Dàfēn) is a village in Buji Subdistrict, [Longgang](../longgang
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="dafen-shopfronts.jpg" caption="Gallery and framing shopfronts in the village (Feb 2025)." %}<!-- /img -->
 
 ## What it is
 Dafen is an *urban village* (城中村): a former farming village that the growing city surrounded, and whose buildings were filled with tenants and small businesses. Here the business is oil painting. Shenzhen's government page (2025) counts about 1,200 galleries and studios; Xinhua (2024) says more than 400 professional painters work there, 50 of them members of the China Artists Association. Older sources give far larger headcounts, often for everyone working in the trade rather than the professional painters. China Daily (2019) gave "over 8,000 painters" and AFP (2023) "more than 8,000 artists". Treat all counts as rough, and note that they mix definitions.
 
 Metro Line 3 stops at its edge, and the main painting street, 大芬油画街 (Dafen Youhua Street), runs through the middle (OpenStreetMap).
+
+
+
+
+
 
 
 
@@ -110,6 +120,11 @@ Wikipedia reports about 7,000 artists and five million paintings exported per ye
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="dafen-aerial-2012.jpg" caption="Dafen's dense village blocks from above (2012)." %}<!-- /img -->
 
 ## What it's like now (2024-2026)
@@ -119,6 +134,11 @@ Wikipedia reports about 7,000 artists and five million paintings exported per ye
 - **Original art, with mixed results.** About 300 artists focused on original work in 2019, supplying 20-30 percent of the village's paintings (China Daily). People's Daily (2024) and the Shenzhen government (2025) present Dafen as an original-art hub, and the museum hosted the 4th Dafen International Oil Painting Biennale in January 2025 (Artron biennale site; a search snippet, exact dates unchecked). Artnet reports that many painters struggle to sell originals and still rely on commissions.
 - **Policy and redevelopment.** In May 2017 the city flagged 148 sites in Dafen as "severe fire hazards", and Al Jazeera (2018) reported a government plan for an art park that would remove many painters' buildings. I found no confirmed 2025-2026 demolition news. The Shenzhen government (July 2025) describes ongoing promotion of the village. Check on the ground.
 - **Museum.** Free, open 9:30-17:30, closed Mondays (Shenzhen government, 2025). A 2026 Bendibao page lists daily hours of 9:30-17:30 and a closure on 8 October 2026 for maintenance; the two sources disagree about Mondays, so check before a trip.
+
+
+
+
+
 
 
 

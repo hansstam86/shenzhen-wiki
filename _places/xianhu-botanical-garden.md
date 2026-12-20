@@ -35,6 +35,11 @@ image_caption: "A gate of Xianhu Botanical Garden (Nov 2023)."
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="xianhu-botanical-garden-lawn.jpg" caption="A lawn in the Hongfa Temple area of the garden." %}<!-- /img -->
 
 ## What it is
@@ -56,6 +61,11 @@ A big botanical garden and arboretum at the foot of [Wutong Mountain](../wutong-
 - Weekday mornings are quietest. The garden stays green year-round (average temperature 23°C, annual rainfall about 1,608 mm, per Wikipedia).
 - Spring and autumn are best for flowers and comfortable walking; summer is hot and humid, and the rainy season brings sudden showers; carry a light rain jacket.
 - Avoid public holidays, when the garden and Wutong both get crowded.
+
+
+
+
+
 
 
 

@@ -19,7 +19,7 @@ title: Map
 {% include leaflet.html %}
 <script>
 window.PLACES = [
-{% for p in site.places %}{"name_en": {{ p.name_en | jsonify }}, "name_zh": {{ p.name_zh | jsonify }}, "type": {{ p.type | jsonify }}, "lat": {{ p.lat | default: 0 | jsonify }}, "lon": {{ p.lon | default: 0 | jsonify }}, "status": {{ p.status | jsonify }}, "coords": {{ p.coords | jsonify }}, "url": {{ p.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}
+{% for p in site.places %}{"name_en": {{ p.name_en | jsonify }}, "name_zh": {{ p.name_zh | jsonify }}, "type": {{ p.type | jsonify }}, "lat": {{ p.lat | default: 0 | jsonify }}, "lon": {{ p.lon | default: 0 | jsonify }}, "status": {{ p.status | jsonify }}, "coords": {{ p.coords | jsonify }}, "url": {{ p.url | relative_url | jsonify }}, "thumb": {% if p.image and p.image != "" and site.data.images[p.image] %}{{ site.data.images[p.image].dir | prepend: "/assets/img/" | append: "/" | append: p.image | replace: ".jpg", "-t.jpg" | relative_url | jsonify }}{% else %}null{% endif %}}{% unless forloop.last %},{% endunless %}
 {% endfor %}
 ].map(function(p){ if(!p.lat) { p.lat = null; p.lon = null; } return p; });
 </script>

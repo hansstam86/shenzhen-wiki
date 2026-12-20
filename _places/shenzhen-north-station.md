@@ -32,12 +32,22 @@ Shenzhen's main high-speed rail station, in Minzhi Subdistrict, Longhua. Wikiped
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenzhen-north-station-aerial.jpg" caption="The station from above." %}<!-- /img -->
 
 ## Why it matters
 - It is the usual gateway to Hong Kong West Kowloon (guides say roughly 15 to 29 minutes) and Guangzhou South (about 35 minutes).
 - Metro Lines 4, 5 and 6 meet here, so you can reach Futian and the rest of the city by metro. A trip guide gives 25 to 30 minutes from Futian CBD, depending on traffic.
 - No source gives a time to Huaqiangbei. Plan roughly 40 to 50 minutes with a transfer (unverified).
+
+
+
+
+
 
 
 

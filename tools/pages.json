@@ -38,9 +38,6 @@
   ]
  },
  "places/huaqiang-electronic-world": {
-  "hero": "huaqiang-electronic-world-entrance.jpg",
-  "alt": "Entrance of Huaqiang Electronic World with its red 华强电子世界 sign",
-  "cap": "Entrance of Huaqiang Electronic World (Feb 2025).",
   "figs": [
    [
     "huaqiang-electronic-world-atrium.jpg",
@@ -57,8 +54,15 @@
    [
     "huaqiang-electronic-world-inside-2016.jpg",
     "Inside the market in 2016."
+   ],
+   [
+    "huaqiang-electronic-world-atrium-2018.jpg",
+    "The atrium floors in 2018."
    ]
-  ]
+  ],
+  "hero": "huaqiang-electronic-world-entrance.jpg",
+  "alt": "Entrance of Huaqiang Electronic World with its red 华强电子世界 sign",
+  "cap": "Entrance of Huaqiang Electronic World (Feb 2025)."
  },
  "districts/dafen": {
   "hero": "dafen-sign.jpg",
@@ -817,5 +821,400 @@
   "hero": "shajing-road.jpg",
   "alt": "A wide road through Shajing under a grey sky",
   "cap": "A main road in Shajing (2010)."
+ },
+ "districts/guanlan": {
+  "figs": [
+   [
+    "guanlan-ancient-town-street.jpg",
+    "A restored street in the ancient town (Mar 2025)."
+   ],
+   [
+    "guanlan-printmaking-gate.jpg",
+    "The gate of the Guanlan Original Printmaking Base (Jan 2024)."
+   ]
+  ],
+  "hero": "guanlan-ancient-town.jpg",
+  "alt": "A brick watchtower and old houses on a square in Guanlan Ancient Town",
+  "cap": "The old brick watchtower in Guanlan Ancient Town (Mar 2025)."
+ },
+ "topics/what-hqb-is-for": {
+  "figs": [],
+  "hero": "huaqiangbei-market-atrium.jpg",
+  "alt": "The inside of a Huaqiangbei market building with shops on several floors",
+  "cap": "Inside a Huaqiangbei market building (Nov 2026)."
+ },
+ "topics/whats-in-the-market": {
+  "figs": [
+   [
+    "seg-communication-market-cases.jpg",
+    "A wall of phone cases in the SEG Communication Market (Mar 2024)."
+   ],
+   [
+    "hqb-atrium-2018.jpg",
+    "Looking down an atrium of a Huaqiangbei market (Nov 2018)."
+   ]
+  ],
+  "hero": "huaqiang-electronic-world-motherboards.jpg",
+  "alt": "A stack of motherboards on a repair counter in Huaqiang Electronic World",
+  "cap": "A stack of motherboards on a repair counter in Huaqiang Electronic World (Aug 2025)."
+ },
+ "topics/which-floor-sells-what": {
+  "figs": [],
+  "hero": "mingtong-digital-city-directory.jpg",
+  "alt": "A floor directory board listing what each floor of Mingtong Digital City sells",
+  "cap": "A floor directory at Mingtong Digital City (2013). Most big markets have one by the entrance."
+ },
+ "topics/hours-and-when-to-go": {
+  "figs": [],
+  "hero": "huaqiangbei-walking-street.jpg",
+  "alt": "The Huaqiang Road pedestrian street seen from above",
+  "cap": "The Huaqiang Road pedestrian street (2024)."
+ },
+ "topics/huaqiangbei-2016-field-guide": {
+  "figs": [],
+  "hero": "huaqiang-electronic-world-inside-2016.jpg",
+  "alt": "Crowded aisles inside Huaqiang Electronic World in 2016",
+  "cap": "Inside Huaqiang Electronic World in 2016, the year of bunnie's guide."
+ },
+ "topics/how-to-haggle": {
+  "figs": [],
+  "hero": "seg-plaza-inside-2010.jpg",
+  "alt": "Counters and customers inside the SEG market in 2010",
+  "cap": "Counters at the SEG market (2010)."
+ },
+ "topics/phone-repair-and-refurb": {
+  "figs": [],
+  "hero": "huaqiang-electronic-world-motherboards.jpg",
+  "alt": "A stack of motherboards on a repair counter",
+  "cap": "A repair counter in Huaqiang Electronic World (Aug 2025)."
+ },
+ "topics/metro-exits-cheat-sheet": {
+  "figs": [],
+  "hero": "huaqiang-north-station-exit-e2.jpg",
+  "alt": "Exit E2 of Huaqiang North metro station",
+  "cap": "Exit E2 of Huaqiang North station (Jul 2023)."
+ },
+ "topics/getting-there": {
+  "figs": [],
+  "hero": "shenzhen-bao-an-airport-terminal3.jpg",
+  "alt": "The honeycomb ceiling of Terminal 3 at Shenzhen Bao'an Airport",
+  "cap": "Terminal 3 at Shenzhen Bao'an Airport."
+ },
+ "topics/getting-to-the-border": {
+  "figs": [],
+  "hero": "luohu-port-front-2023.jpg",
+  "alt": "The Luohu Port building from the footbridge",
+  "cap": "The Luohu Port building (Aug 2023)."
+ },
+ "topics/which-border-crossing": {
+  "figs": [],
+  "hero": "shenzhen-bay-port-aerial.jpg",
+  "alt": "Aerial view of Shenzhen Bay Port and the bridge to Hong Kong",
+  "cap": "Shenzhen Bay Port from above (2021)."
+ },
+ "topics/crossing-the-border-and-customs": {
+  "figs": [],
+  "hero": "futian-port-hall.jpg",
+  "alt": "The arrivals hall at Futian Checkpoint",
+  "cap": "The hall at Futian Checkpoint (Jun 2024)."
+ },
+ "topics/dafen-buying-guide": {
+  "figs": [],
+  "hero": "dafen-shopfronts.jpg",
+  "alt": "Gallery and framing shopfronts in Dafen village",
+  "cap": "Gallery and framing shopfronts in Dafen village (Feb 2025)."
+ },
+ "topics/one-village-one-product": {
+  "figs": [],
+  "hero": "dafen-aerial-2012.jpg",
+  "alt": "Dafen's dense village blocks seen from above",
+  "cap": "Dafen's village blocks from above (2012)."
+ },
+ "topics/weekend-in-shenzhen": {
+  "figs": [],
+  "hero": "shenzhen-bay-park-promenade.jpg",
+  "alt": "Shenzhen Bay Park promenade with towers in the distance",
+  "cap": "The Shenzhen Bay promenade (2024)."
+ },
+ "places/9-square-shopping-mall": {
+  "hero": null,
+  "figs": []
+ },
+ "places/bank-of-communications-building": {
+  "hero": null,
+  "figs": []
+ },
+ "places/baohua-building": {
+  "hero": null,
+  "figs": []
+ },
+ "places/cyber-mart": {
+  "hero": null,
+  "figs": []
+ },
+ "places/dafen-oil-painting-street": {
+  "figs": [
+   [
+    "dafen-map-board.jpg",
+    "A village map board (Feb 2025)."
+   ]
+  ],
+  "hero": "dafen-shopfronts.jpg",
+  "alt": "Gallery and framing shopfronts on a Dafen street",
+  "cap": "Gallery and framing shopfronts in Dafen village (Feb 2025)."
+ },
+ "places/dafen-oil-painting-village": {
+  "figs": [
+   [
+    "dafen-shopfronts.jpg",
+    "Gallery and framing shopfronts (Feb 2025)."
+   ],
+   [
+    "dafen-brush-hand-statue.jpg",
+    "The giant hand-and-brush sculpture (Feb 2025)."
+   ]
+  ],
+  "hero": "dafen-sign.jpg",
+  "alt": "The Dafen Oil Painting Village sign 大芬油画村",
+  "cap": "The Dafen Oil Painting Village sign (Feb 2025)."
+ },
+ "places/dafen-station": {
+  "hero": null,
+  "figs": []
+ },
+ "places/dawan-shiju": {
+  "hero": null,
+  "figs": []
+ },
+ "places/duhui-electronic-city": {
+  "hero": null,
+  "figs": []
+ },
+ "places/electronic-technology-building": {
+  "hero": null,
+  "figs": []
+ },
+ "places/feiyang-times-building": {
+  "hero": null,
+  "figs": []
+ },
+ "places/gaokede-building": {
+  "hero": null,
+  "figs": []
+ },
+ "places/guangming-farm": {
+  "hero": null,
+  "figs": []
+ },
+ "places/hampton-futian-huaqiangbei": {
+  "hero": null,
+  "figs": []
+ },
+ "places/hehu-hakka-village": {
+  "hero": null,
+  "figs": []
+ },
+ "places/henggang-eyewear-cluster": {
+  "hero": null,
+  "figs": []
+ },
+ "places/huaqiang-north-metro-street": {
+  "hero": null,
+  "figs": []
+ },
+ "places/huaqiang-plaza-hotel": {
+  "hero": null,
+  "figs": []
+ },
+ "places/huaqiang-plaza": {
+  "hero": null,
+  "figs": []
+ },
+ "places/huaqiang-road-pedestrian-street": {
+  "figs": [
+   [
+    "huaqiangbei-walking-street.jpg",
+    "The same street from above after the rebuild (2024)."
+   ],
+   [
+    "huaqiangbei-entrance-2017.jpg",
+    "The entrance plaza with its flower globe in 2017."
+   ]
+  ],
+  "hero": "huaqiangbei-walking-street-2019.jpg",
+  "alt": "The Huaqiang Road pedestrian street looking north between malls",
+  "cap": "The pedestrian street looking north (2019)."
+ },
+ "places/huaqiang-road-station": {
+  "hero": null,
+  "figs": []
+ },
+ "places/huaqiang-south-station": {
+  "hero": null,
+  "figs": []
+ },
+ "places/huaxin-station": {
+  "hero": null,
+  "figs": []
+ },
+ "places/hubei-old-village": {
+  "hero": null,
+  "figs": []
+ },
+ "places/huitong-communication-market": {
+  "hero": null,
+  "figs": []
+ },
+ "places/longsheng-accessories-city": {
+  "hero": null,
+  "figs": []
+ },
+ "places/modern-window-digital-plaza": {
+  "figs": [
+   [
+    "modern-window-building-a.jpg",
+    "The Modern Window Building, block A (Mar 2024)."
+   ]
+  ],
+  "hero": "modern-window-plaza-entrance.jpg",
+  "alt": "The entrance of Modern Window Commercial Plaza with a colourful cube sculpture",
+  "cap": "The 现代之窗商业广场 (Modern Window Commercial Plaza) entrance on Huaqiang North Road (Mar 2024)."
+ },
+ "places/moi-department-store": {
+  "hero": null,
+  "figs": []
+ },
+ "places/nantou-ancient-city": {
+  "hero": null,
+  "figs": []
+ },
+ "places/new-asia-electronics-city": {
+  "hero": null,
+  "figs": []
+ },
+ "places/pavilion-hotel": {
+  "hero": null,
+  "figs": []
+ },
+ "places/pinghu-south-logistics-hub": {
+  "hero": null,
+  "figs": []
+ },
+ "places/qiyou-capsule-hostel": {
+  "hero": null,
+  "figs": []
+ },
+ "places/ruiji-puning-cheong-fun": {
+  "hero": null,
+  "figs": []
+ },
+ "places/sangda-building": {
+  "hero": null,
+  "figs": []
+ },
+ "places/seg-communication-market": {
+  "figs": [
+   [
+    "seg-communication-market-cases.jpg",
+    "A wall of phone cases inside (Mar 2024)."
+   ],
+   [
+    "seg-communication-market-lens-protectors.jpg",
+    "Camera-lens protector displays (Mar 2024)."
+   ]
+  ],
+  "hero": "seg-communication-market-sign.jpg",
+  "alt": "The SEGCOM 赛格通信市场 sign above the market entrance",
+  "cap": "The SEGCOM (赛格通信市场) entrance (Mar 2024)."
+ },
+ "places/seg-electronics-market": {
+  "figs": [
+   [
+    "seg-plaza-inside-2010.jpg",
+    "Inside the market in 2010."
+   ],
+   [
+    "seg-electronics-market-entrance.jpg",
+    "The market entrance, 赛格电子市场, in an older photo."
+   ]
+  ],
+  "hero": "seg-plaza-market.jpg",
+  "alt": "The SEG Plaza building with the electronics market at its base",
+  "cap": "The SEG Electronics Market podium on Huaqiang North Road (2024)."
+ },
+ "places/seven-days-inn-tongxinling": {
+  "hero": null,
+  "figs": []
+ },
+ "places/shajing-ancient-market": {
+  "hero": null,
+  "figs": []
+ },
+ "places/shanghai-hotel": {
+  "hero": null,
+  "figs": []
+ },
+ "places/shangjian-space-capsule-inn": {
+  "hero": null,
+  "figs": []
+ },
+ "places/shanshui-trends-hotel": {
+  "hero": null,
+  "figs": []
+ },
+ "places/shenzhen-world-exhibition-center": {
+  "figs": [
+   [
+    "shenzhen-world-exhibition-center-road.jpg",
+    "The halls seen from the road (Jul 2023)."
+   ]
+  ],
+  "hero": "shenzhen-world-exhibition-center.jpg",
+  "alt": "The big tree-like white columns and perforated roof at the entrance of Shenzhen World Exhibition and Convention Center",
+  "cap": "The entrance canopy of Shenzhen World Exhibition & Convention Center (2021)."
+ },
+ "places/shuibei-jewelry-district": {
+  "hero": null,
+  "figs": []
+ },
+ "places/tongtiandi-communication-market": {
+  "hero": null,
+  "figs": []
+ },
+ "places/tongxinling-station": {
+  "hero": null,
+  "figs": []
+ },
+ "places/troublemaker-shenzhen": {
+  "hero": null,
+  "figs": []
+ },
+ "places/universiade-sports-centre": {
+  "hero": null,
+  "figs": []
+ },
+ "places/vienna-hotel-huaqiang": {
+  "hero": null,
+  "figs": []
+ },
+ "places/wanshang-computer-city": {
+  "hero": null,
+  "figs": []
+ },
+ "places/xiaomeisha": {
+  "hero": null,
+  "figs": []
+ },
+ "places/zhenhua-digital-city": {
+  "hero": null,
+  "figs": []
+ },
+ "districts/longgang-centre": {
+  "hero": null,
+  "figs": []
+ },
+ "districts/pinghu": {
+  "hero": null,
+  "figs": []
  }
 }

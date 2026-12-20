@@ -34,6 +34,11 @@ image_caption: "The lake and the Houhai skyline from Talent Park."
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="talent-park-blue-track.jpg" caption="The blue cycling and running track along the water." %}<!-- /img -->
 
 ## What it is
@@ -53,6 +58,11 @@ The city issued measures in 2016 to put talent first, and decided to build a mun
 - Late afternoon through sunset gives low light over the water and the Hong Kong hills across the bay.
 - Weekday mornings are quiet. Friday and Saturday evenings may draw crowds if the show runs.
 - Wind comes off the bay; in typhoon season (summer) check weather alerts before you go.
+
+
+
+
+
 
 
 

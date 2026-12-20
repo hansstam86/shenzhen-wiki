@@ -34,6 +34,11 @@ image_caption: "Shun Hing Square (Diwang) on the skyline at dusk, with KK100 to 
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="shun-hing-square-up.jpg" caption="Looking up the green glass tower." %}<!-- /img -->
 
 ## What it is
@@ -53,6 +58,11 @@ Shun Hing Square, known locally as **Diwang Dasha (地王大厦, "Land King Buil
 - Clear weekday afternoon if the deck is open. Late afternoon gives sunset behind the old downtown.
 - Avoid haze and rain: the main attraction is visibility.
 - The surrounding streets are busiest in the evening around Dongmen.
+
+
+
+
+
 
 
 

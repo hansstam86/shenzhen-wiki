@@ -32,6 +32,11 @@ image_caption: "The Minghua ship and the Sea World plaza at dusk."
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="sea-world-shekou-night.jpg" caption="The waterfront and fountain basin at night." %}<!-- /img -->
 
 ## What it is
@@ -55,6 +60,11 @@ Sea World is the waterfront at the heart of [Shekou](../../districts/shekou/), c
 - **Late afternoon into evening**, when the restaurants and bars come alive; this is the "expat" evening spot.
 - **Weekday daytime** for the exhibition spaces.
 - Sea World is mostly outdoors; avoid midday sun and summer storms. Rainy day: go to the museums.
+
+
+
+
+
 
 
 

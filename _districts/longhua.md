@@ -31,6 +31,11 @@ Longhua (龙华) is the big district in northern Shenzhen, between Futian and Ba
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="longhua-government-building.jpg" caption="The Longhua District government building (Jan 2018)." %}<!-- /img -->
 
 ## Hardware and industry

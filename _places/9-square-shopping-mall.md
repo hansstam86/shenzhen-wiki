@@ -16,6 +16,7 @@ tags: ["mall", "food", "founders-pick"]
 status: "stub"
 last_checked: "2026-12-19"
 sources: [{"title": "OpenStreetMap way 616351232 (tags: name 中航城天虹购物中心, old_name 九方购物中心, short_name:en 9 Square)", "url": "https://www.openstreetmap.org/way/616351232"}, {"title": "163.com / 独角Mall, 23 Sep 2021: opened 24 Dec 2015; renamed 君尚 in May 2021; B1 snacks, supermarket, retail", "url": "https://www.163.com/dy/article/GKIGRI8C05358UMI.html"}, {"title": "Nanfang Metropolis Daily via QQ News, 31 Dec 2019: 九方 renamed 天虹 from 1 Jan 2020", "url": "https://news.qq.com/rain/a/20191231A0QBQU00"}, {"title": "Shenzhen News Network, 3 Jan 2020: 中航城天虹购物中心 (formerly 华强北九方)", "url": "https://www.sznews.com/tech/content/2020-01/03/content_22754051.htm"}, {"title": "Shenzhen Window (深圳之窗), 31 Mar 2020: address, hours, restaurant list by floor", "url": "https://gouwu.shenchuang.com/sz/20200331/1532854.shtml"}, {"title": "Bendibao, 25 Jan 2016: 6 floors above ground + 1 below; 云海肴 at B143", "url": "https://m.bendibao.com/show753552_5.html"}]
+image: ""
 ---
 
 A big shopping centre on the western edge of Huaqiangbei, on Zhonghang Road beside the Huaqiang Road metro. Most people (and bunnie-era guides) still call it **9-Square (九方)**. It has had three names:
@@ -48,3 +49,5 @@ Line 1 [Huaqiang Road station](../huaqiang-road-station/) exits A and B, or Line
 
 ## Wanted
 The name of the basement dumpling place, a current B1 shop list, and what the mall is called today.
+
+<!-- HANS: photo wanted -->

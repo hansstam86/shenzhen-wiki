@@ -8,6 +8,9 @@ bunnie: true
 bunnie_changes: "condensed and reformatted for the web; merged with other sources (2016 vs later guides shown side by side)"
 last_checked: "2026-12-19"
 sources: [{"title": "Andrew bunnie Huang: The Essential Guide to Electronics in Shenzhen (2016, CC BY-NC-SA 4.0), free PDF", "url": "https://bunniefoo.com/bunnie/essential/essential-guide-shenzhen-web.pdf"}, {"title": "Supplyia: Huaqiangbei guide", "url": "https://www.supplyia.com/huaqiangbei/"}, {"title": "JingSourcing: Huaqiangbei Electronics Market guide", "url": "https://jingsourcing.com/b-huaqiangbei-electronics-market/"}, {"title": "Cathay Pacific: Where to buy tech in Shenzhen (Jun 2026)", "url": "https://www.cathaypacific.com/cx/en_GB/inspiration/shopping/shenzhen-guide-huaqiangbei-electronics-market.html"}]
+image: "seg-plaza-inside-2010.jpg"
+image_alt: "Counters and customers inside the SEG market in 2010"
+image_caption: "Counters at the SEG market (2010)."
 ---
 
 Short version: ask for the price, don't act surprised, compare, bundle, be friendly, and be ready to walk.

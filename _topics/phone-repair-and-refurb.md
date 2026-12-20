@@ -6,6 +6,9 @@ summary: "Used Apple, repair parts, and the Frankenstein builds."
 status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "JingSourcing: Huaqiangbei Electronics Market guide", "url": "https://jingsourcing.com/b-huaqiangbei-electronics-market/"}, {"title": "Cathay Pacific: Where to buy tech in Shenzhen (Jun 2026)", "url": "https://www.cathaypacific.com/cx/en_GB/inspiration/shopping/shenzhen-guide-huaqiangbei-electronics-market.html"}]
+image: "huaqiang-electronic-world-motherboards.jpg"
+image_alt: "A stack of motherboards on a repair counter"
+image_caption: "A repair counter in Huaqiang Electronic World (Aug 2025)."
 ---
 
 Guides agree the district is the place for repair parts and refurbished phones.

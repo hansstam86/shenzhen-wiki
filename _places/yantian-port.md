@@ -26,10 +26,20 @@ One of Shenzhen's main container ports, in [Yantian](../../districts/yantian/). 
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="yantian-port-aerial.jpg" caption="Yantian Port from above (2015): container stacks and quay cranes." %}<!-- /img -->
 
 ## Why it matters
 Much of what is made in the Pearl River Delta leaves from here or from neighbouring Shekou/Chiwan. Knowing the port helps you read shipping documents: a Shenzhen export may say "Yantian" as the port of loading.
+
+
+
+
+
 
 
 

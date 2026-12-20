@@ -33,6 +33,11 @@ image_caption: "The Shenzhen Museum (Jintian Road building) and its courtyard."
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenzhen-museum-entrance-2010.jpg" caption="The entrance sign in Aug 2010." %}<!-- /img -->
 
 ## What it is
@@ -59,6 +64,11 @@ There are also temporary exhibitions on 1F. We have not checked what is currentl
 - **Weekday morning**; rainy days are a good time because it is an indoor visit and next to other indoor options.
 - Allow 2 to 3 hours if you want the Reform and Opening-up floors.
 - Check the booking and Monday status first. Our sources conflict: older listings say Monday closed and booking via WeChat, while the 2024 city announcement removed reservations at many venues and opened on Mondays.
+
+
+
+
+
 
 
 

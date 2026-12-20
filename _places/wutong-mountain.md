@@ -28,6 +28,11 @@ image_caption: "Wutong Mountain seen from below (Sep 2022)."
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="utong-mountain-cloud.jpg" caption="Cloud rolling over the ridge." %}<!-- /img -->
 
 ## What it is
@@ -56,6 +61,11 @@ Another classic is the route that starts at Fairy Lake Botanical Garden: up to L
 - **Cloud, mist and rain:** the summit is often in cloud (zh Wikipedia says the clouds are changeable), so check the forecast and the air quality. Do not go up in thunderstorms.
 - **Spring** brings azalea flowers (Wikipedia mentions "ten miles of azalea").
 - Start before 9:00 and leave the summit by about 15:00 so you are down before the official close at 19:00.
+
+
+
+
+
 
 
 

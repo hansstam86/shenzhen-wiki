@@ -12,6 +12,9 @@ tags: ["hotel", "budget"]
 status: "stub"
 last_checked: "2026-12-19"
 sources: [{"title": "OpenStreetMap node 3311146602", "url": "https://www.openstreetmap.org/node/3311146602"}]
+image: ""
 ---
 
 A budget chain hotel node on the east side, near Tongxinling. OSM only. Check current status and exact location before booking.
+
+<!-- HANS: photo wanted -->

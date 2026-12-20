@@ -35,12 +35,22 @@ Luohu Port is the oldest rail-linked land crossing between Shenzhen and Hong Kon
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="luohu-port-building-2006.jpg" caption="The same building in 2006." %}<!-- /img -->
 
 ## Facts (Wikipedia)
 - Lo Wu Control Point is open 06:30 to 00:00 daily (as listed; check).
 - 83.2 million passengers passed through in 2015, the busiest control point in Hong Kong in that year.
 - Metro Line 1 stops at Luohu next to the station and port area. The Shenzhen Railway Station is beside it, see [Shenzhen Railway Station](../../places/shenzhen-railway-station/).
+
+
+
+
+
 
 
 

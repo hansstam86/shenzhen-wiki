@@ -34,10 +34,20 @@ Shenzhen's main airport (code SZX), in Bao'an on the east bank of the Pearl Rive
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenzhen-bao-an-airport-checkin.jpg" caption="The check-in hall." %}<!-- /img -->
 
 ## Why it matters
 Most hardware visitors from Europe or the US arrive here or via Hong Kong. It is also a major cargo airport for the factories around it.
+
+
+
+
+
 
 
 
@@ -61,6 +71,11 @@ Most hardware visitors from Europe or the US arrive here or via Hong Kong. It is
 - Show the Chinese name to taxi drivers.
 
 <!-- HANS: your usual way from SZX T3 to Huaqiangbei and how long it takes at 22:00? -->
+
+
+
+
+
 
 
 

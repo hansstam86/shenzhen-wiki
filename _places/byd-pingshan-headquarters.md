@@ -25,6 +25,11 @@ The BYD headquarters complex on BYD Road in Pingshan. Press coverage says the Pi
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="byd-pingshan-headquarters-view.jpg" caption="A view across the area near the headquarters." %}<!-- /img -->
 
 ## Why it matters

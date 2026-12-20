@@ -33,10 +33,20 @@ A border crossing between mainland China and Hong Kong in Dongjiaotou, Shekou, [
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenzhen-bay-port-aerial.jpg" caption="The port from above, with the bridge to Hong Kong (2021)." %}<!-- /img -->
 
 ## Why it matters
 An alternative to Lo Wu or Futian for crossing to Hong Kong, closer to Shekou and Nanshan. Hong Kong airport and Yuen Long are on the other side.
+
+
+
+
+
 
 
 

@@ -39,6 +39,11 @@ image_caption: "Dameisha beach (May 2025)."
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="dameisha-beach-palms.jpg" caption="Palms on the beach (May 2025)." %}<!-- /img -->
 
 ## What it is
@@ -60,6 +65,11 @@ The Dameisha seaside park was developed in 1999, as one of that year's "ten prac
 - **Not summer weekends.** The park installed entry gates with live counters because so many people come; once the capacity is reached the gate shuts (zh Wikipedia). One source says reservations are needed in peak season (May to October) via a WeChat account; two others say none are needed. Treat this as **unverified**.
 - **Typhoon season (July to September):** beach and swimming areas can be closed. Check before you go.
 - Sunrise over the bay is plausible, since the beach faces south-east (our reading of the map; not a sourced claim).
+
+
+
+
+
 
 
 

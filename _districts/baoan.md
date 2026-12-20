@@ -30,6 +30,11 @@ Bao'an (宝安) is Shenzhen's western district, on the east bank of the Pearl Ri
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="baoan-jw-marriott.jpg" caption="The JW Marriott tower in Bao'an Centre." %}<!-- /img -->
 
 ## Hardware and industry

@@ -30,6 +30,11 @@ Longgang (龙岗) is the big district in Shenzhen's north-east. It is mostly res
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="dafen-art-museum.jpg" caption="Dafen Art Museum (Feb 2025)." %}<!-- /img -->
 
 ## Hardware and industry

@@ -13,6 +13,7 @@ tags: ["hakka", "heritage", "museum"]
 status: "basic"
 last_checked: "2026-12-19"
 sources: [{"title": "Longgang Government Online: Hehu New Residence", "url": "https://www.lg.gov.cn/english/travel/culture/content/post_12840953.html"}, {"title": "Longgang Government Online: Hakkas Folk Customs Museum", "url": "https://www.lg.gov.cn/english/travel/attractions/content/post_1738919.html"}, {"title": "OpenStreetMap way 1088961704", "url": "https://www.openstreetmap.org/way/1088961704"}]
+image: ""
 ---
 
 A large Hakka walled house built by the Luo family in the Qing dynasty. Sources disagree on dates: one official Longgang page says construction began under the Qianlong emperor and the main part was finished in the 22nd year of Jiaqing (1817). It is described as about 25,000 m² and as the largest Hakka dwelling in China. Since 1996 it has been the Longgang Hakka Folk Museum. It is a protected cultural site at city (1998) and provincial (2002) level, per Chinese tourism sources.
@@ -26,3 +27,5 @@ It shows what the Hakka villages around Shenzhen looked like before the city: a 
 - Allow an hour or two.
 
 <!-- HANS: How do you get there from the metro, and is it free right now? -->
+
+<!-- HANS: photo wanted -->

@@ -1,5 +1,5 @@
 {% assign hf = page.image %}{% if hf and hf != '' %}{% assign im = site.data.images[hf] %}{% if im %}
-<figure class="photo hero">
+<figure class="photo photo-hero">
 <img src="{{ im.dir | prepend: '/assets/img/' | append: '/' | append: hf | relative_url }}" alt="{{ page.image_alt | default: page.title | default: page.name_en | escape }}" decoding="async" width="{{ im.w }}" height="{{ im.h }}" fetchpriority="high">
 <figcaption>{% if page.image_caption %}{{ page.image_caption }}{% endif %}<span class="credit">{% include credit.html file=hf %}</span></figcaption>
 </figure>

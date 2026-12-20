@@ -8,9 +8,14 @@ last_checked: "2026-12-19"
 bunnie: true
 bunnie_changes: "condensed and reformatted for the web; 2016 statements marked as such and cross-linked to current pages"
 sources: [{"title": "Andrew bunnie Huang: The Essential Guide to Electronics in Shenzhen (2016, CC BY-NC-SA 4.0), free PDF", "url": "https://bunniefoo.com/bunnie/essential/essential-guide-shenzhen-web.pdf"}, {"title": "Sixth Tone: The Chinese Clan Networks Behind the World’s Biggest Electronics Market (Jul 2026)", "url": "https://www.sixthtone.com/news/1018763"}]
+image: "huaqiang-electronic-world-motherboards.jpg"
+image_alt: "A stack of motherboards on a repair counter in Huaqiang Electronic World"
+image_caption: "A stack of motherboards on a repair counter in Huaqiang Electronic World (Aug 2025)."
 ---
 
 This is bunnie's **2016** assessment. The district has moved on in places (more drones, robots and AI gadgets; see [What HQB is for](../what-hqb-is-for/)), but the core advice has aged well. Dated statements below are his.
+
+<!-- img -->{% include figure.html file="seg-communication-market-cases.jpg" caption="A wall of phone cases in the SEG Communication Market (Mar 2024)." %}<!-- /img -->
 
 ## Not the be-all and end-all (2016)
 - "As a general rule, if it's not already in a product sold at Walmart, it's probably not in this market."
@@ -24,6 +29,8 @@ This is bunnie's **2016** assessment. The district has moved on in places (more 
 - **Cost-down alternatives** to expensive switches and connectors: if there is no exact replacement, there's likely a functional equivalent at a tenth of the price.
 - Building an intuition for what's hot on the market.
 - Inspiration for new products and business opportunities.
+
+<!-- img -->{% include figure.html file="hqb-atrium-2018.jpg" caption="Looking down an atrium of a Huaqiangbei market (Nov 2018)." %}<!-- /img -->
 
 ## Mostly electronics, not everything
 The market is skewed toward electronics. There are some electromechanical components (relays, motors) but not many. Other districts and malls within about a **2-hour drive** of Shenzhen specialise in plastics, textiles, motors and factory automation, CNC and laser cutting, and even art supplies and bespoke oil paintings (bunnie, 2016).

@@ -21,6 +21,11 @@ Shekou (蛇口, Shékǒu) is the southern tip of [Nanshan](../nanshan/), facing 
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="shekou-nanhai-hotel.jpg" caption="The Nanhai Hotel and the Shekou waterfront from above." %}<!-- /img -->
 
 ## What it is today
@@ -28,6 +33,11 @@ Shekou (蛇口, Shékǒu) is the southern tip of [Nanshan](../nanshan/), facing 
 - **[Sea World](../../places/sea-world-shekou/) (海上世界).** Bars, restaurants and arts venues around the former ferry *Minghua*. The Sea World Culture and Arts Center opened 2 Dec 2017 and the Shekou Maritime Museum 29 Jun 2017 (Wikipedia).
 - **Ferries.** The Shekou cruise centre runs boats to Hong Kong, Macau and Zhuhai, roughly 08:15-21:50 (Wikipedia; check the current timetable). Buses link it to Bao'an Airport.
 - **Hardware angle.** Not a market; it is offices, services and logistics heritage. The "Shekou model" (port, park, city) is the origin story of Shenzhen's industrial zones.
+
+
+
+
+
 
 
 

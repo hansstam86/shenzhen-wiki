@@ -22,7 +22,7 @@
       var c = COLORS[p.type] || COLORS.other;
       var icon = L.divIcon({className: '', html: '<div class="dot ' + (p.coords === 'approx' ? 'approx' : '') + '" style="background:' + c + '"></div>', iconSize: [16, 16], iconAnchor: [8, 8]});
       var m = L.marker([p.lat, p.lon], {icon: icon, title: p.name_en});
-      m.bindPopup('<b><a href="' + p.url + '">' + esc(p.name_en) + '</a></b><br>' + esc(p.name_zh) + '<br><small>' + esc(p.type) + ' · ' + esc(p.status) + (p.coords === 'approx' ? ' · approximate position' : '') + '</small>');
+      m.bindPopup((p.thumb ? '<a href="' + p.url + '"><img class="pop" loading="lazy" alt="" src="' + p.thumb + '"></a><br>' : '') + '<b><a href="' + p.url + '">' + esc(p.name_en) + '</a></b><br>' + esc(p.name_zh) + '<br><small>' + esc(p.type) + ' · ' + esc(p.status) + (p.coords === 'approx' ? ' · approximate position' : '') + '</small>');
       m.addTo(group);
       pts.push([p.lat, p.lon]);
     });

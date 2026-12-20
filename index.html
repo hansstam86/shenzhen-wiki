@@ -14,9 +14,9 @@ title: Shenzhen Wiki
 <h2>Features</h2>
 <p>Longer reads on Shenzhen places that are a whole village or street devoted to one thing, or just historic and deeply local. <a href="{{ '/topics/one-village-one-product/' | relative_url }}">One village, one product →</a></p>
 <div class="cards">
-{% for d in site.districts %}{% if d.feature %}<a class="card" href="{{ d.url | relative_url }}"><b>{{ d.title }} <span class="zh">{{ d.title_zh }}</span></b><span>{{ d.feature_hook }}</span></a>{% endif %}{% endfor %}
+{% for d in site.districts %}{% if d.feature %}<a class="card" href="{{ d.url | relative_url }}">{% include thumb.html doc=d %}<b>{{ d.title }} <span class="zh">{{ d.title_zh }}</span></b><span>{{ d.feature_hook }}</span></a>{% endif %}{% endfor %}
 {% assign feats = site.places | where: "feature", true | sort: "name_en" %}
-{% for p in feats %}<a class="card" href="{{ p.url | relative_url }}"><b>{{ p.name_en }} <span class="zh">{{ p.name_zh }}</span></b><span>{{ p.feature_hook }}</span></a>
+{% for p in feats %}<a class="card" href="{{ p.url | relative_url }}">{% include thumb.html doc=p %}<b>{{ p.name_en }} <span class="zh">{{ p.name_zh }}</span></b><span>{{ p.feature_hook }}</span></a>
 {% endfor %}
 </div>
 <p><a href="{{ '/features/' | relative_url }}">All features →</a></p>

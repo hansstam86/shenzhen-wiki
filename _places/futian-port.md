@@ -38,6 +38,11 @@ Futian Port is a pedestrian border crossing to Hong Kong. It opened on 15 August
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="futian-port-hall.jpg" caption="The arrivals hall (Jun 2024)." %}<!-- /img -->
 
 ## Facts (Wikipedia)
@@ -45,6 +50,11 @@ Futian Port is a pedestrian border crossing to Hong Kong. It opened on 15 August
 - Hours listed as 06:30 to 22:30. Later crossings are possible at Luohu (until midnight) or Lok Ma Chau (24 hours). Hours may have changed, check before you go.
 - Double-deck cable-stayed footbridge, 211 m long. It is a pedestrian crossing only, no through trains.
 - The planned capacity was 190,000 passengers a day.
+
+
+
+
+
 
 
 

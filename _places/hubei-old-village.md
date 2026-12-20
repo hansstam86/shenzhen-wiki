@@ -16,6 +16,7 @@ feature_pattern: "heritage urban village"
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title":"Tencent News: 深圳人的湖贝 (Jul 2022)","url":"https://news.qq.com/rain/a/20220728A02MWM00?no-redirect=1"},{"title":"Shenzhen News Network: 走进湖贝 (Oct 2019)","url":"https://www.sznews.com/news/content/2019-10/30/content_22581842.htm"},{"title":"iFeng: 湖贝困局 (Jul 2016)","url":"https://news.ifeng.com/c/7fahd5dVoTZ"},{"title":"Eye Shenzhen: 500 years of history or another MixC? (Jun 2016)","url":"https://www.eyeshenzhen.com/content/2016-06/28/content_13536542.htm"},{"title":"ChinaFile: The Destruction of Baishizhou (2016)","url":"https://chinafile.com/features/destruction-of-baishizhou"},{"title":"GuideMe.city: 在深圳最中心的城中村里，找到五百年前的广府村落 (describes 2026)","url":"https://guideme.city/shenzhen/hubei_gucun/"},{"title":"Bendibao: Hubei metro station","url":"https://m.bendibao.com/ditie/zd_hubei.shtml"},{"title":"Wenwuchina: 湖贝片区非文保单位 (2016)","url":"http://wenwuchina.com/article/201627/272994.html"}]
+image: ""
 ---
 
 Walk five minutes south of Dongmen's shopping crowds and you reach a gap in the skyline: grey hoardings, a tower crane, and behind them a grid of narrow lanes with weeds growing from old roof tiles. This is Hubei (湖贝古村), the walled lineage village of the Zhang clan. It is one of the very few places in central Shenzhen where you can still see what a pre-city Cantonese village looked like.
@@ -55,3 +56,5 @@ Hubei is the counter-example to [Baishizhou](../baishizhou/). Both are urban vil
 
 <!-- HANS: Did you visit Hubei or Dongmen in the 2000s? How different was it? -->
 <!-- HANS: Can you walk into the lanes now, or is it fenced? -->
+
+<!-- HANS: photo wanted -->

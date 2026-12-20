@@ -20,6 +20,11 @@ image_caption: "The Qianhai Exhibition Hall (2016)."
 Qianhai (前海, "front sea") is a Shenzhen-Hong Kong modern service industry cooperation zone in [Nanshan](../nanshan/), about 14.92 km² and almost entirely reclaimed land (Wikipedia). The master plan was approved on 26 August 2010 (Chinese Wikipedia) and the State Council approved special policies on 27 June 2012. Qianhai-Shekou joined the Guangdong free trade area in 2015.
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="qianhai-youth-hub.jpg" caption="The Qianhai Shenzhen-Hong Kong Youth Innovation and Entrepreneurship Hub (2017)." %}<!-- /img -->
 
 ## What is there
@@ -27,6 +32,11 @@ Qianhai (前海, "front sea") is a Shenzhen-Hong Kong modern service industry co
 - Qianhai Bay free trade port zone with warehouses (about 400,000 m², Wikipedia).
 - Qianhai Youth Entrepreneur Innovation Hub (north section operating since 2022).
 - Economic output passed RMB 300 billion in 2024 (Wikipedia).
+
+
+
+
+
 
 
 <!-- img -->{% include figure.html file="qianhai-stone-park.jpg" caption="The 前海 rock sign at Qianhai Stone Park (Nov 2026)." %}<!-- /img -->

@@ -30,6 +30,11 @@ Pingshan (坪山) is Shenzhen's east-side district, the youngest of the main one
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="byd-pingshan-headquarters.jpg" caption="BYD's headquarters entrance in Pingshan." %}<!-- /img -->
 
 ## Hardware and industry

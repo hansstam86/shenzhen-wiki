@@ -31,6 +31,11 @@ The big phone building. Cathay Pacific places it in the **Hualianfa Building (Âç
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="yuanwang-digital-mall-escalators.jpg" caption="Escalators and counters inside (Mar 2024)." %}<!-- /img -->
 
 ## Which floor

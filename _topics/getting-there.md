@@ -8,6 +8,9 @@ bunnie: true
 bunnie_changes: "added pointers to the new border and visa pages; 2016 notes summarised there"
 last_checked: "2026-12-19"
 sources: [{"title": "Andrew bunnie Huang: The Essential Guide to Electronics in Shenzhen (2016, CC BY-NC-SA 4.0), free PDF", "url": "https://bunniefoo.com/bunnie/essential/essential-guide-shenzhen-web.pdf"}, {"title": "JingSourcing: Huaqiangbei Electronics Market guide", "url": "https://jingsourcing.com/b-huaqiangbei-electronics-market/"}, {"title": "Elecrow: Intro about Huaqiangbei Electronic Market (2023)", "url": "https://www.elecrow.com/blog/intro-about-huaqiangbei-electronic-market-and-source-electronic-parts-here.html"}]
+image: "shenzhen-bao-an-airport-terminal3.jpg"
+image_alt: "The honeycomb ceiling of Terminal 3 at Shenzhen Bao'an Airport"
+image_caption: "Terminal 3 at Shenzhen Bao'an Airport."
 ---
 
 - **From Shenzhen Bao'an Airport:** Metro Line 1 directly to Huaqiangbei, or a taxi. Both about 50 minutes (JingSourcing).

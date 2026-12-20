@@ -35,6 +35,11 @@ image_caption: "The Library and Concert Hall seen along the street."
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenzhen-concert-hall-entrance.jpg" caption="The Concert Hall entrance with its angled glass roof." %}<!-- /img -->
 
 ## What it is
@@ -58,6 +63,11 @@ The Shenzhen Library and the Shenzhen Concert Hall face each other across Fuzhon
 - **Evenings** for concerts: check the schedule well ahead.
 - **Rainy day:** one of the best indoor "free" options in the centre. The library's 6 floors of open stacks are comfortable in the heat.
 - Monday: one listing says the library is closed on Mondays and another says Tuesday to Sunday; confirm before you travel.
+
+
+
+
+
 
 
 

@@ -31,6 +31,11 @@ Futian (福田) is the middle of modern Shenzhen. The city government sits here,
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="futian-civic-centre-cbd.jpg" caption="The Civic Center and CBD from the top of Lianhuashan (Dec 2025)." %}<!-- /img -->
 
 ## Hardware and industry

@@ -30,6 +30,11 @@ Yantian (盐田, "salt field") is a small district on Shenzhen's east coast, bet
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="yantian-port-ships.jpg" caption="Ships docked at Yantian Port (Jan 2025)." %}<!-- /img -->
 
 ## Hardware and industry
@@ -47,6 +52,11 @@ Four subdistricts (Chinese Wikipedia, checked Dec 2026):
 | 盐田街道 | Yántián | The port area; 17.8 km² per English Wikipedia (2010 figures) |
 | 梅沙街道 | Méishā | [Dameisha](../../places/dameisha-beach/) and [Xiaomeisha](../../places/xiaomeisha/) |
 | 沙头角街道 | Shātóujiǎo | Border town; [Chung Ying Street](../../places/chung-ying-street/). Town status ended in 2002 |
+
+
+
+
+
 
 
 

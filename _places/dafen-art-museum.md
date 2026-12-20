@@ -38,6 +38,11 @@ The Dafen Art Museum (大芬美术馆) was completed in 2007 and designed by the
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="dafen-art-museum-night.jpg" caption="The museum sign at night (Oct 2023)." %}<!-- /img -->
 
 ## Visiting

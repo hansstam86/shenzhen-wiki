@@ -97,7 +97,7 @@ ol.wanted small{color:var(--mute)}
 /* photos */
 figure.photo{margin:1rem 0;max-width:100%}
 figure.photo img{display:block;width:100%;height:auto;border-radius:6px;background:#eee}
-figure.photo.hero img{max-height:460px;object-fit:cover}
+figure.photo.photo-hero img{max-height:460px;object-fit:cover}
 figure.photo figcaption{font-size:.85rem;color:#555;margin-top:.35rem;line-height:1.35}
 figure.photo .credit{display:block;font-size:.75rem;color:#777}
 figure.photo .credit a{color:#666}
@@ -107,3 +107,6 @@ figure.photo .credit a{color:#666}
 .credits-list li{margin:.5rem 0;font-size:.9rem}
 .credits-list img{vertical-align:top;float:left;margin:0 .7rem .3rem 0;border-radius:4px}
 .credits-list li{overflow:hidden}
+.distcard .thumb{float:right;width:9rem;height:6rem;margin:0 0 .5rem .8rem}
+@media(max-width:560px){.distcard .thumb{width:5.5rem;height:4rem}}
+figure.photo:not(.photo-hero) img{max-height:560px;width:auto;max-width:100%;margin:0 auto}

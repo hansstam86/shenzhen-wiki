@@ -29,6 +29,11 @@ image_caption: "The lake with the Eiffel Tower replica and other landmark copies
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="window-of-the-world-eiffel.jpg" caption="The Eiffel Tower replica." %}<!-- /img -->
 
 ## What it is
@@ -53,6 +58,11 @@ A theme park of scaled copies of world landmarks in [Nanshan](../../districts/na
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="window-of-the-world-garden.jpg" caption="A formal garden section with the Shenzhen skyline behind." %}<!-- /img -->
 
 ## Best time to go
@@ -65,6 +75,11 @@ Line 1 to Window of the World station, with Line 2 at the same interchange. The 
 
 ## Nearby
 [Baishizhou](../baishizhou/), the urban village next door, and [Nanshan Science Park](../../districts/nanshan-science-park/). The park is not close to the electronics markets, so plan it separately. The sister park, Splendid China and the Folk Villages, is nearby in OCT (not yet a page on this wiki).
+
+
+
+
+
 
 
 

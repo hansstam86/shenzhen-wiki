@@ -8,6 +8,9 @@ last_checked: "2026-12-19"
 bunnie: true
 bunnie_changes: "condensed and reformatted for the web; unverified for 2026"
 sources: [{"title": "Andrew bunnie Huang: The Essential Guide to Electronics in Shenzhen (2016, CC BY-NC-SA 4.0), free PDF", "url": "https://bunniefoo.com/bunnie/essential/essential-guide-shenzhen-web.pdf"}, {"title": "Travel China Guide: Top 8 Shenzhen Electronics Malls (hours, unverified)", "url": "https://www.travelchinaguide.com/cityguides/guangdong/shenzhen-electronics-malls.htm"}]
+image: "huaqiangbei-walking-street.jpg"
+image_alt: "The Huaqiang Road pedestrian street seen from above"
+image_caption: "The Huaqiang Road pedestrian street (2024)."
 ---
 
 ## 2016 notes (bunnie)

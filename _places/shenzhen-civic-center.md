@@ -42,6 +42,11 @@ image_caption: "The Civic Center on the central axis, with the Ping An tower beh
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenzhen-civic-center-wing.jpg" caption="The flying roof and a corner of the complex." %}<!-- /img -->
 
 ## What it is
@@ -81,6 +86,11 @@ The Civic Center is Shenzhen's town hall: a long, low building with a huge blue 
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenzhen-civic-center-from-lianhuashan.jpg" caption="From Lianhuashan hill, looking down the axis (2018)." %}<!-- /img -->
 
 ## Best time to go
@@ -94,6 +104,11 @@ Line 4 to Civic Center station (existing page); Children's Palace station (Lines
 
 ## Nearby
 [Lianhuashan Park](../lianhuashan-park/), [Shenzhen Museum](../shenzhen-museum/), [Shenzhen Library and Concert Hall](../shenzhen-library-concert-hall/), [Ping An Finance Centre](../ping-an-finance-centre/), and the rest of [Futian CBD](../../districts/futian-cbd/).
+
+
+
+
+
 
 
 

@@ -10,6 +10,7 @@ title: Districts
 {% for d in ds %}
 {% assign kids = site.districts | where: "parent", d.slug | sort: "title" %}
 <section class="distcard">
+{% include thumb.html doc=d %}
 <h2><a href="{{ d.url | relative_url }}">{{ d.title }} <span class="zh">{{ d.title_zh }}</span></a> <span class="status status-{{ d.status }}">{{ d.status }}</span></h2>
 <p>{{ d.blurb }}</p>
 {% if kids.size > 0 %}<p class="kids"><b>Areas:</b> {% for k in kids %}<a href="{{ k.url | relative_url }}">{{ k.title }}</a> <span class="zh">{{ k.title_zh }}</span>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endif %}

@@ -20,6 +20,11 @@ image_caption: "Fuhua Road and the shopping district in Futian CBD (Dec 2019)."
 
 The Futian CBD (福田中心区) is the planned core of modern Shenzhen. It sits around the [Civic Center](../../places/shenzhen-civic-center/) and runs along Shennan Road, with parkland to the north reaching [Lianhuashan Park](../../places/lianhuashan-park/).
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="futian-cbd-panorama.jpg" caption="A panorama of the CBD with Ping An Finance Centre (2021)." %}<!-- /img -->
 
 ## What is here
@@ -27,6 +32,11 @@ The Futian CBD (福田中心区) is the planned core of modern Shenzhen. It sits
 - [Shenzhen Library and Concert Hall](../../places/shenzhen-library-concert-hall/) (Arata Isozaki), the [Shenzhen Museum](../../places/shenzhen-museum/) in the Civic Center, and the Shenzhen Convention and Exhibition Center (details unverified, see the wanted pages on [Futian](../futian/)). For an easy day out, see [Weekend in Shenzhen](../../topics/weekend-in-shenzhen/).
 - [Ping An Finance Centre](../../places/ping-an-finance-centre/), 599 m, finished 2017.
 - [Futian station](../../places/futian-railway-station/), an underground high-speed rail and metro hub.
+
+
+
+
+
 
 <!-- img -->{% include figure.html file="futian-cbd-towers.jpg" caption="Office towers in the Central Business District (Jan 2017)." %}<!-- /img -->
 

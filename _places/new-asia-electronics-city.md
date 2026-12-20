@@ -14,6 +14,7 @@ tags: ["components"]
 status: "stub"
 last_checked: "2026-12-19"
 sources: [{"title": "Travel China Guide: Top 8 Shenzhen Electronics Malls", "url": "https://www.travelchinaguide.com/cityguides/guangdong/shenzhen-electronics-malls.htm"}]
+image: ""
 ---
 
 A components market on Zhonghang Road (No. 18-2 per Travel China Guide). Floor guide from that source:
@@ -28,3 +29,5 @@ Metro: Line 2/7 Huaqiang North exit A.
 
 ## Wanted
 Coordinates. OSM has a nearby building called 新亚洲国利大厦, but it is tagged residential and we can't tell if it is the same site.
+
+<!-- HANS: photo wanted -->

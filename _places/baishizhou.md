@@ -28,6 +28,11 @@ Take Shenzhen's best-known tourist district, Window of the World, and walk a few
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="baishizhou-alley.jpg" caption="A narrow alley between the old village buildings (Apr 2017)." %}<!-- /img -->
 
 ## The story
@@ -52,6 +57,11 @@ Take Shenzhen's best-known tourist district, Window of the World, and walk a few
 ## What it's like now
 
 The picture for 2024 to 2026 is patchy. Marketing-style 2022-23 posts described Phase 1 under construction, Phase 2 in demolition and later phases still to come, with handovers pencilled in for 2024 to 2026 (Zhihu, 2022; low reliability, developer estimates). Chinese Wikipedia states that as of 2025 clearance was not complete and a large rental population remains, and attributes the delays to the developer's finances (Wikipedia zh). LVGEM reported sharp falls in revenue and contracted sales in the first half of 2025 (iTiger, August 2025), which fits that picture but does not prove anything about the project. I could not find a dated 2025-26 on-site report, so the current extent of demolition is **unverified**.
+
+
+
+
+
 
 
 

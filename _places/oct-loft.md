@@ -37,6 +37,11 @@ OCT Loft is the place Shenzhen goes when it wants to feel like an art city. It i
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="oct-loft-plane.jpg" caption="A plane-fuselage sculpture on the lawn." %}<!-- /img -->
 
 ## The story
@@ -64,6 +69,11 @@ Over 70% of the businesses are in culture, creative and design work and nearly 3
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="oct-loft-sculptures.jpg" caption="Sculptures among the trees." %}<!-- /img -->
 
 ## How to visit
@@ -74,6 +84,11 @@ Over 70% of the businesses are in culture, creative and design work and nearly 3
 
 ## What to see
 OCAT contemporary art terminal, the He Xiangning Art Museum, design shops and a design bookshop, B10 (music and shows), the T-Street craft market, coffee. Buildings carry block codes (B10, F7 and so on in OSM).
+
+
+
+
+
 
 
 

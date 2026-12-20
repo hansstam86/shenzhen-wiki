@@ -32,6 +32,11 @@ Dapeng (大鹏) is the green, coastal south-east of Shenzhen, on the Dapeng Peni
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="xichong-beach-sunset.jpg" caption="Sunset on Xichong beach (2009)." %}<!-- /img -->
 
 ## Hardware and industry

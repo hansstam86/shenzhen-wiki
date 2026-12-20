@@ -17,6 +17,7 @@ feature_pattern: "heritage / urban village"
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "Wikipedia: Nantou (historic town)", "url": "https://en.wikipedia.org/wiki/Nantou_(historic_town)"}, {"title": "Wikipedia: Bao'an County (formerly Xin'an County)", "url": "https://en.wikipedia.org/wiki/Bao%27an_County,_Guangdong"}, {"title": "Shenzhen Government Online: Nantou Ancient Town", "url": "https://www.sz.gov.cn/en_szgov/travel/cultural/content/post_1352096.html"}, {"title": "Mardep HK: Port of Hong Kong, early history (New Territories lease 1898)", "url": "https://mardep.gov.hk/theme/port_hk/en/p1ch4_1.html"}, {"title": "e-flux: 2017 Bi-City Biennale of Urbanism/Architecture Shenzhen", "url": "https://www.e-flux.com/announcements/165925/2017-bi-city-biennale-of-urbanism-architecture-shenzhen"}, {"title": "Wallpaper*: Reinventing Shenzhen's identity and urban villages at the 2017 Bi-City Biennale", "url": "https://wallpaper.com/architecture/bi-city-biennale-of-urbanism-architecture-shenzhen-hong-kong-2017"}, {"title": "That's Shenzhen, 31 Aug 2020: Nantou Ancient City reopens", "url": "https://thatsmags.com/shenzhen/post/31615/nantou-ancient-city-reopens-in-shenzhen"}, {"title": "People's Daily, 3 Dec 2024: Nantou Ancient City", "url": "https://en.people.cn/n3/2024/1203/c90000-20249371.html"}, {"title": "People's Daily, 29 Sep 2025: Nantou Ancient Town", "url": "https://en.people.cn/n3/2025/0929/c90000-20372849.html"}, {"title": "Sing Tao Headline, 3 Mar 2024: visitor guide (Chinese)", "url": "https://www.stheadline.com/zh-hans/local-topics/3321651/出地铁站行5分钟即到-穿越深圳南头古城-一秒千年-附1日游攻略Juicy叮"}, {"title": "Bendibao: Nantou Ancient City metro station (exits)", "url": "https://m.bendibao.com/ditie/zd_nantougucheng.shtml"}, {"title": "Bendibao: Shenzhen Metro Line 12 opening, 28 Nov 2022", "url": "https://m.bendibao.com/show788991.html"}, {"title": "OpenStreetMap way 219961346", "url": "https://www.openstreetmap.org/way/219961346"}]
+image: ""
 ---
 
 Shenzhen is famous for having no history before 1979. Nantou is the counter-example, a walled town that was running a county before anyone had heard of Huaqiangbei. It sits on Shennan Avenue in [Nanshan](../../districts/nanshan/), a few minutes from a metro station, and it is free to wander at any hour.
@@ -54,3 +55,5 @@ Same story as [OCT Loft](../oct-loft/), different century: obsolete buildings tu
 - Which year the Ming wall was built is given as 1394 by Wikipedia and the Shenzhen government site; sources on the founding date of Xin'an County differ in tone (1573 is the commonly cited year).
 - Current museum hours, and whether the Line 1 Taoyuan route is still the best from the east.
 - What happened to long-term residents and rents after 2020.
+
+<!-- HANS: photo wanted -->

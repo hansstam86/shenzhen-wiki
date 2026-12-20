@@ -52,6 +52,16 @@ Exit hints from Travel China Guide: D1 for the SEG side, B for Yuanwang and Ming
 
 
 
+
+
+
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="huaqiang-north-station-exit-e2.jpg" caption="Exit E2 of Huaqiang North station on Huaqiang North Road (Jul 2023)." %}<!-- /img -->
 
 <!-- img -->{% include figure.html file="huaqiang-north-station-2013.jpg" caption="The Line 1 platform in 2013." %}<!-- /img -->

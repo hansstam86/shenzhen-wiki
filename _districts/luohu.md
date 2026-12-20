@@ -30,6 +30,11 @@ Luohu (罗湖) is where modern Shenzhen began. It was the city's first district,
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="luohu-port-front-2023.jpg" caption="The Luohu Port (Lo Wu) building, the main land border crossing to Hong Kong (Aug 2023)." %}<!-- /img -->
 
 ## Hardware and industry

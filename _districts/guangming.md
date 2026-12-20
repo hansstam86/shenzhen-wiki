@@ -30,6 +30,11 @@ Guangming (光明) is in the north of Shenzhen, on the border with Dongguan. It 
 
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="guangming-tcl-csot.jpg" caption="The TCL CSOT display factory area seen from the air (Dec 2024)." %}<!-- /img -->
 
 ## Hardware and industry

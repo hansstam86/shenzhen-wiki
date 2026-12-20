@@ -22,6 +22,11 @@ image_caption: "Huawei's headquarters campus in Bantian (2012)."
 Bantian (坂田) is a subdistrict (街道) in the west of Longgang, next to Longhua and Buji. It is best known as the home of the [Huawei Bantian Campus](../../places/huawei-bantian-campus/), the company's headquarters. The Longgang government also promotes a "Bantian International Block" as an industry area (details unverified).
 
 
+
+
+
+
+
 <!-- img -->{% include figure.html file="bantian-street.jpg" caption="A street in Bantian (2010)." %}<!-- /img -->
 
 ## Getting there
