@@ -19,7 +19,7 @@ The Futian CBD (福田中心区) is the planned core of modern Shenzhen. It sits
 
 ## What is here
 - [Shenzhen Civic Center](../../places/shenzhen-civic-center/): city government offices under one long wing roof.
-- Shenzhen Library and Shenzhen Concert Hall (part of the cultural complex) and the Shenzhen Convention and Exhibition Center (Wikipedia lists all three as Futian landmarks). Details unverified, see the wanted pages on [Futian](../futian/).
+- [Shenzhen Library and Concert Hall](../../places/shenzhen-library-concert-hall/) (Arata Isozaki), the [Shenzhen Museum](../../places/shenzhen-museum/) in the Civic Center, and the Shenzhen Convention and Exhibition Center (details unverified, see the wanted pages on [Futian](../futian/)). For an easy day out, see [Weekend in Shenzhen](../../topics/weekend-in-shenzhen/).
 - [Ping An Finance Centre](../../places/ping-an-finance-centre/), 599 m, finished 2017.
 - [Futian station](../../places/futian-railway-station/), an underground high-speed rail and metro hub.
 

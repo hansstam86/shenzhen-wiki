@@ -59,6 +59,7 @@ Wikipedia lists ten (accessed Dec 2026):
 - [Dongmen Pedestrian Street](../../places/dongmen-pedestrian-street/) (东门步行街), old Shenzhen.
 - [Shuibei](../../places/shuibei-jewelry-district/), gold and jewellery.
 - [Shun Hing Square](../../places/shun-hing-square/) (地王大厦), a 384 m tower.
+- [Wutong Mountain](../../places/wutong-mountain/) (梧桐山) and [Xianhu Botanical Garden](../../places/xianhu-botanical-garden/) (仙湖植物园), the city's high point and its botanical garden.
 <!-- HANS: Do you ever cross to Hong Kong at Luohu, and what is your tip on timing? -->
 <!-- HANS: What do you eat in Dongmen, and is it still worth visiting for hardware shopping? -->
 
