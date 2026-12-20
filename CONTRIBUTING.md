@@ -23,7 +23,7 @@ Easy way: open a [GitHub issue](https://github.com/hansstam86/shenzhen-wiki/issu
 Pull-request way:
 1. `python3 tools/own.py photo.jpg --dir <page-slug> --name <page-slug>-<what> --author "Your Name"` resizes the photo (max 1600 px wide, plus a 600 px thumbnail into `assets/img/<page-slug>/`) and adds the credit to `_data/images.yml`. (Or do the same by hand: JPEG, max 1600 px, add an entry keyed by filename.)
 2. In the page's front matter set `image: "<name>.jpg"` and `image_alt: "what you see"` (the hero picture), or inside the text add `{% include figure.html file="<name>.jpg" caption="What it shows (date)" %}`.
-3. Open a pull request. Every photo shows its credit automatically and appears on the [image credits page](https://hansstam86.github.io/shenzhen-wiki/about/image-credits/).
+3. Open a pull request. Every photo shows its credit automatically and appears on the [image credits page](https://justgotochina.com/wiki/about/image-credits/).
 
 Pages that still want a photo contain `<!-- HANS: photo wanted -->` in the Markdown.
 
@@ -46,7 +46,7 @@ Add yours under the right section (or a new section with `id`, `en`, `zh`, `py`)
 - Update `last_checked` when you re-verify something.
 
 ## Wanted pages
-See the [wanted list](https://hansstam86.github.io/shenzhen-wiki/wanted/).
+See the [wanted list](https://justgotochina.com/wiki/wanted/).
 
 ## Licence
 By contributing you agree your text is released under CC BY-NC-SA 4.0 and code under MIT.

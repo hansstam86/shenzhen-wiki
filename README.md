@@ -2,7 +2,7 @@
 
 A small, local, weird, human city wiki for Shenzhen, starting with **Huaqiangbei (华强北)**. Inspired by DavisWiki and the Weird Gloop post [*I think city wikis could make the internet kinda fun again*](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again).
 
-**Live:** https://hansstam86.github.io/shenzhen-wiki/
+**Live:** https://justgotochina.com/wiki/
 
 For makers, founders and sourcing people. Every place has Chinese names (汉字 + pinyin) so you can show it to a taxi driver. We only write what we can source; uncertain things are marked *unverified*.
 
@@ -19,7 +19,7 @@ Plain Jekyll, built natively by GitHub Pages (no Actions, no plugins). One Markd
 - `map/` Leaflet map over OpenStreetMap, generated from the places' `lat`/`lon`
 - `templates/place.md` copy this to add a place
 
-Local preview (optional): `bundle exec jekyll serve --baseurl /shenzhen-wiki`.
+Local preview (optional): `bundle exec jekyll serve --baseurl /wiki`.
 
 ## Related
 [hqb-routes](https://hansstam86.github.io/hqb-routes/) — a walking-route builder for Huaqiangbei.
@@ -27,6 +27,6 @@ Local preview (optional): `bundle exec jekyll serve --baseurl /shenzhen-wiki`.
 ## Licence
 Content: [CC BY-NC-SA 4.0](LICENSE) (non-commercial, share-alike; see below). Code (layouts, CSS, JS): MIT, see [LICENSE-CODE](LICENSE-CODE). Map data © OpenStreetMap contributors (ODbL).
 
-**Why NC?** The wiki includes material adapted from Andrew “bunnie” Huang’s *The Essential Guide to Electronics in Shenzhen* (2016, CC BY-NC-SA 4.0). ShareAlike means the derived content must carry the same licence, so the wiki’s content is non-commercial: no ads, no selling it. Pages using that material carry a credit box. See [bunnie’s guide](https://hansstam86.github.io/shenzhen-wiki/about/bunnie/).
+**Why NC?** The wiki includes material adapted from Andrew “bunnie” Huang’s *The Essential Guide to Electronics in Shenzhen* (2016, CC BY-NC-SA 4.0). ShareAlike means the derived content must carry the same licence, so the wiki’s content is non-commercial: no ads, no selling it. Pages using that material carry a credit box. See [bunnie’s guide](https://justgotochina.com/wiki/about/bunnie/).
 
 Started by Hans Stam (20 years in Shenzhen).

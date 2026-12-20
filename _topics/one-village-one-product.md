@@ -5,7 +5,7 @@ title_zh: "一村一品"
 summary: "Shenzhen is full of places where a whole village, street or market does one thing: painting, gold, glasses, women's wear, phones. Here is the pattern, and nine places that show it."
 status: "basic"
 last_checked: "2026-12-20"
-sources: [{"title": "Dafen (this wiki)", "url": "https://hansstam86.github.io/shenzhen-wiki/districts/dafen/"}, {"title": "People's Daily: Shuibei, China's jewelry capital (Dec 2024)", "url": "https://en.people.cn/n3/2024/1205/c90000-20250581.html"}, {"title": "Wikipedia: Dafen Village", "url": "https://en.wikipedia.org/wiki/Dafen_Village"}]
+sources: [{"title": "Dafen (this wiki)", "url": "https://justgotochina.com/wiki/districts/dafen/"}, {"title": "People's Daily: Shuibei, China's jewelry capital (Dec 2024)", "url": "https://en.people.cn/n3/2024/1205/c90000-20250581.html"}, {"title": "Wikipedia: Dafen Village", "url": "https://en.wikipedia.org/wiki/Dafen_Village"}]
 image: "dafen-aerial-2012.jpg"
 image_alt: "Dafen's dense village blocks seen from above"
 image_caption: "Dafen's village blocks from above (2012)."

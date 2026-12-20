@@ -1,8 +1,8 @@
 title: Shenzhen Wiki
 tagline: A cozy, local, weird city wiki. Anyone can edit. All ten districts, starting with Huaqiangbei 华强北.
 description: A community wiki about Shenzhen for makers, founders and sourcing people. Every place has Chinese names to show a taxi driver.
-url: https://hansstam86.github.io
-baseurl: /shenzhen-wiki
+url: https://justgotochina.com
+baseurl: /wiki
 repo: https://github.com/hansstam86/shenzhen-wiki
 markdown: kramdown
 kramdown:
