@@ -22,6 +22,13 @@ image_caption: "The bay promenade with the Houhai towers (2024)."
 ---
 
 
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenzhen-bay-park-lighthouse.jpg" caption="A lighthouse-style marker on the promenade (2024)." %}<!-- /img -->
 
 ## What it is
@@ -38,6 +45,13 @@ It started as an intertidal flat. The land was reclaimed for Binhe Boulevard. To
 - **Shows.** A drone show with 10,197 drones was held at Shenzhen Bay Park on 26 September 2024 (two Guinness records). We found no official recurring schedule for 2026. See [Talent Park](../talent-park/) for the weekly show claim.
 
 
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenzhen-bay-park-bridge-view.jpg" caption="Looking across the bay from the promenade (2024)." %}<!-- /img -->
 
 ## Best time to go
@@ -51,6 +65,13 @@ Wikipedia says a Shenzhen Bay Park metro station and buses serve the park. One g
 
 ## Nearby
 [Talent Park](../talent-park/), [Futian Mangrove Nature Reserve](../futian-mangrove-nature-reserve/), [Houhai](../../districts/houhai/), [Shekou](../../districts/shekou/) and [Shenzhen Bay Port](../shenzhen-bay-port/).
+
+
+
+
+
+
+
 
 
 <!-- img -->{% include figure.html file="shenzhen-bay-park-rainbow.jpg" caption="A rainbow over the bay, looking towards the Hong Kong side." %}<!-- /img -->

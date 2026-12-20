@@ -26,6 +26,13 @@ image_caption: "The market podium of SEG Plaza on Huaqiang North Road (2024)."
 The tall tower at the south end of Huaqiang North Road, where it meets Shennan Road. It is the landmark you navigate by, and the home of the SEG Group (Shenzhen Electronics Group).
 
 
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="seg-plaza-tower.jpg" caption="SEG Plaza, the tower above the market (2021)." %}<!-- /img -->
 
 ## Floors
@@ -35,10 +42,24 @@ The tall tower at the south end of Huaqiang North Road, where it meets Shennan R
 - 71 storeys above ground, 4 underground (parking). Completed in 2000.
 
 
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="seg-plaza-inside-2010.jpg" caption="Inside the SEG market in 2010: counters of components and phone parts." %}<!-- /img -->
 
 ## The day it shook
 On 18 May 2021 the tower began to shake and was evacuated. Inspections ruled out an earthquake and structural damage. Authorities blamed wind making a rooftop mast vibrate. The mast was later removed.
+
+
+
+
+
+
+
 
 
 <!-- img -->{% include figure.html file="seg-electronics-market-entrance.jpg" caption="The SEG Electronics Market entrance, 赛格电子市场, in an older photo." %}<!-- /img -->

@@ -158,5 +158,297 @@
     "A rainbow over the bay, looking towards the Hong Kong side."
    ]
   ]
+ },
+ "places/dafen-art-museum": {
+  "figs": [
+   [
+    "dafen-art-museum-night.jpg",
+    "The museum sign at night (Oct 2023)."
+   ]
+  ],
+  "hero": "dafen-art-museum.jpg",
+  "alt": "The low, dark-grey Dafen Art Museum building seen from the plaza",
+  "cap": "Dafen Art Museum (Feb 2025)."
+ },
+ "places/dalang-fashion-town": {
+  "figs": [
+   [
+    "dalang-funmall.jpg",
+    "The Funmall frontage with a ballerina sculpture (July 2023)."
+   ],
+   [
+    "dalang-shops.jpg",
+    "Shopfronts along the same street (July 2023)."
+   ]
+  ],
+  "hero": "dalang-street.jpg",
+  "alt": "Pedestrian square at the Dalang Shopping Mall on Huafan Road",
+  "cap": "Dalang Shopping Mall on Huafan Road in Dalang subdistrict (July 2023). This is the main shopping street of the area, not a factory district."
+ },
+ "places/dameisha-beach": {
+  "figs": [
+   [
+    "dameisha-beach-palms.jpg",
+    "Palms on the beach (May 2025)."
+   ],
+   [
+    "dameisha-beach-shore.jpg",
+    "The shoreline looking towards the headland (May 2025)."
+   ]
+  ],
+  "hero": "dameisha-beach.jpg",
+  "alt": "Wide sandy beach at Dameisha with hills behind",
+  "cap": "Dameisha beach (May 2025)."
+ },
+ "places/dapeng-fortress": {
+  "figs": [
+   [
+    "dapeng-fortress-street.jpg",
+    "A lane inside the walls, looking towards a gate."
+   ],
+   [
+    "dapeng-fortress-vaults.jpg",
+    "A row of arched stores inside the fortress."
+   ],
+   [
+    "dapeng-fortress-tunnel.jpg",
+    "A timber-framed vault under the wall."
+   ]
+  ],
+  "hero": "dapeng-fortress-gate.jpg",
+  "alt": "The brick gate tower and wall of Dapeng Fortress",
+  "cap": "A gate of Dapeng Fortress (Dapeng Suocheng)."
+ },
+ "places/dongmen-pedestrian-street": {
+  "figs": [
+   [
+    "dongmen-well-statue.jpg",
+    "A bronze water-carrier statue at a well on the pedestrian street (Nov 2024)."
+   ],
+   [
+    "dongmen-sun-plaza.jpg",
+    "Shop fronts and crowds on the shopping side of the street (Nov 2024)."
+   ]
+  ],
+  "hero": "dongmen-evening-market.jpg",
+  "alt": "Neon signs of the 东门市集 food market on Dongmen pedestrian street at dusk",
+  "cap": "The 东门市集 (Dongmen Market) food arcade at dusk (Nov 2024)."
+ },
+ "places/futian-mangrove-nature-reserve": {
+  "figs": [],
+  "hero": "futian-mangrove-entrance.jpg",
+  "alt": "The Futian Mangrove Nature Reserve entrance stone with an egret",
+  "cap": "The entrance stone of the Futian Mangrove Nature Reserve."
+ },
+ "places/futian-port": {
+  "figs": [
+   [
+    "futian-port-hall.jpg",
+    "The arrivals hall (Jun 2024)."
+   ],
+   [
+    "futian-port-sign.jpg",
+    "A street sign pointing to Futian Checkpoint Station (Jul 2023)."
+   ]
+  ],
+  "hero": "futian-port-building.jpg",
+  "alt": "The Futian Checkpoint building seen from the road",
+  "cap": "The Futian Checkpoint building (Sep 2025)."
+ },
+ "places/futian-railway-station": {
+  "figs": [
+   [
+    "futian-railway-station-plaza.jpg",
+    "The landscaped plaza above the underground station, with the CBD skyline."
+   ]
+  ],
+  "hero": "futian-railway-station-sign.jpg",
+  "alt": "The red 福田站 Futian Railway Station lettering with Futian CBD towers behind",
+  "cap": "The Futian Railway Station sign on the road above the station, with Futian CBD behind."
+ },
+ "places/guanlan-printmaking-village": {
+  "figs": [
+   [
+    "guanlan-printmaking-studio.jpg",
+    "A printing press and prints in an exhibition studio (Jan 2024)."
+   ],
+   [
+    "guanlan-printmaking-old-house.jpg",
+    "One of the old village houses in the base (Jan 2024)."
+   ]
+  ],
+  "hero": "guanlan-printmaking-gate.jpg",
+  "alt": "The memorial-arch style gate of the Guanlan Original Printmaking Base",
+  "cap": "The gate of the Guanlan Original Printmaking Base (Jan 2024)."
+ },
+ "places/manhar-commercial-plaza": {
+  "figs": [],
+  "hero": "manhar-commercial-plaza.jpg",
+  "alt": "The Manhar Commercial Plaza building with its large LED screen on Huaqiang North Road",
+  "cap": "Manhar Commercial Plaza from the street (Feb 2024)."
+ },
+ "places/huaqiang-north-station": {
+  "figs": [
+   [
+    "huaqiang-north-station-exit-e2.jpg",
+    "Exit E2 of Huaqiang North station on Huaqiang North Road (Jul 2023)."
+   ],
+   [
+    "huaqiang-north-station-2013.jpg",
+    "The Line 1 platform in 2013."
+   ]
+  ],
+  "hero": "huaqiang-north-station-platform.jpg",
+  "alt": "Platform pillar with the characters 华强北站 at Huaqiang North metro station",
+  "cap": "The 华强北站 platform pillar (Mar 2023)."
+ },
+ "places/huawei-bantian-campus": {
+  "figs": [],
+  "hero": "huawei-bantian-campus.jpg",
+  "alt": "Buildings and lawns of the Huawei headquarters campus in Bantian",
+  "cap": "Huawei's Bantian headquarters campus, seen from the outer lawn."
+ },
+ "places/luohu-port": {
+  "figs": [
+   [
+    "luohu-port-building-2006.jpg",
+    "The same building in 2006."
+   ],
+   [
+    "luohu-port-tracks.jpg",
+    "The railway lines at the border seen from the footbridge (Sep 2024)."
+   ]
+  ],
+  "hero": "luohu-port-front-2023.jpg",
+  "alt": "The Luohu (Lo Wu) Control Point building, a red and white hall with a Chinese-style roof",
+  "cap": "The Luohu Port (Lo Wu Control Point) building facade (Aug 2023)."
+ },
+ "places/mingtong-digital-city": {
+  "figs": [
+   [
+    "mingtong-digital-city-inside.jpg",
+    "Inside the market, 2013: glass counters and boxes in the aisles."
+   ],
+   [
+    "mingtong-digital-city-directory.jpg",
+    "The floor directory by the entrance, 2013 (1F brand phones, 2F international brand phones…)."
+   ]
+  ],
+  "hero": "mingtong-digital-city-street.jpg",
+  "alt": "The corner of Mingtong Digital City on Huaqiang North Road with advertising boards",
+  "cap": "Mingtong Digital City from the street in 2013."
+ },
+ "places/oct-loft": {
+  "figs": [
+   [
+    "oct-loft-plane.jpg",
+    "A plane-fuselage sculpture on the lawn."
+   ],
+   [
+    "oct-loft-sculptures.jpg",
+    "Sculptures among the trees."
+   ],
+   [
+    "oct-loft-wall-night.jpg",
+    "The 'SHEN 深圳 ZHEN' wall lit at night."
+   ]
+  ],
+  "hero": "oct-loft-building.jpg",
+  "alt": "A low-rise former factory building in OCT Loft with a tree-lined lane",
+  "cap": "A converted factory block in OCT Loft."
+ },
+ "places/shenzhen-bao-an-airport": {
+  "figs": [
+   [
+    "shenzhen-bao-an-airport-checkin.jpg",
+    "The check-in hall."
+   ],
+   [
+    "shenzhen-bao-an-airport-walkway.jpg",
+    "A curving walkway with the ceiling structure above."
+   ],
+   [
+    "shenzhen-bao-an-airport-forecourt.jpg",
+    "The terminal forecourt road."
+   ]
+  ],
+  "hero": "shenzhen-bao-an-airport-terminal3.jpg",
+  "alt": "The white honeycomb ceiling of Terminal 3 at Shenzhen Bao'an Airport",
+  "cap": "Terminal 3's perforated white ceiling."
+ },
+ "places/shenzhen-bay-port": {
+  "figs": [
+   [
+    "shenzhen-bay-port-aerial.jpg",
+    "The port from above, with the bridge to Hong Kong (2021)."
+   ],
+   [
+    "shenzhen-bay-port-sign.jpg",
+    "The 深圳湾口岸 / SHENZHEN BAY PORT sign."
+   ]
+  ],
+  "hero": "shenzhen-bay-port-night.jpg",
+  "alt": "Shenzhen Bay Port building lit up at night with its red characters 深圳湾口岸",
+  "cap": "Shenzhen Bay Port at night (Mar 2017)."
+ },
+ "places/shenzhen-library-concert-hall": {
+  "figs": [
+   [
+    "shenzhen-concert-hall-entrance.jpg",
+    "The Concert Hall entrance with its angled glass roof."
+   ],
+   [
+    "shenzhen-concert-hall-foyer.jpg",
+    "Inside the Concert Hall foyer (2010)."
+   ]
+  ],
+  "hero": "shenzhen-library-concert-hall-street.jpg",
+  "alt": "The Shenzhen Library and Concert Hall buildings with their glass roofs along a tree-lined street",
+  "cap": "The Library and Concert Hall seen along the street."
+ },
+ "places/shenzhen-railway-station": {
+  "figs": [
+   [
+    "shenzhen-railway-station-plaza.jpg",
+    "The station plaza and the walkway to the border (older photo)."
+   ],
+   [
+    "shenzhen-railway-station-2023.jpg",
+    "The station building along the plaza (2023)."
+   ]
+  ],
+  "hero": "shenzhen-railway-station-east-facade.jpg",
+  "alt": "The east facade of Shenzhen (Luohu) Railway Station seen across a lawn",
+  "cap": "The east facade of Shenzhen Railway Station."
+ },
+ "places/talent-park": {
+  "figs": [
+   [
+    "talent-park-blue-track.jpg",
+    "The blue cycling and running track along the water."
+   ],
+   [
+    "talent-park-towers.jpg",
+    "Towers across the water with the park's curved walkway."
+   ]
+  ],
+  "hero": "talent-park-lake.jpg",
+  "alt": "Talent Park lake with the Houhai skyline behind",
+  "cap": "The lake and the Houhai skyline from Talent Park."
+ },
+ "places/xianhu-botanical-garden": {
+  "figs": [
+   [
+    "xianhu-botanical-garden-lawn.jpg",
+    "A lawn in the Hongfa Temple area of the garden."
+   ],
+   [
+    "xianhu-botanical-garden-temple.jpg",
+    "A temple roof among the trees on the hillside."
+   ]
+  ],
+  "hero": "xianhu-botanical-garden-gate.jpg",
+  "alt": "The orange-roofed main gate of Xianhu Botanical Garden",
+  "cap": "A gate of Xianhu Botanical Garden (Nov 2023)."
  }
 }

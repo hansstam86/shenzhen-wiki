@@ -21,6 +21,13 @@ image_caption: "The rebuilt Huaqiang Road pedestrian street (2024)."
 Huaqiangbei (华强北, "Huaqiang North") is a subdistrict of Futian, central Shenzhen, and the world's best-known electronics market district. This page is the entry point: history, layout, how to get there, etiquette. Individual buildings have their own [place pages](../../places/).
 
 
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="huaqiangbei-market-atrium.jpg" caption="Inside a Huaqiangbei market building (Nov 2026)." %}<!-- /img -->
 
 ## What it is
@@ -36,6 +43,13 @@ See the full [timeline](../../topics/history-timeline/). Short version:
 - The old SEG building was replaced by [SEG Plaza](../../places/seg-plaza/), completed in 2000.
 - The metro arrived (Line 1 in 2004, Lines 2/3 in 2011, Line 7 in 2016). Metro works closed the street for four years. It **reopened as a pedestrian street on 14 January 2017**, and the underground metro street opened on 18 July 2018.
 - Waves of redevelopment since, e.g. [Gaokede Building](../../places/gaokede-building/) closed in 2019.
+
+
+
+
+
+
+
 
 
 <!-- img -->{% include figure.html file="huaqiangbei-entrance-2017.jpg" caption="The Huaqiangbei entrance plaza in 2017, just after the street was reopened." %}<!-- /img -->
@@ -54,6 +68,13 @@ See [Which floor sells what](../../topics/which-floor-sells-what/).
 
 ## Getting there
 See [Getting to Huaqiangbei](../../topics/getting-there/) and the [Metro exits cheat-sheet](../../topics/metro-exits-cheat-sheet/). Stations: [Huaqiang Road](../../places/huaqiang-road-station/) (L1), [Huaqiang North](../../places/huaqiang-north-station/) (L2/L7), [Huaxin](../../places/huaxin-station/) (L3/L7), [Huaqiang South](../../places/huaqiang-south-station/) (L7/L11).
+
+
+
+
+
+
+
 
 
 <!-- img -->{% include figure.html file="huaqiangbei-walking-street-2019.jpg" caption="The pedestrian street in 2019, looking north." %}<!-- /img -->

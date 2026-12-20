@@ -14,11 +14,15 @@ hours: "Free public park; opening hours unverified"
 metro: "Line 13 Talent Park station; or Line 2 Dengliang station Exit C, about 580 m on foot (zh Wikipedia)"
 address: "Yuehai Subdistrict, Nanshan; between Keyuan South Road, Shahe West Road, Dongbin Road and Haide 3rd Road"
 tags: ["park", "lake", "light show", "Nanshan", "Shenzhen Bay"]
-image: ""
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "Wikipedia (zh): 深圳人才公园", "url": "https://zh.wikipedia.org/wiki/深圳人才公园"}, {"title": "Trip.com: Shenzhen Talent Park (weekend drone/light show claim)", "url": "https://uk.trip.com/moments/poi-shenzhen-talent-park-55921189"}, {"title": "Eye Shenzhen: drone show at Talent Park and Civic Center, August 2025", "url": "https://www.eyeshenzhen.com/content/2025-08/27/content_31675808.htm"}, {"title": "Eye Shenzhen: 10,197-drone show, Shenzhen Bay, September 2024", "url": "https://www.eyeshenzhen.com/content/2024-09/27/content_31240034.htm"}, {"title": "OpenStreetMap node 12456006175", "url": "https://www.openstreetmap.org/node/12456006175"}]
+image: "talent-park-lake.jpg"
+image_alt: "Talent Park lake with the Houhai skyline behind"
+image_caption: "The lake and the Houhai skyline from Talent Park."
 ---
+
+<!-- img -->{% include figure.html file="talent-park-blue-track.jpg" caption="The blue cycling and running track along the water." %}<!-- /img -->
 
 ## What it is
 Talent Park is a lakeside park in the Houhai / Shenzhen Bay area of [Nanshan](../../districts/nanshan/), joined to [Shenzhen Bay Park](../shenzhen-bay-park/) and next to the Shenzhen Bay Super Headquarters Base, the China Resources "Spring Bamboo" tower, the Shenzhen Bay Sports Centre and the Shenzhen Bay Culture Plaza (zh Wikipedia). It covers about 770,000 m², around 300,000 m² of that water. The zh article says it is the first park in China with "talent" as its theme.
@@ -37,6 +41,8 @@ The city issued measures in 2016 to put talent first, and decided to build a mun
 - Late afternoon through sunset gives low light over the water and the Hong Kong hills across the bay.
 - Weekday mornings are quiet. Friday and Saturday evenings may draw crowds if the show runs.
 - Wind comes off the bay; in typhoon season (summer) check weather alerts before you go.
+
+<!-- img -->{% include figure.html file="talent-park-towers.jpg" caption="Towers across the water with the park's curved walkway." %}<!-- /img -->
 
 ## Getting there and around
 Line 13 has a Talent Park station; Line 2 Dengliang station Exit C is about 580 m away on foot (zh Wikipedia). From the park you can walk into Shenzhen Bay Park and along the waterfront.

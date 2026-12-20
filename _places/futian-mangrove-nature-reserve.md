@@ -12,10 +12,12 @@ hours: "Eco park: 6:00–23:00 per the Shenzhen government listing. The nature r
 metro: "Line 9 Shenzhen Bay Park station, about 1 km on foot (one guide); line and station names unverified"
 address: "Xinzhou Road South and Furong Road, Futian (eco park)"
 tags: ["mangrove", "birds", "nature", "Shenzhen Bay", "Ramsar"]
-image: ""
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "Shenzhen Government Online: Mangrove Ecological Park", "url": "https://www.sz.gov.cn/en_szgov/news/infocus/park/zrgy/content/post_10870560.html"}, {"title": "Wikipedia: Shenzhen Bay Park (mangrove eco-park history)", "url": "https://en.wikipedia.org/wiki/Shenzhen_Bay_Park"}, {"title": "Ramsar Sites Information Service: Guangdong Shenzhen Futian Mangrove Wetlands (site 2518)", "url": "https://rsis.ramsar.org/ris/2518"}, {"title": "Trip.com guide: Futian reserve (hours, birds)", "url": "https://www.trip.com/travel-guide/attraction/shenzhen/neilingding-futian-reserve-58274417/"}, {"title": "OpenStreetMap way 545246937", "url": "https://www.openstreetmap.org/way/545246937"}]
+image: "futian-mangrove-entrance.jpg"
+image_alt: "The Futian Mangrove Nature Reserve entrance stone with an egret"
+image_caption: "The entrance stone of the Futian Mangrove Nature Reserve."
 ---
 
 ## What it is

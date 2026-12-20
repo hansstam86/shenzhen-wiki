@@ -23,6 +23,13 @@ image_caption: "The Civic Center on the central axis, with the Ping An tower beh
 ---
 
 
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenzhen-civic-center-wing.jpg" caption="The flying roof and a corner of the complex." %}<!-- /img -->
 
 ## What it is
@@ -43,6 +50,13 @@ The Civic Center is Shenzhen's town hall: a long, low building with a huge blue 
 - **Light and drone shows.** The Futian CBD facade light show is the signature "nightscape". The district announced that it would **pause from 30 April to 1 October 2026** for upgrades (China Daily HK). A four-night show ran for APEC on 12–15 November on the upgraded system, and viewing at Civic Center Square needed a reservation through the "Futian CBD Nightscape Lighting Reservation and Guidance" mini-program (Shenzhen government APEC coverage). We could not confirm the regular schedule after that. Separately, a drone and one-hour light show took place at the Civic Center and Talent Park in August 2025 and all reservations were gone in 46 minutes (Eye Shenzhen). The Glow Shenzhen 2026 light season opened 10 December with a Futian programme at the Civic Center (city press).
 
 
+
+
+
+
+
+
+
 <!-- img -->{% include figure.html file="shenzhen-civic-center-from-lianhuashan.jpg" caption="From Lianhuashan hill, looking down the axis (2018)." %}<!-- /img -->
 
 ## Best time to go
@@ -56,6 +70,13 @@ Line 4 to Civic Center station (existing page); Children's Palace station (Lines
 
 ## Nearby
 [Lianhuashan Park](../lianhuashan-park/), [Shenzhen Museum](../shenzhen-museum/), [Shenzhen Library and Concert Hall](../shenzhen-library-concert-hall/), [Ping An Finance Centre](../ping-an-finance-centre/), and the rest of [Futian CBD](../../districts/futian-cbd/).
+
+
+
+
+
+
+
 
 
 <!-- img -->{% include figure.html file="shenzhen-civic-center-night.jpg" caption="The roof lit at night (2018)." %}<!-- /img -->

@@ -16,9 +16,20 @@ feature_pattern: "one product: women's wear"
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title":"36Kr: Dalang fashion industry cluster (Mar 2025)","url":"https://www.36kr.com/p/3193480049262211"},{"title":"Shenzhen Business Daily via Sina: Dalang Fashion Town, 700+ firms (30 Mar 2022)","url":"https://t.cj.sina.com.cn/articles/view/1895096900/70f4e24402001dkjh"},{"title":"Longhua District government: Key industries, modern fashion industry (2023-2024)","url":"https://www.szlhq.gov.cn/english/business/Industriallayout/content/post_8634951.html"},{"title":"Longhua District government: Regional promotion / Dalang Cup pages","url":"https://www.szlhq.gov.cn/english/news/content/post_10008034.html"},{"title":"Fabrics China: 2019 China Textile Innovation Conference in Dalang (507 firms)","url":"https://fabricschina.com.cn/news/view.html?id=3114"},{"title":"OpenStreetMap: way 292424161 (Langjing Road 浪静路)","url":"https://www.openstreetmap.org/way/292424161"},{"title":"OpenStreetMap: way 1354945105 (Yangtaishan East station 阳台山东站)","url":"https://www.openstreetmap.org/way/1354945105"}]
+image: "dalang-street.jpg"
+image_alt: "Pedestrian square at the Dalang Shopping Mall on Huafan Road"
+image_caption: "Dalang Shopping Mall on Huafan Road in Dalang subdistrict (July 2023). This is the main shopping street of the area, not a factory district."
 ---
 
 Most of Shenzhen's famous clusters sell parts: chips in [Huaqiangbei](../../districts/huaqiangbei/), paintings in [Dafen](../dafen-oil-painting-village/), prints in [Guanlan](../guanlan-printmaking-village/). Dalang (大浪) in [Longhua](../../districts/longhua/) sells clothes, specifically women's wear. An industry saying, quoted in local press, goes "for women's wear in China look to Shenzhen, for Shenzhen's women's wear look to Dalang" (Shenzhen Business Daily, 2022). It is a working industrial cluster, not a sightseeing district, but it is a good place to see what a mature, brand-led Shenzhen supply chain looks like when the product is cloth instead of circuit boards.
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="dalang-funmall.jpg" caption="The Funmall frontage with a ballerina sculpture (July 2023)." %}<!-- /img -->
 
 ## The story
 Dalang Fashion Town (大浪时尚小镇, Dàlàng Shíshàng Xiǎozhèn) grew out of a belt of garment factories in Dalang subdistrict. A Longhua government page describes it as developing over roughly four decades from a small cluster of garment workshops (Longhua government, 2022). I could not find a sourced founding year, so treat any exact start date you read elsewhere as unverified.
@@ -39,6 +50,14 @@ It is an ordinary-looking Longhua industrial district: brand headquarters, desig
 - **By bus:** several bus routes run through Dalang, and OSM has stops named 大浪时尚小镇, 大浪时尚小镇西 and 大浪时尚小镇北, plus a terminus called 大浪时尚小镇公交场站. Show your driver or navigation app "大浪时尚小镇" or "浪静路".
 - **By taxi/ride-hail:** the sensible option from [Longhua](../../districts/longhua/) or Shenzhen North. Use "大浪时尚小镇" as the destination.
 - Hours: showrooms keep ordinary business hours; I found no sourced opening times. Visit on a weekday and write ahead if you want to see inside a brand.
+
+
+
+
+
+
+
+<!-- img -->{% include figure.html file="dalang-shops.jpg" caption="Shopfronts along the same street (July 2023)." %}<!-- /img -->
 
 ## What to buy / eat / see
 Women's clothing, mostly mid-to-upper-market domestic brands, usually sold through the brands' own channels. For visitors, the more interesting thing is to see the street, the brand HQs and, if you can get an invitation, a smart-factory line. Marisfrolg and YINER are well known to Chinese shoppers; the district's own page mentions a "smart factory" in Longhua that breaks women's wear production into thousands of reusable parts (Shenzhen Business Daily, 2022). Food is regular local fare from the neighbouring streets; nothing specific is sourced.
