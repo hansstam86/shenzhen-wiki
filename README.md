@@ -2,7 +2,7 @@
 
 A small, local, weird, human city wiki for Shenzhen, starting with **Huaqiangbei (华强北)**. Inspired by DavisWiki and the Weird Gloop post [*I think city wikis could make the internet kinda fun again*](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again).
 
-**Live:** https://justgotochina.com/wiki/
+**Live:** https://justgotochina.com/wiki/ (built from this repo by a GitHub Action on every push to `main`; the old github.io URL redirects)
 
 For makers, founders and sourcing people. Every place has Chinese names (汉字 + pinyin) so you can show it to a taxi driver. We only write what we can source; uncertain things are marked *unverified*.
 
