@@ -16,11 +16,16 @@ ticket: "About 180 CNY per adult (one guide, 2024); resale prices on booking sit
 metro: "Futian station area (Lines 2/3/11); exact nearest exit unverified"
 address: "5033 Yitian Road, Futian"
 tags: ["landmark", "tower", "CBD", "observation deck", "supertall"]
-image: ""
 status: "good"
 last_checked: "2026-12-20"
 sources: [{"title": "Wikipedia: Ping An Finance Centre", "url": "https://en.wikipedia.org/wiki/Ping_An_Finance_Centre"}, {"title": "The Tower Info: visit Ping An Finance Center observatory", "url": "https://thetowerinfo.com/visit-ping-an-finance-center-observatory"}, {"title": "East China Trip: Ping An Finance Center Free Sky tickets", "url": "https://www.eastchinatrip.com/china-attraction-tickets/shenzhen/ping-an-finance-center-free-sky-tickets/"}, {"title": "Wikipedia: Futian station", "url": "https://en.wikipedia.org/wiki/Futian_station"}, {"title": "OpenStreetMap", "url": "https://www.openstreetmap.org/#map=17/22.53641/114.05047"}]
+image: "ping-an-finance-centre-skyline.jpg"
+image_alt: "Ping An Finance Centre rising above the Futian skyline"
+image_caption: "Ping An Finance Centre (2017)."
 ---
+
+
+<!-- img -->{% include figure.html file="ping-an-finance-centre-tower.jpg" caption="The tower among its neighbours (2021)." %}<!-- /img -->
 
 ## What it is
 The tallest building in Shenzhen: **599.1 m** and 115 storeys (English Wikipedia; our earlier note says 118 floors above ground, so take storey counts with care). It was completed in 2017 and is the second tallest building in China, after Shanghai Tower (Wikipedia). It stands on Yitian Road in the Futian CBD and is the headquarters of Ping An Insurance. It contains offices, hotel and retail space, a conference centre and a high-end mall.
@@ -41,6 +46,9 @@ The observation deck, **Free Sky**, is on floor 116, at 562.5 m, which broke the
 - **Look back at the city.** The view covers the CBD axis, Lianhuashan, Shenzhen Bay and, on a clear day, Hong Kong.
 - **The mall at the base** and the surrounding CBD streets for food (unverified specifics).
 
+
+<!-- img -->{% include figure.html file="ping-an-finance-centre-base.jpg" caption="Looking up the facade from the base (2017)." %}<!-- /img -->
+
 ## Best time to go
 - **Clear weekday late afternoon**, to catch the day view, sunset and lights on one ticket. Check visibility: haze and low cloud can hide everything above the 100th floor, and the rainy season brings long cloudy stretches.
 - Avoid public holidays, when the queue for the lifts is long.
@@ -51,6 +59,9 @@ Futian station (Wikipedia calls the interchange Lines 2, 3 and 11) is close, and
 
 ## Nearby
 [Shenzhen Civic Center](../shenzhen-civic-center/) about a ten-minute walk north, [Lianhuashan Park](../lianhuashan-park/), [Shenzhen Library and Concert Hall](../shenzhen-library-concert-hall/), and [Futian CBD](../../districts/futian-cbd/).
+
+
+<!-- img -->{% include figure.html file="ping-an-finance-centre-night.jpg" caption="The spire lit at night, seen from a distance (2017)." %}<!-- /img -->
 
 ## Local tips
 - For a second, older viewpoint, [Shun Hing Square](../shun-hing-square/) in Luohu has its own deck (check whether it is open). The free alternative is [Lianhuashan](../lianhuashan-park/).

@@ -1,0 +1,162 @@
+{
+ "districts/huaqiangbei": {
+  "hero": "huaqiangbei-walking-street.jpg",
+  "alt": "Huaqiang Road pedestrian street seen from above, with shopping malls on both sides",
+  "cap": "The rebuilt Huaqiang Road pedestrian street (2024).",
+  "figs": [
+   [
+    "huaqiangbei-market-atrium.jpg",
+    "Inside a Huaqiangbei market building (Nov 2026)."
+   ],
+   [
+    "huaqiangbei-entrance-2017.jpg",
+    "The Huaqiangbei entrance plaza in 2017, just after the street was reopened."
+   ],
+   [
+    "huaqiangbei-walking-street-2019.jpg",
+    "The pedestrian street in 2019, looking north."
+   ]
+  ]
+ },
+ "places/seg-plaza": {
+  "hero": "seg-plaza-market.jpg",
+  "alt": "The SEG Plaza electronics market building seen from the street",
+  "cap": "The market podium of SEG Plaza on Huaqiang North Road (2024).",
+  "figs": [
+   [
+    "seg-plaza-tower.jpg",
+    "SEG Plaza, the tower above the market (2021)."
+   ],
+   [
+    "seg-plaza-inside-2010.jpg",
+    "Inside the SEG market in 2010: counters of components and phone parts."
+   ],
+   [
+    "seg-electronics-market-entrance.jpg",
+    "The SEG Electronics Market entrance, 赛格电子市场, in an older photo."
+   ]
+  ]
+ },
+ "places/huaqiang-electronic-world": {
+  "hero": "huaqiang-electronic-world-entrance.jpg",
+  "alt": "Entrance of Huaqiang Electronic World with its red 华强电子世界 sign",
+  "cap": "Entrance of Huaqiang Electronic World (Feb 2025).",
+  "figs": [
+   [
+    "huaqiang-electronic-world-atrium.jpg",
+    "The glass atrium, looking up from the ground-floor escalators (Feb 2025)."
+   ],
+   [
+    "huaqiang-electronic-world-interior-2025.jpg",
+    "Interior floors around the atrium (Aug 2025)."
+   ],
+   [
+    "huaqiang-electronic-world-motherboards.jpg",
+    "A stack of motherboards on a repair counter (Aug 2025)."
+   ],
+   [
+    "huaqiang-electronic-world-inside-2016.jpg",
+    "Inside the market in 2016."
+   ]
+  ]
+ },
+ "districts/dafen": {
+  "hero": "dafen-sign.jpg",
+  "alt": "The Dafen Oil Painting Village sign 大芬油画村 at the village entrance",
+  "cap": "The Dafen Oil Painting Village sign (Feb 2025).",
+  "figs": [
+   [
+    "dafen-shopfronts.jpg",
+    "Gallery and framing shopfronts in the village (Feb 2025)."
+   ],
+   [
+    "dafen-brush-hand-statue.jpg",
+    "The giant hand-and-brush sculpture (Feb 2025)."
+   ],
+   [
+    "dafen-aerial-2012.jpg",
+    "Dafen's dense village blocks from above (2012)."
+   ],
+   [
+    "dafen-map-board.jpg",
+    "A village map board (Feb 2025)."
+   ]
+  ]
+ },
+ "places/lianhuashan-park": {
+  "hero": "lianhuashan-park-entrance.jpg",
+  "alt": "The red steel entrance gate of Lianhuashan Park",
+  "cap": "An entrance of Lianhuashan Park (2010).",
+  "figs": [
+   [
+    "lianhuashan-park-lawn-skyline.jpg",
+    "The big lawn with the Futian skyline behind it (Mar 2024)."
+   ],
+   [
+    "lianhuashan-park-view-2010.jpg",
+    "View over the city from the hill (2010)."
+   ],
+   [
+    "lianhuashan-park-lanterns.jpg",
+    "Red 茶 (tea) lanterns in the park (2010)."
+   ]
+  ]
+ },
+ "places/shenzhen-civic-center": {
+  "hero": "shenzhen-civic-center-plaza.jpg",
+  "alt": "The Civic Center roof across the long plaza, with Ping An tower behind",
+  "cap": "The Civic Center on the central axis, with the Ping An tower behind (Sep 2026).",
+  "figs": [
+   [
+    "shenzhen-civic-center-wing.jpg",
+    "The flying roof and a corner of the complex."
+   ],
+   [
+    "shenzhen-civic-center-from-lianhuashan.jpg",
+    "From Lianhuashan hill, looking down the axis (2018)."
+   ],
+   [
+    "shenzhen-civic-center-night.jpg",
+    "The roof lit at night (2018)."
+   ]
+  ]
+ },
+ "places/ping-an-finance-centre": {
+  "hero": "ping-an-finance-centre-skyline.jpg",
+  "alt": "Ping An Finance Centre rising above the Futian skyline",
+  "cap": "Ping An Finance Centre (2017).",
+  "figs": [
+   [
+    "ping-an-finance-centre-tower.jpg",
+    "The tower among its neighbours (2021)."
+   ],
+   [
+    "ping-an-finance-centre-base.jpg",
+    "Looking up the facade from the base (2017)."
+   ],
+   [
+    "ping-an-finance-centre-night.jpg",
+    "The spire lit at night, seen from a distance (2017)."
+   ]
+  ]
+ },
+ "places/shenzhen-bay-park": {
+  "hero": "shenzhen-bay-park-promenade.jpg",
+  "alt": "Shenzhen Bay Park waterfront promenade with the Houhai skyline",
+  "cap": "The bay promenade with the Houhai towers (2024).",
+  "figs": [
+   [
+    "shenzhen-bay-park-lighthouse.jpg",
+    "A lighthouse-style marker on the promenade (2024)."
+   ],
+   [
+    "shenzhen-bay-park-bridge-view.jpg",
+    "Looking across the bay from the promenade (2024)."
+   ],
+   [
+    "shenzhen-bay-park-rainbow.jpg",
+    "A rainbow over the bay, looking towards the Hong Kong side."
+   ]
+  ]
+ }
+}

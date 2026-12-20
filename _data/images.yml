@@ -1,0 +1,456 @@
+# Image credits. Generated from tools/images.json by tools/add.py; edit via that file or by hand (keep keys = filenames).
+"dafen-aerial-2012.jpg":
+  dir: "dafen"
+  w: 1600
+  h: 1200
+  title: "Dafen Oil Painting Village (Day).JPG"
+  author: "寿司猫"
+  author_url: "https://commons.wikimedia.org/wiki/User:%E5%AF%BF%E5%8F%B8%E7%8C%AB"
+  licence: "CC BY-SA 3.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Dafen_Oil_Painting_Village_(Day).JPG"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/9/98/Dafen_Oil_Painting_Village_%28Day%29.JPG"
+  date: "2012-01-31"
+  source_name: "Wikimedia Commons"
+"dafen-art-museum.jpg":
+  dir: "dafen"
+  w: 1600
+  h: 1200
+  title: "SZ 深圳 Shenzhen 龍崗 Longgang 布沙路 Busha Road 大芬油畫村 Dafen Oil Painting Village 大芬藝術館 Dafen Art Museum February 2025 R12S.jpg"
+  author: "MUKSWO msrdoow"
+  author_url: "https://commons.wikimedia.org/wiki/User:MUKSWO_msrdoow"
+  licence: "CC0"
+  licence_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source_url: "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E5%B4%97_Longgang_%E5%B8%83%E6%B2%99%E8%B7%AF_Busha_Road_%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%95%AB%E6%9D%91_Dafen_Oil_Painting_Village_%E5%A4%A7%E8%8A%AC%E8%97%9D%E8%A1%93%E9%A4%A8_Dafen_Art_Museum_February_2025_R12S.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/6/61/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E5%B4%97_Longgang_%E5%B8%83%E6%B2%99%E8%B7%AF_Busha_Road_%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%95%AB%E6%9D%91_Dafen_Oil_Painting_Village_%E5%A4%A7%E8%8A%AC%E8%97%9D%E8%A1%93%E9%A4%A8_Dafen_Art_Museum_February_2025_R12S.jpg"
+  date: "2025-02-13 16:46:12"
+  source_name: "Wikimedia Commons"
+"dafen-brush-hand-statue.jpg":
+  dir: "dafen"
+  w: 1600
+  h: 2133
+  title: "SZ 深圳 Shenzhen 龍崗 Longgang 布沙路 Busha Road 大芬油畫村 Dafen Oil Painting Village sign February 2025 R12S 05.jpg"
+  author: "LOSIANWK Masizu"
+  author_url: "https://commons.wikimedia.org/wiki/User:LOSIANWK_Masizu"
+  licence: "CC0"
+  licence_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source_url: "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E5%B4%97_Longgang_%E5%B8%83%E6%B2%99%E8%B7%AF_Busha_Road_%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%95%AB%E6%9D%91_Dafen_Oil_Painting_Village_sign_February_2025_R12S_05.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/0/07/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E5%B4%97_Longgang_%E5%B8%83%E6%B2%99%E8%B7%AF_Busha_Road_%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%95%AB%E6%9D%91_Dafen_Oil_Painting_Village_sign_February_2025_R12S_05.jpg"
+  date: "2025-02-15 17:16:08"
+  source_name: "Wikimedia Commons"
+"dafen-map-board.jpg":
+  dir: "dafen"
+  w: 1600
+  h: 1200
+  title: "SZ 深圳 Shenzhen 龍崗 Longgang 布沙路 Busha Road 大芬油畫村 Dafen Oil Painting Village sign February 2025 R12S 07.jpg"
+  author: "LOSIANWK Masizu"
+  author_url: "https://commons.wikimedia.org/wiki/User:LOSIANWK_Masizu"
+  licence: "CC0"
+  licence_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source_url: "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E5%B4%97_Longgang_%E5%B8%83%E6%B2%99%E8%B7%AF_Busha_Road_%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%95%AB%E6%9D%91_Dafen_Oil_Painting_Village_sign_February_2025_R12S_07.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/b/b2/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E5%B4%97_Longgang_%E5%B8%83%E6%B2%99%E8%B7%AF_Busha_Road_%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%95%AB%E6%9D%91_Dafen_Oil_Painting_Village_sign_February_2025_R12S_07.jpg"
+  date: "2025-02-15 17:16:44"
+  source_name: "Wikimedia Commons"
+"dafen-shopfronts.jpg":
+  dir: "dafen"
+  w: 1600
+  h: 1200
+  title: "SZ 深圳 Shenzhen 龍崗 Longgang 布沙路 Busha Road 大芬油畫村 Dafen Oil Painting Village shop February 2025 R12S 10.jpg"
+  author: "LOSIANWK Masizu"
+  author_url: "https://commons.wikimedia.org/wiki/User:LOSIANWK_Masizu"
+  licence: "CC0"
+  licence_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source_url: "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E5%B4%97_Longgang_%E5%B8%83%E6%B2%99%E8%B7%AF_Busha_Road_%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%95%AB%E6%9D%91_Dafen_Oil_Painting_Village_shop_February_2025_R12S_10.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/6/6c/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E5%B4%97_Longgang_%E5%B8%83%E6%B2%99%E8%B7%AF_Busha_Road_%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%95%AB%E6%9D%91_Dafen_Oil_Painting_Village_shop_February_2025_R12S_10.jpg"
+  date: "2025-02-15 18:03:53"
+  source_name: "Wikimedia Commons"
+"dafen-sign.jpg":
+  dir: "dafen"
+  w: 1600
+  h: 2133
+  title: "SZ 深圳 Shenzhen 龍崗 Longgang 布沙路 Busha Road 大芬油畫村 Dafen Oil Painting Village sign February 2025 R12S 01.jpg"
+  author: "LOSIANWK Masizu"
+  author_url: "https://commons.wikimedia.org/wiki/User:LOSIANWK_Masizu"
+  licence: "CC0"
+  licence_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source_url: "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E5%B4%97_Longgang_%E5%B8%83%E6%B2%99%E8%B7%AF_Busha_Road_%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%95%AB%E6%9D%91_Dafen_Oil_Painting_Village_sign_February_2025_R12S_01.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/f/f8/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E5%B4%97_Longgang_%E5%B8%83%E6%B2%99%E8%B7%AF_Busha_Road_%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%95%AB%E6%9D%91_Dafen_Oil_Painting_Village_sign_February_2025_R12S_01.jpg"
+  date: "2025-02-15 17:15:16"
+  source_name: "Wikimedia Commons"
+"huaqiang-electronic-world-atrium.jpg":
+  dir: "huaqiang-electronic-world"
+  w: 1600
+  h: 1200
+  title: "SZ 深圳 Shenzhen 福田 Futian 華強北 Huaqiang North 華強電子世界 HuaQiang Electronics World mall February 2025 R12S 04.jpg"
+  author: "BAIEDEIN iwm Twoiammx"
+  author_url: "https://commons.wikimedia.org/wiki/User:BAIEDEIN_iwm_Twoiammx"
+  licence: "CC0"
+  licence_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source_url: "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E8%8F%AF%E5%BC%B7%E5%8C%97_Huaqiang_North_%E8%8F%AF%E5%BC%B7%E9%9B%BB%E5%AD%90%E4%B8%96%E7%95%8C_HuaQiang_Electronics_World_mall_February_2025_R12S_04.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/1/1c/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E8%8F%AF%E5%BC%B7%E5%8C%97_Huaqiang_North_%E8%8F%AF%E5%BC%B7%E9%9B%BB%E5%AD%90%E4%B8%96%E7%95%8C_HuaQiang_Electronics_World_mall_February_2025_R12S_04.jpg"
+  date: "2025-02-10 17:12:18"
+  source_name: "Wikimedia Commons"
+"huaqiang-electronic-world-entrance.jpg":
+  dir: "huaqiang-electronic-world"
+  w: 1600
+  h: 1200
+  title: "SZ 深圳 Shenzhen 福田 Futian 華強北 Huaqiang North 華強電子世界 HuaQiang Electronics World mall February 2025 R12S 03.jpg"
+  author: "BAIEDEIN iwm Twoiammx"
+  author_url: "https://commons.wikimedia.org/wiki/User:BAIEDEIN_iwm_Twoiammx"
+  licence: "CC0"
+  licence_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source_url: "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E8%8F%AF%E5%BC%B7%E5%8C%97_Huaqiang_North_%E8%8F%AF%E5%BC%B7%E9%9B%BB%E5%AD%90%E4%B8%96%E7%95%8C_HuaQiang_Electronics_World_mall_February_2025_R12S_03.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/0/0f/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E8%8F%AF%E5%BC%B7%E5%8C%97_Huaqiang_North_%E8%8F%AF%E5%BC%B7%E9%9B%BB%E5%AD%90%E4%B8%96%E7%95%8C_HuaQiang_Electronics_World_mall_February_2025_R12S_03.jpg"
+  date: "2025-02-10 17:11:58"
+  source_name: "Wikimedia Commons"
+"huaqiang-electronic-world-inside-2016.jpg":
+  dir: "huaqiang-electronic-world"
+  w: 1600
+  h: 1200
+  title: "Inside view of Shenzhen Huaqiang Electronic World.JPG"
+  author: "そらみみ (Soramimi)"
+  author_url: "https://commons.wikimedia.org/wiki/User:%E3%81%9D%E3%82%89%E3%81%BF%E3%81%BF"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Inside_view_of_Shenzhen_Huaqiang_Electronic_World.JPG"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/6/66/Inside_view_of_Shenzhen_Huaqiang_Electronic_World.JPG"
+  date: "2016-03-07 16:09:20"
+  source_name: "Wikimedia Commons"
+"huaqiang-electronic-world-interior-2025.jpg":
+  dir: "huaqiang-electronic-world"
+  w: 1600
+  h: 1067
+  title: "Interior of Shenzhen Huaqiang Electronic World.jpg"
+  author: "Benlisquare"
+  author_url: "https://commons.wikimedia.org/wiki/User:Benlisquare"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Interior_of_Shenzhen_Huaqiang_Electronic_World.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Interior_of_Shenzhen_Huaqiang_Electronic_World.jpg"
+  date: "2025-08-03"
+  source_name: "Wikimedia Commons"
+"huaqiang-electronic-world-motherboards.jpg":
+  dir: "huaqiang-electronic-world"
+  w: 1600
+  h: 1067
+  title: "Stack of motherboards at Shenzhen Huaqiang Electronic World.jpg"
+  author: "Benlisquare"
+  author_url: "https://commons.wikimedia.org/wiki/User:Benlisquare"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Stack_of_motherboards_at_Shenzhen_Huaqiang_Electronic_World.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Stack_of_motherboards_at_Shenzhen_Huaqiang_Electronic_World.jpg"
+  date: "2025-08-03"
+  source_name: "Wikimedia Commons"
+"huaqiangbei-entrance-2017.jpg":
+  dir: "huaqiangbei"
+  w: 1600
+  h: 1200
+  title: "Entrance of Huaqiangbei, 2017.jpg"
+  author: "千里走单骑"
+  author_url: "https://commons.wikimedia.org/wiki/User:%E5%8D%83%E9%87%8C%E8%B5%B0%E5%8D%95%E9%AA%91"
+  licence: "CC BY-SA 3.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Entrance_of_Huaqiangbei,_2017.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Entrance_of_Huaqiangbei%2C_2017.jpg"
+  date: "7 February 2017 (according to "
+  source_name: "Wikimedia Commons"
+"huaqiangbei-market-atrium.jpg":
+  dir: "huaqiangbei"
+  w: 1600
+  h: 2133
+  title: "Marketplace at Huaqiangbei, Shenzhen — 3.jpg"
+  author: "I am smiling"
+  author_url: "https://commons.wikimedia.org/w/index.php?title=User:I_am_smiling&amp;action=edit&amp;redlink=1"
+  licence: "CC BY 4.0"
+  licence_url: "https://creativecommons.org/licenses/by/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Marketplace_at_Huaqiangbei,_Shenzhen_%E2%80%94_3.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Marketplace_at_Huaqiangbei%2C_Shenzhen_%E2%80%94_3.jpg"
+  date: "2026-11-24 12:13:39"
+  source_name: "Wikimedia Commons"
+"huaqiangbei-walking-street-2019.jpg":
+  dir: "huaqiangbei"
+  w: 1600
+  h: 1200
+  title: "Huaqiangbei walking street.jpg"
+  author: "Mx. Granger"
+  author_url: "https://commons.wikimedia.org/wiki/User:Mx._Granger"
+  licence: "CC0"
+  licence_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source_url: "https://commons.wikimedia.org/wiki/File:Huaqiangbei_walking_street.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/6/67/Huaqiangbei_walking_street.jpg"
+  date: "2019-02-27 13:44:34"
+  source_name: "Wikimedia Commons"
+"huaqiangbei-walking-street.jpg":
+  dir: "huaqiangbei"
+  w: 1024
+  h: 768
+  title: "Huaqiangbei street.jpg"
+  author: "ShiyuZW"
+  author_url: "https://commons.wikimedia.org/w/index.php?title=User:ShiyuZW&amp;action=edit&amp;redlink=1"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Huaqiangbei_street.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Huaqiangbei_street.jpg"
+  date: "2024-12-06"
+  source_name: "Wikimedia Commons"
+"lianhuashan-park-entrance.jpg":
+  dir: "lianhuashan-park"
+  w: 1600
+  h: 1200
+  title: "Entrance of Lianhuashan Park Shenzen China 1310736.jpg"
+  author: "Ermell"
+  author_url: "https://commons.wikimedia.org/wiki/User:Ermell"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Entrance_of_Lianhuashan_Park_Shenzen_China_1310736.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Entrance_of_Lianhuashan_Park_Shenzen_China_1310736.jpg"
+  date: "2010-12-31 13:35:18"
+  source_name: "Wikimedia Commons"
+"lianhuashan-park-lanterns.jpg":
+  dir: "lianhuashan-park"
+  w: 1600
+  h: 1200
+  title: "Shenzhen Lianhuashan Park-20101231-RM-134335.jpg"
+  author: "Reinhold Möller Ermell"
+  author_url: "https://commons.wikimedia.org/wiki/User:Ermell"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Shenzhen_Lianhuashan_Park-20101231-RM-134335.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/0/08/Shenzhen_Lianhuashan_Park-20101231-RM-134335.jpg"
+  date: "2010-12-31"
+  source_name: "Wikimedia Commons"
+"lianhuashan-park-lawn-skyline.jpg":
+  dir: "lianhuashan-park"
+  w: 1600
+  h: 1068
+  title: "LIANHUASHAN PARK, SHENZHEN (22).jpg"
+  author: "Dinkun Chen"
+  author_url: "https://commons.wikimedia.org/wiki/User:Dinkun_Chen"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:LIANHUASHAN_PARK,_SHENZHEN_(22).jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/a/a8/LIANHUASHAN_PARK%2C_SHENZHEN_%2822%29.jpg"
+  date: "2024-03-13 13:41:31"
+  source_name: "Wikimedia Commons"
+"lianhuashan-park-view-2010.jpg":
+  dir: "lianhuashan-park"
+  w: 1600
+  h: 1200
+  title: "Lianhuashan Park Shenzen China 1310762.jpg"
+  author: "Ermell"
+  author_url: "https://commons.wikimedia.org/wiki/User:Ermell"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Lianhuashan_Park_Shenzen_China_1310762.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Lianhuashan_Park_Shenzen_China_1310762.jpg"
+  date: "2010-12-31 14:19:59"
+  source_name: "Wikimedia Commons"
+"ping-an-finance-centre-base.jpg":
+  dir: "ping-an-finance-centre"
+  w: 1600
+  h: 2368
+  title: "Ping An Finance Centre Skyscraper Shenzhen China (35587102726).jpg"
+  author: "Chris from Shenzhen, China"
+  author_url: "https://www.flickr.com/people/76224602@N00"
+  licence: "CC BY-SA 2.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Ping_An_Finance_Centre_Skyscraper_Shenzhen_China_(35587102726).jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/8/84/Ping_An_Finance_Centre_Skyscraper_Shenzhen_China_%2835587102726%29.jpg"
+  date: "2017-06-20 17:44"
+  source_name: "Wikimedia Commons"
+"ping-an-finance-centre-night.jpg":
+  dir: "ping-an-finance-centre"
+  w: 1600
+  h: 1067
+  title: "PingAn Finance Centre at Night Shenzhen City China (41379919314).jpg"
+  author: "Chris from Shenzhen, China"
+  author_url: "https://www.flickr.com/people/76224602@N00"
+  licence: "CC BY-SA 2.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:PingAn_Finance_Centre_at_Night_Shenzhen_City_China_(41379919314).jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/f/f8/PingAn_Finance_Centre_at_Night_Shenzhen_City_China_%2841379919314%29.jpg"
+  date: "2018-04-30 20:53"
+  source_name: "Wikimedia Commons"
+"ping-an-finance-centre-skyline.jpg":
+  dir: "ping-an-finance-centre"
+  w: 1600
+  h: 1067
+  title: "Ping An Finance Centre Shenzhen city China (36461945211).jpg"
+  author: "Chris from Shenzhen, China"
+  author_url: "https://www.flickr.com/people/76224602@N00"
+  licence: "CC BY-SA 2.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Ping_An_Finance_Centre_Shenzhen_city_China_(36461945211).jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Ping_An_Finance_Centre_Shenzhen_city_China_%2836461945211%29.jpg"
+  date: "2017-08-14 09:36"
+  source_name: "Wikimedia Commons"
+"ping-an-finance-centre-tower.jpg":
+  dir: "ping-an-finance-centre"
+  w: 1164
+  h: 2068
+  title: "Pingan International Finance Center2020.jpg"
+  author: "Charlie fong"
+  author_url: "https://commons.wikimedia.org/wiki/User:Charlie_fong"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Pingan_International_Finance_Center2020.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Pingan_International_Finance_Center2020.jpg"
+  date: "2021-01-01 15:21:42"
+  source_name: "Wikimedia Commons"
+"seg-electronics-market-entrance.jpg":
+  dir: "seg-plaza"
+  w: 1280
+  h: 960
+  title: "SZ Hua Qiang SEG Electronics Market wd.JPG"
+  author: "Unknown author (public domain)"
+  author_url: "https://commons.wikimedia.org/wiki/User:SAMZ"
+  licence: "Public domain"
+  licence_url: "https://commons.wikimedia.org/wiki/File:SZ_Hua_Qiang_SEG_Electronics_Market_wd.JPG"
+  source_url: "https://commons.wikimedia.org/wiki/File:SZ_Hua_Qiang_SEG_Electronics_Market_wd.JPG"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/5/5a/SZ_Hua_Qiang_SEG_Electronics_Market_wd.JPG"
+  date: "23 August 2006 (according to E"
+  source_name: "Wikimedia Commons"
+"seg-plaza-inside-2010.jpg":
+  dir: "seg-plaza"
+  w: 1600
+  h: 1200
+  title: "Inside SEG Plaza (Bobbie Johnson) - Flickr.jpg"
+  author: "Bobbie Johnson from San Francisco, USA"
+  author_url: "https://www.flickr.com/people/44124269281@N01"
+  licence: "CC BY-SA 2.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Inside_SEG_Plaza_(Bobbie_Johnson)_-_Flickr.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/0/07/Inside_SEG_Plaza_%28Bobbie_Johnson%29_-_Flickr.jpg"
+  date: "2010-08-04 22:28"
+  source_name: "Wikimedia Commons"
+"seg-plaza-market.jpg":
+  dir: "seg-plaza"
+  w: 1600
+  h: 1200
+  title: "SZ 深圳 ShenZhen 福田區 Futian 華強北 Huaqiang North Road 賽格廣場 電子市場 SEQ E-Market March 2024 R12S 10.jpg"
+  author: "Weu MGliam MAA 06 Twoua"
+  author_url: "https://commons.wikimedia.org/wiki/User:Weu_MGliam_MAA_06_Twoua"
+  licence: "CC0"
+  licence_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source_url: "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_ShenZhen_%E7%A6%8F%E7%94%B0%E5%8D%80_Futian_%E8%8F%AF%E5%BC%B7%E5%8C%97_Huaqiang_North_Road_%E8%B3%BD%E6%A0%BC%E5%BB%A3%E5%A0%B4_%E9%9B%BB%E5%AD%90%E5%B8%82%E5%A0%B4_SEQ_E-Market_March_2024_R12S_10.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/d/d1/SZ_%E6%B7%B1%E5%9C%B3_ShenZhen_%E7%A6%8F%E7%94%B0%E5%8D%80_Futian_%E8%8F%AF%E5%BC%B7%E5%8C%97_Huaqiang_North_Road_%E8%B3%BD%E6%A0%BC%E5%BB%A3%E5%A0%B4_%E9%9B%BB%E5%AD%90%E5%B8%82%E5%A0%B4_SEQ_E-Market_March_2024_R12S_10.jpg"
+  date: "2024-03-25 17:54:26"
+  source_name: "Wikimedia Commons"
+"seg-plaza-tower.jpg":
+  dir: "seg-plaza"
+  w: 1600
+  h: 2843
+  title: "SEG Plaza Shenzhen.jpg"
+  author: "Charlie fong"
+  author_url: "https://commons.wikimedia.org/wiki/User:Charlie_fong"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:SEG_Plaza_Shenzhen.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/0/04/SEG_Plaza_Shenzhen.jpg"
+  date: "2021-02-08 14:59:04"
+  source_name: "Wikimedia Commons"
+"shenzhen-bay-park-bridge-view.jpg":
+  dir: "shenzhen-bay-park"
+  w: 1600
+  h: 1068
+  title: "SHENZHEN BAY (DEEP BAY) (116).jpg"
+  author: "Dinkun Chen"
+  author_url: "https://commons.wikimedia.org/wiki/User:Dinkun_Chen"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:SHENZHEN_BAY_(DEEP_BAY)_(116).jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/a/ac/SHENZHEN_BAY_%28DEEP_BAY%29_%28116%29.jpg"
+  date: "2026-07-13 10:49:46"
+  source_name: "Wikimedia Commons"
+"shenzhen-bay-park-lighthouse.jpg":
+  dir: "shenzhen-bay-park"
+  w: 1600
+  h: 1068
+  title: "SHENZHEN BAY (DEEP BAY) (109).jpg"
+  author: "Dinkun Chen"
+  author_url: "https://commons.wikimedia.org/wiki/User:Dinkun_Chen"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:SHENZHEN_BAY_(DEEP_BAY)_(109).jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/c/cf/SHENZHEN_BAY_%28DEEP_BAY%29_%28109%29.jpg"
+  date: "2026-07-13 10:34:47"
+  source_name: "Wikimedia Commons"
+"shenzhen-bay-park-promenade.jpg":
+  dir: "shenzhen-bay-park"
+  w: 1600
+  h: 1068
+  title: "SHENZHEN BAY (DEEP BAY) (103).jpg"
+  author: "Dinkun Chen"
+  author_url: "https://commons.wikimedia.org/wiki/User:Dinkun_Chen"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:SHENZHEN_BAY_(DEEP_BAY)_(103).jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/2/2e/SHENZHEN_BAY_%28DEEP_BAY%29_%28103%29.jpg"
+  date: "2026-07-13 10:18:18"
+  source_name: "Wikimedia Commons"
+"shenzhen-bay-park-rainbow.jpg":
+  dir: "shenzhen-bay-park"
+  w: 1600
+  h: 1068
+  title: "Double Rainbow Shenzhen Bay Park Sunrise Theatre 20210904.jpg"
+  author: "歪歪"
+  author_url: "https://commons.wikimedia.org/w/index.php?title=User:%E4%B9%9F%E6%98%AF%E6%AD%AA%E6%AD%AA&amp;action=edit&amp;redlink=1"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Double_Rainbow_Shenzhen_Bay_Park_Sunrise_Theatre_20210904.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Double_Rainbow_Shenzhen_Bay_Park_Sunrise_Theatre_20210904.jpg"
+  date: "2021-09-04 17:43:43"
+  source_name: "Wikimedia Commons"
+"shenzhen-civic-center-from-lianhuashan.jpg":
+  dir: "shenzhen-civic-center"
+  w: 1600
+  h: 1067
+  title: "Civic Center, Shenzhen Lianhuashan Park (2018.9) Daytime.jpg"
+  author: "Sparktour"
+  author_url: "https://commons.wikimedia.org/wiki/User:Sparktour"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Civic_Center,_Shenzhen_Lianhuashan_Park_(2018.9)_Daytime.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/4/46/Civic_Center%2C_Shenzhen_Lianhuashan_Park_%282018.9%29_Daytime.jpg"
+  date: "2018-09-22 14:54:09"
+  source_name: "Wikimedia Commons"
+"shenzhen-civic-center-night.jpg":
+  dir: "shenzhen-civic-center"
+  w: 1600
+  h: 1067
+  title: "Night of Civic Center Shenzhen from Lianhua Mountain.jpg"
+  author: "Sparktour"
+  author_url: "https://commons.wikimedia.org/wiki/User:Sparktour"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Night_of_Civic_Center_Shenzhen_from_Lianhua_Mountain.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/5/57/Night_of_Civic_Center_Shenzhen_from_Lianhua_Mountain.jpg"
+  date: "2018-09-22 19:00:36"
+  source_name: "Wikimedia Commons"
+"shenzhen-civic-center-plaza.jpg":
+  dir: "shenzhen-civic-center"
+  w: 1600
+  h: 890
+  title: "CIVIC CENTER, SHENZHEN (24).jpg"
+  author: "Dinkun Chen"
+  author_url: "https://commons.wikimedia.org/wiki/User:Dinkun_Chen"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:CIVIC_CENTER,_SHENZHEN_(24).jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/e/ee/CIVIC_CENTER%2C_SHENZHEN_%2824%29.jpg"
+  date: "2026-09-18 10:40:24"
+  source_name: "Wikimedia Commons"
+"shenzhen-civic-center-wing.jpg":
+  dir: "shenzhen-civic-center"
+  w: 1600
+  h: 1241
+  title: "Shenzhen Civic Center-20110101-RM-124837.jpg"
+  author: "Ermell"
+  author_url: "https://commons.wikimedia.org/wiki/User:Ermell"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Shenzhen_Civic_Center-20110101-RM-124837.jpg"
+  file_url: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Shenzhen_Civic_Center-20110101-RM-124837.jpg"
+  date: "2021-07-07 21:04:37"
+  source_name: "Wikimedia Commons"

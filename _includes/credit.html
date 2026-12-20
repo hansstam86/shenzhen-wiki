@@ -1,0 +1,2 @@
+{% comment %}Credit line for image `include.file`, rendered from _data/images.yml.{% endcomment %}
+{% assign im = site.data.images[include.file] %}{% if im %}Photo: {% if im.author_url %}<a href="{{ im.author_url }}" rel="noopener">{{ im.author }}</a>{% else %}{{ im.author }}{% endif %}, <a href="{{ im.licence_url }}" rel="noopener">{{ im.licence }}</a>, <a href="{{ im.source_url }}" rel="noopener">via {{ im.source_name | default: "Wikimedia Commons" }}</a>{% endif %}

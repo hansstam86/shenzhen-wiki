@@ -4,6 +4,7 @@ layout: default
 <article class="article">
 <h1>{{ page.title }}{% if page.title_zh %} <span class="zh">{{ page.title_zh }}</span>{% endif %}</h1>
 {% if page.summary %}<p class="lead">{{ page.summary }}</p>{% endif %}
+{% include hero.html %}
 {{ content }}
 {% include sources.html %}
 {% include bunnie-credit.html %}
